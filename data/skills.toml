@@ -4751,6 +4751,19 @@ note = "要 RedFoxHub 的 API key"
 note_en = "Requires a RedFoxHub API key."
 checked = 2026-11-23
 
+[[skills]]
+repo = "everyinfra/xiaohongshu-mcp"
+desc = "EveryInfra 的远程 MCP：查小红书笔记、评论、博主，也能取抖音、微博、知乎、B 站、快手、公众号、视频号数据；不用登录平台账号，不装本地程序"
+desc_en = "EveryInfra's remote MCP server: Xiaohongshu notes, comments and creators, plus Douyin, Weibo, Zhihu, Bilibili, Kuaishou, WeChat Official Accounts and Channels data; hosted Streamable HTTP, no platform login or local install."
+group = "mcp"
+platforms = ["xiaohongshu", "douyin", "weibo", "zhihu", "bilibili", "kuaishou", "wechat", "channels"]
+format = "mcp"
+lang = "multi"
+agents = ["claude-code", "cursor", "codex"]
+note = "要 EveryInfra 的 API key，按次计费，失败和空结果不收费"
+note_en = "Requires an EveryInfra API key; billed per call, failed and empty results are not charged."
+checked = 2026-11-29
+
 # ───────── 相关开源平台 ─────────
 
 [[skills]]
