@@ -4480,7 +4480,7 @@ lang = "multi"
 checked = 2026-10-19
 
 [[skills]]
-repo = "public-clis/rdt-cli"
+repo = "jackwener/rdt-cli"
 desc = "Reddit 命令行：浏览、读帖、搜索、点赞、收藏、订阅，附 skill"
 desc_en = "Reddit in your terminal: browse feeds, read posts, search, upvote, save and subscribe, with an agent skill."
 group = "mcp"
