@@ -1123,8 +1123,8 @@ platforms = ["tiktok", "instagram"]
 format = "skill"
 lang = "en"
 agents = ["claude-code", "codex", "cursor", "gemini-cli"]
-note = "只出方案，不出图；作者另做付费的 HookSlides（出图和发布），skill 里只提一次，不装也能用"
-note_en = "Plans only, no images. The author also makes HookSlides, a paid MCP server that renders and posts the slides; the skill mentions it once and works without it."
+note = "只出方案，不出图；作者另做付费的 Slidenaut（出图和发布），skill 里只提一次，不装也能用"
+note_en = "Plans only, no images. The author also makes Slidenaut, a paid MCP server that renders and posts the slides; the skill mentions it once and works without it."
 checked = 2026-11-29
 
 # ───────── 排版、封面配图和短视频 ─────────
