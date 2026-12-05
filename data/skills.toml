@@ -4975,8 +4975,8 @@ checked = 2026-11-13
 [[skills]]
 repo = "postoncehq/sortviral-skills"
 name = "SortViral"
-desc = "SortViral 官方 skill 和 MCP：在 AI 里找出任意 TikTok、Instagram、YouTube 创作者的爆款异常值和反复起量的内容格式"
-desc_en = "Find any TikTok, Instagram or YouTube creator's viral outliers and winning formats from your AI: SortViral's official skills and local MCP server score each post against the creator's usual views and group the winners into repeatable formats."
+desc = "TikTok、Instagram、YouTube 的 MCP：按播放量排序任意创作者的帖子，找出爆款异常值"
+desc_en = "TikTok, Instagram and YouTube MCP: sort any creator's posts by views and find the viral outliers. SortViral's official skills and local MCP server score each post against the creator's usual views and find the formats that keep beating it."
 group = "research"
 platforms = ["tiktok", "instagram", "youtube", "facebook", "pinterest"]
 format = "skill"
