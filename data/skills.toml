@@ -4971,3 +4971,17 @@ agents = ["claude-code", "cursor", "codex"]
 note = "要 EasySociable 账号（CLI 里 easysociable auth login），成图在它的网页 Studio 里改和下载"
 note_en = "Requires an EasySociable account (easysociable auth login in the CLI); you edit and download the pages in its web Studio."
 checked = 2026-11-13
+
+[[skills]]
+repo = "postoncehq/sortviral-skills"
+name = "SortViral"
+desc = "SortViral 官方 skill 和 MCP：在 AI 里找出任意 TikTok、Instagram、YouTube 创作者的爆款异常值和反复起量的内容格式"
+desc_en = "Find any TikTok, Instagram or YouTube creator's viral outliers and winning formats from your AI: SortViral's official skills and local MCP server score each post against the creator's usual views and group the winners into repeatable formats."
+group = "research"
+platforms = ["tiktok", "instagram", "youtube", "facebook", "pinterest"]
+format = "skill"
+lang = "en"
+agents = ["claude-code", "cursor", "codex"]
+note = "需要免费的 SortViral Chrome 扩展（sortviral.com），在你自己的 Chrome 里以你的登录身份运行，只读"
+note_en = "Requires the free SortViral Chrome extension (sortviral.com). Runs in your own Chrome, signed in as you. Read-only."
+checked = 2026-12-04
