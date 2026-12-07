@@ -1,5 +1,5 @@
 {
- "name": "awesome-social-media-skills",
+ "name": "UnderleveledBuilder_awesome-social-media-skills",
  "url": "https://github.com/UnderleveledBuilder/awesome-social-media-skills",
  "updated": "2026-12-07",
  "format_version": 1,
@@ -7823,6 +7823,42 @@
    "skills": 2,
    "install": "npx skills add Jesseovo/last30days-skill-cn",
    "checked": "2026-10-19"
+  },
+  {
+   "repo": "mvanhorn/printing-press-library",
+   "url": "https://github.com/mvanhorn/printing-press-library",
+   "name": "Printing Press social skills",
+   "group": "research",
+   "platforms": [
+    "x",
+    "tiktok",
+    "instagram",
+    "youtube",
+    "linkedin",
+    "threads",
+    "facebook",
+    "reddit",
+    "pinterest"
+   ],
+   "format": "skill",
+   "lang": "en",
+   "agents": [
+    "claude-code",
+    "codex",
+    "cursor",
+    "openclaw"
+   ],
+   "featured": false,
+   "desc": "四个社媒 skill：X 搜索、存档和发帖，Digg 热榜，Product Hunt 发布追踪，Scrape Creators 抓 28 个平台的帖子和评论",
+   "desc_en": "Four social skills, each backed by an unofficial API client CLI: X search, archiving, mention monitoring and posting; Digg trending stories; Product Hunt launch tracking; Scrape Creators for creator profiles, posts and comments on 28 platforms.",
+   "note": "每个 skill 要装对应的 Go 命令行程序；Scrape Creators 要它的 API key，X 发帖要登录",
+   "note_en": "Each skill installs its Go CLI binary. Scrape Creators needs its API key; posting to X needs your login.",
+   "stars": 2185,
+   "pushed_at": "2026-12-07",
+   "license": "Apache-2.0",
+   "skills": 871,
+   "install": "npx skills add mvanhorn/printing-press-library --skill pp-x-twitter pp-digg pp-producthunt pp-scrape-creators",
+   "checked": "2026-12-07"
   },
   {
    "repo": "chubbyguan/chubbyskills",
