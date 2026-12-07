@@ -4971,3 +4971,14 @@ agents = ["claude-code", "cursor", "codex"]
 note = "要 EasySociable 账号（CLI 里 easysociable auth login），成图在它的网页 Studio 里改和下载"
 note_en = "Requires an EasySociable account (easysociable auth login in the CLI); you edit and download the pages in its web Studio."
 checked = 2026-11-13
+
+[[skills]]
+repo = "Distinctfulhq/social-media-skills"
+desc = "六个社媒调研 skill：业务简报、拆解创作者爆款、整理购买前问题、把通讯拆成选题、排下周计划、复盘上周数据"
+desc_en = "Six research skills for social posts: a business brief, posts that beat each creator's usual, questions buyers ask before paying, newsletter angles, next week's plan and a review of last week."
+group = "research"
+platforms = ["x", "youtube", "tiktok", "instagram", "linkedin"]
+format = "skill"
+lang = "en"
+agents = ["claude-code", "codex", "cursor", "gemini-cli"]
+checked = 2026-12-07
