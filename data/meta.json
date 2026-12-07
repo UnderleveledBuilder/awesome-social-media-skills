@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-30",
+  "fetched_at": "2026-12-07",
   "repos": {
     "0731coderlee-sudo/wechat-publisher": {
       "archived": false,
@@ -23,10 +23,10 @@
       "forks": 20,
       "full_name": "0xNyk/xint",
       "license": "MIT",
-      "pushed_at": "2026-11-13",
+      "pushed_at": "2026-12-03",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 262,
+      "stars": 264,
       "status": "ok"
     },
     "0xSero/youtube-translate-skill": {
@@ -54,7 +54,7 @@
       "pushed_at": "2026-11-11",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 58,
+      "stars": 60,
       "status": "ok"
     },
     "3441293738/creatorhub": {
@@ -62,13 +62,13 @@
       "default_branch": "main",
       "description": "多平台内容监控·采集·搬运 一个 Web 面板管起抖音 / 小红书 / 快手 / 视频号 / TikTok / 哔哩哔哩 / Instagram / 海外小红书(rednote) / X(Twitter) / Facebook / YouTube",
       "first_seen": "2026-11-16",
-      "forks": 856,
+      "forks": 965,
       "full_name": "3441293738/creatorhub",
       "license": null,
-      "pushed_at": "2026-11-29",
+      "pushed_at": "2026-12-07",
       "skill_count": 0,
       "skill_count_truncated": false,
-      "stars": 4291,
+      "stars": 4783,
       "status": "ok"
     },
     "554022647henry-boop/xhs-ai-workflow": {
@@ -82,7 +82,7 @@
       "pushed_at": "2026-05-13",
       "skill_count": 0,
       "skill_count_truncated": false,
-      "stars": 39,
+      "stars": 40,
       "status": "ok"
     },
     "6667084/ai-short-video-skill": {
@@ -110,7 +110,7 @@
       "pushed_at": "2026-10-25",
       "skill_count": 10,
       "skill_count_truncated": false,
-      "stars": 145,
+      "stars": 146,
       "status": "ok"
     },
     "88lin/gzh-skill-kit": {
@@ -149,7 +149,7 @@
       "forks": 1,
       "full_name": "AIPMAndy/copyflow",
       "license": null,
-      "pushed_at": "2026-11-29",
+      "pushed_at": "2026-12-06",
       "skill_count": 1,
       "skill_count_truncated": false,
       "stars": 3,
@@ -174,10 +174,10 @@
       "default_branch": "main",
       "description": "Open-source multi-platform social media scheduler — compose once and publish to 9 networks in parallel, with live analytics, a unified inbox, and a REST API, CLI and MCP server for AI agents. Powers social0.app.",
       "first_seen": "2026-11-16",
-      "forks": 4,
+      "forks": 5,
       "full_name": "Abhishek-B-R/social0-oss",
       "license": "AGPL-3.0",
-      "pushed_at": "2026-11-29",
+      "pushed_at": "2026-12-06",
       "skill_count": 3,
       "skill_count_truncated": false,
       "stars": 9,
@@ -188,13 +188,13 @@
       "default_branch": "main",
       "description": "See why a draft sounds like AI and rewrite it in one of five voices: 55 named patterns, a 0 to 100 score, a fact check.",
       "first_seen": "2026-10-19",
-      "forks": 46,
+      "forks": 47,
       "full_name": "Aboudjem/humanizer-skill",
       "license": "MIT",
       "pushed_at": "2026-11-17",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 335,
+      "stars": 338,
       "status": "ok"
     },
     "Adytm404/treemation": {
@@ -214,15 +214,15 @@
     "Agents365-ai/video-podcast-maker": {
       "archived": false,
       "default_branch": "main",
-      "description": "Topic → 4K narrated video for coding agents. v5.3.0: local TTS (edge free + azure, no external engine), manifest-based Asset Engine, Remotion composition, cost-gated AI generation, Bilibili/YouTube/Xiaohongshu/Douyin/WeChat Channels",
+      "description": "Agent skill that turns a topic into a narrated explainer video.",
       "first_seen": "2026-10-19",
-      "forks": 183,
+      "forks": 182,
       "full_name": "Agents365-ai/video-podcast-maker",
       "license": "MIT",
-      "pushed_at": "2026-11-29",
-      "skill_count": 3,
+      "pushed_at": "2026-12-06",
+      "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 1737,
+      "stars": 1747,
       "status": "ok"
     },
     "AgriciDaniel/claude-youtube": {
@@ -230,13 +230,13 @@
       "default_branch": "main",
       "description": "Claude Code skill for YouTube creators — channel audits, video SEO, retention scripts, thumbnails, content strategy, Shorts optimization, analytics, monetization, and more.",
       "first_seen": "2026-10-19",
-      "forks": 176,
+      "forks": 189,
       "full_name": "AgriciDaniel/claude-youtube",
       "license": "MIT",
       "pushed_at": "2026-04-10",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 912,
+      "stars": 949,
       "status": "ok"
     },
     "AgriciDaniel/youtube-scout": {
@@ -244,13 +244,13 @@
       "default_branch": "main",
       "description": "Claude Code skill: one topic in, one ranked YouTube research workbook out. Searches YouTube Data API v3, ranks by views, engagement, momentum or breakout, and writes Videos, Channels, Summary, Comments and Transcripts sheets with hooks and replay hotspots. Appends into an existing social ads sheet.",
       "first_seen": "2026-10-19",
-      "forks": 14,
+      "forks": 18,
       "full_name": "AgriciDaniel/youtube-scout",
       "license": "MIT",
       "pushed_at": "2026-10-30",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 89,
+      "stars": 98,
       "status": "ok"
     },
     "Andrew-liu/snow-x": {
@@ -258,13 +258,13 @@
       "default_branch": "main",
       "description": "雪瑜 @xueyu1125 X(Twitter)运营skill",
       "first_seen": "2026-11-23",
-      "forks": 0,
+      "forks": 1,
       "full_name": "Andrew-liu/snow-x",
       "license": "MIT",
-      "pushed_at": "2026-11-15",
-      "skill_count": 2,
+      "pushed_at": "2026-12-02",
+      "skill_count": 7,
       "skill_count_truncated": false,
-      "stars": 3,
+      "stars": 5,
       "status": "ok"
     },
     "Anghelo12344567/Content-Critic": {
@@ -278,7 +278,7 @@
       "pushed_at": "2026-11-10",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 5,
+      "stars": 6,
       "status": "ok"
     },
     "Anning01/AIMedia": {
@@ -286,13 +286,13 @@
       "default_branch": "main",
       "description": "AIMedia 是一款自动抓取热点，AI创作文章，自动发布的集成软件。支持头条，小红书，公众号等",
       "first_seen": "2026-11-16",
-      "forks": 378,
+      "forks": 382,
       "full_name": "Anning01/AIMedia",
       "license": "Apache-2.0",
       "pushed_at": "2026-11-04",
       "skill_count": 0,
       "skill_count_truncated": false,
-      "stars": 2637,
+      "stars": 2646,
       "status": "ok"
     },
     "AstaBlackClove/posthive": {
@@ -303,10 +303,10 @@
       "forks": 9,
       "full_name": "AstaBlackClove/posthive",
       "license": "AGPL-3.0",
-      "pushed_at": "2026-11-29",
+      "pushed_at": "2026-12-06",
       "skill_count": 2,
       "skill_count_truncated": false,
-      "stars": 28,
+      "stars": 30,
       "status": "ok"
     },
     "Ayanlin1688/Minimax-H3-Tiktok-skill": {
@@ -314,13 +314,13 @@
       "default_branch": "main",
       "description": "MiniMax H3（海螺02）全类目 TikTok Shop 美区实拍带货提示词 Skill｜27 条铁律 + 36 项自检 + 七层真实感模型｜治多手/悬空/穿模/蜡像脸/固定痣/开头没人看｜20 品类实测全落位｜MIT 开源",
       "first_seen": "2026-11-16",
-      "forks": 0,
+      "forks": 1,
       "full_name": "Ayanlin1688/Minimax-H3-Tiktok-skill",
       "license": "MIT",
       "pushed_at": "2026-11-16",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 4,
+      "stars": 5,
       "status": "ok"
     },
     "Ayanlin1688/muse-Tiktok-Skill": {
@@ -331,10 +331,10 @@
       "forks": 1,
       "full_name": "Ayanlin1688/muse-Tiktok-Skill",
       "license": null,
-      "pushed_at": "2026-11-14",
+      "pushed_at": "2026-12-07",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 7,
+      "stars": 9,
       "status": "ok"
     },
     "AzenYes/leaderai-media-toolkit": {
@@ -345,10 +345,10 @@
       "forks": 19,
       "full_name": "AzenYes/leaderai-media-toolkit",
       "license": "MIT",
-      "pushed_at": "2026-11-06",
+      "pushed_at": "2026-12-03",
       "skill_count": 4,
       "skill_count_truncated": false,
-      "stars": 243,
+      "stars": 265,
       "status": "ok"
     },
     "BAIGUANGMEI/zhihu-cli": {
@@ -356,7 +356,7 @@
       "default_branch": "main",
       "description": "知乎命令行工具 — 在终端搜索问题、查看回答、发布文章、提问、想法（支持图文）、浏览热榜，支持二维码登录与Cookie登录",
       "first_seen": "2026-10-19",
-      "forks": 20,
+      "forks": 21,
       "full_name": "BAIGUANGMEI/zhihu-cli",
       "license": "Apache-2.0",
       "pushed_at": "2026-05-04",
@@ -390,7 +390,7 @@
       "pushed_at": "2026-11-07",
       "skill_count": 2,
       "skill_count_truncated": false,
-      "stars": 159,
+      "stars": 161,
       "status": "ok"
     },
     "BetaStreetOmnis/xhs_ai_publisher": {
@@ -398,7 +398,7 @@
       "default_branch": "main",
       "description": "AI-powered Xiaohongshu/Rednote content creation and publishing tool with PyQt desktop UI, FastAPI service, login-state reuse, preview publish, and automated browser workflows.",
       "first_seen": "2026-11-16",
-      "forks": 302,
+      "forks": 304,
       "full_name": "BetaStreetOmnis/xhs_ai_publisher",
       "license": "Apache-2.0",
       "pushed_at": "2026-11-03",
@@ -418,7 +418,7 @@
       "pushed_at": "2026-08-19",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 292,
+      "stars": 293,
       "status": "ok"
     },
     "Branding5/social-media-image-sizes": {
@@ -443,7 +443,7 @@
       "forks": 0,
       "full_name": "BrandonChin827/youtube-outliers-claude-code",
       "license": "MIT",
-      "pushed_at": "2026-11-03",
+      "pushed_at": "2026-12-04",
       "skill_count": 1,
       "skill_count_truncated": false,
       "stars": 3,
@@ -460,7 +460,7 @@
       "pushed_at": "2026-09-19",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 75,
+      "stars": 76,
       "status": "ok"
     },
     "ChristianDiBratto25/hattip-linkedin-os": {
@@ -468,13 +468,13 @@
       "default_branch": "main",
       "description": "A LinkedIn strategy and writing system for founders. Upload it to the Claude app as a skill and it interviews you, builds your strategy and helps you write posts.A guided, local-first LinkedIn strategy and writing system for Claude Code.",
       "first_seen": "2026-11-16",
-      "forks": 16,
+      "forks": 18,
       "full_name": "ChristianDiBratto25/hattip-linkedin-os",
       "license": "MIT",
-      "pushed_at": "2026-10-30",
+      "pushed_at": "2026-12-05",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 156,
+      "stars": 171,
       "status": "ok"
     },
     "CipherNoct/douyin-cli": {
@@ -482,13 +482,13 @@
       "default_branch": "main",
       "description": "基于 Bridge Framework 的抖音全自动评论管理工具。搜索视频、爬取全量评论（含嵌套回复）、AI 智能回复、运营仪表盘。",
       "first_seen": "2026-11-23",
-      "forks": 61,
+      "forks": 63,
       "full_name": "CipherNoct/douyin-cli",
       "license": "MIT",
       "pushed_at": "2026-11-26",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 318,
+      "stars": 329,
       "status": "ok"
     },
     "Clipcat-ai/clipcat-skill": {
@@ -496,13 +496,13 @@
       "default_branch": "main",
       "description": "AI TikTok Video Generator for Shop Sellers - find viral inspiration, replicate winning videos and publish to TikTok. | Codex, ChatGPT, Claude Code, OpenClaw",
       "first_seen": "2026-10-19",
-      "forks": 67,
+      "forks": 73,
       "full_name": "Clipcat-ai/clipcat-skill",
       "license": null,
       "pushed_at": "2026-10-24",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 604,
+      "stars": 628,
       "status": "ok"
     },
     "CodeGanHaoZ/CodeRin-skill": {
@@ -510,7 +510,7 @@
       "default_branch": "main",
       "description": "CodeRinSkill · 博客创作专家。把 282 篇原创、280 万阅读的技术写作经验，蒸馏成一个可随时调用的 AI 创作分身。技术深度覆盖前端 / AI / 面试题 / Rust，输出风格为「科技媒体报道 + 结构化技术教程」——有观点、有数据、不中立复读。  内置四种工作模式：公众号推文、AI 科技日报、技术博客与面试题解析、话题创作；配套选题矩阵、标题公式库、开场钩子技术、日报标准模板等完整写作框架，产出即可发布。  V2.3 起内置 Markdown 加粗高亮兼容规范与强制后处理管道，彻底解决微信公众号等渲染器中加粗断裂的顽疾，并提供开箱即用的验证脚本，一行命令检查全文是否达标。兼容 WorkBuddy / ClawHub / Claude Code 等 Agent 平台。",
       "first_seen": "2026-11-23",
-      "forks": 0,
+      "forks": 1,
       "full_name": "CodeGanHaoZ/CodeRin-skill",
       "license": "MIT",
       "pushed_at": "2026-11-17",
@@ -524,13 +524,13 @@
       "default_branch": "main",
       "description": "Clips Kitty: Free open-source AI video clipper. Local Opus Clip alternative (also Klap & Vizard) that turns Twitch, Kick & YouTube streams (GTA 6 too) into auto-captioned Shorts, Reels & TikToks, and can auto-post them 24/7 from a mini PC. Local AI (Ollama, Whisper): no usage or subscription fees. Or OpenRouter: a 2-hour VOD cost me 11 cents.",
       "first_seen": "2026-11-13",
-      "forks": 163,
+      "forks": 176,
       "full_name": "ColinGPT9/clips-studio",
-      "license": "AGPL-3.0",
-      "pushed_at": "2026-11-29",
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-06",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 764,
+      "stars": 816,
       "status": "ok"
     },
     "CoolerGit/HookLab": {
@@ -583,7 +583,7 @@
       "forks": 1,
       "full_name": "DevinChen2014/socialdatax-skills",
       "license": "MIT",
-      "pushed_at": "2026-11-23",
+      "pushed_at": "2026-12-04",
       "skill_count": 74,
       "skill_count_truncated": false,
       "stars": 6,
@@ -606,15 +606,15 @@
     "Evil0ctal/Douyin_TikTok_Download_API": {
       "archived": false,
       "default_branch": "main",
-      "description": "🚀 自托管的抖音、TikTok、B 站数据采集与无水印视频下载 API，支持 AI agent 通过 MCP 调用与离线语音转文字，Docker 一键部署。| Self-hosted TikTok, Douyin & Bilibili scraper and no-watermark video downloader — async REST API, MCP server for AI agents, CLI and web console, plus offline speech-to-text for downloaded videos. Self-healing identity pool, PostgreSQL archive, one docker compose up.",
+      "description": "🚀 自托管的抖音、TikTok 数据采集与无水印视频下载 API，支持 AI agent 通过 MCP 调用与离线语音转文字，Docker 一键部署。| Self-hosted TikTok & Douyin scraper and no-watermark video downloader — async REST API, MCP server for AI agents, CLI and web console, plus offline speech-to-text for downloaded videos. Self-healing identity pool, PostgreSQL archive, one docker compose up.",
       "first_seen": "2026-11-16",
-      "forks": 3001,
+      "forks": 3022,
       "full_name": "Evil0ctal/Douyin_TikTok_Download_API",
       "license": "Apache-2.0",
-      "pushed_at": "2026-11-20",
+      "pushed_at": "2026-12-06",
       "skill_count": 0,
       "skill_count_truncated": false,
-      "stars": 21620,
+      "stars": 21775,
       "status": "ok"
     },
     "FuzulsFriend/deep-research-post-engine": {
@@ -642,7 +642,7 @@
       "pushed_at": "2026-08-03",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 741,
+      "stars": 742,
       "status": "ok"
     },
     "GodModeAI2025/LinkedInOptimizer": {
@@ -653,10 +653,10 @@
       "forks": 2,
       "full_name": "GodModeAI2025/LinkedInOptimizer",
       "license": "MIT",
-      "pushed_at": "2026-11-01",
+      "pushed_at": "2026-12-01",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 17,
+      "stars": 19,
       "status": "ok"
     },
     "GreedyC/instagram-list-inspector": {
@@ -678,13 +678,13 @@
       "default_branch": "master",
       "description": "Let Claude (or any LLM) actually watch a video — scene-aware, deduplicated frames + transcript, from a URL or local file. Runs locally, MIT.",
       "first_seen": "2026-10-19",
-      "forks": 210,
+      "forks": 212,
       "full_name": "HUANGCHIHHUNGLeo/claude-real-video",
       "license": "MIT",
-      "pushed_at": "2026-11-20",
+      "pushed_at": "2026-12-04",
       "skill_count": 3,
       "skill_count_truncated": false,
-      "stars": 2361,
+      "stars": 2376,
       "status": "ok"
     },
     "Hao0321/claude-skill-social-post": {
@@ -692,13 +692,13 @@
       "default_branch": "main",
       "description": "A Claude Code skill by Hao (駱君昊) that learns your Facebook voice and auto-posts to FB / IG / Threads / X with a 14-day content calendar. Mega-viral validated: 80K reach / 448 likes / 500 comments on first post. Includes Day 2 flop postmortem.",
       "first_seen": "2026-10-19",
-      "forks": 190,
+      "forks": 192,
       "full_name": "Hao0321/claude-skill-social-post",
       "license": "MIT",
       "pushed_at": "2026-11-23",
       "skill_count": 2,
       "skill_count_truncated": false,
-      "stars": 910,
+      "stars": 922,
       "status": "ok"
     },
     "HeyChengC/vibe-knowledge-film": {
@@ -706,13 +706,13 @@
       "default_branch": "main",
       "description": "抖音爆款Vibe知识大赏知识短片skill，深度拆解爆款视频，复刻画风，导演分镜表，自动配音效，一键出片",
       "first_seen": "2026-10-19",
-      "forks": 147,
+      "forks": 157,
       "full_name": "HeyChengC/vibe-knowledge-film",
       "license": null,
-      "pushed_at": "2026-10-13",
+      "pushed_at": "2026-12-02",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 1680,
+      "stars": 1834,
       "status": "ok"
     },
     "HeyChengC/wallstreet-explainer": {
@@ -720,13 +720,13 @@
       "default_branch": "main",
       "description": "华尔街式财经/科技解读短片 skill：设计思路、风格语言，以及找片、截图、配音、渲染和混音工具。",
       "first_seen": "2026-11-16",
-      "forks": 232,
+      "forks": 245,
       "full_name": "HeyChengC/wallstreet-explainer",
       "license": null,
-      "pushed_at": "2026-11-20",
+      "pushed_at": "2026-12-02",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 1413,
+      "stars": 1510,
       "status": "ok"
     },
     "HoneyVid/skills": {
@@ -754,7 +754,7 @@
       "pushed_at": "2026-02-02",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 115,
+      "stars": 114,
       "status": "ok"
     },
     "JacopoMarini/linkedin-agent-italia": {
@@ -776,13 +776,13 @@
       "default_branch": "main",
       "description": "Thirteen Claude skills that run an Instagram account: Reels off 26 scored hook formulas, a viral research skill, a caption linter, and a humanizer. Free, MIT.",
       "first_seen": "2026-10-19",
-      "forks": 1712,
+      "forks": 1931,
       "full_name": "Jakeschincariol/instagram-agent-skill",
       "license": "MIT",
       "pushed_at": "2026-09-13",
       "skill_count": 13,
       "skill_count_truncated": false,
-      "stars": 10417,
+      "stars": 12415,
       "status": "ok"
     },
     "Jakeschincariol/linkedin-agent-skill": {
@@ -790,13 +790,13 @@
       "default_branch": "main",
       "description": "Eleven free Claude skills that run a LinkedIn account: posts off 21 hook formulas, comments, replies, profile score, weekly plan, and a humanizer that strips the AI fingerprint and scores the draft before it goes out.",
       "first_seen": "2026-10-19",
-      "forks": 662,
+      "forks": 695,
       "full_name": "Jakeschincariol/linkedin-agent-skill",
       "license": "MIT",
       "pushed_at": "2026-09-17",
       "skill_count": 11,
       "skill_count_truncated": false,
-      "stars": 4092,
+      "stars": 4292,
       "status": "ok"
     },
     "Jakeschincariol/youtube-agent-skill": {
@@ -804,13 +804,13 @@
       "default_branch": "main",
       "description": "Eleven Claude skills that run a YouTube channel: scripts off 21 hook formulas with a scored hook, title and thumbnail linted as one pairing, an edit decision list from your transcript, a retention reader that finds where viewers actually leave, a Shorts cutter, and a virality engine. Free, MIT.",
       "first_seen": "2026-10-19",
-      "forks": 2204,
+      "forks": 2437,
       "full_name": "Jakeschincariol/youtube-agent-skill",
       "license": "MIT",
       "pushed_at": "2026-09-16",
       "skill_count": 11,
       "skill_count_truncated": false,
-      "stars": 8073,
+      "stars": 9016,
       "status": "ok"
     },
     "Jamailar/Beav": {
@@ -818,13 +818,13 @@
       "default_branch": "main",
       "description": "小红书 AI 运营工作台｜小红书采集、评论区下载、素材库、选题、AI写作、小红书全域解决方案，开箱即用，一键安装，小红书AI工作台，自媒体素材库，AI写作+图片自动编排，小红书版OpenClaw、自媒体资产底座+AI工作台，支持小红书图文+小红书评论区下载、小红书AI创作工具、自媒体版WorkBuddy、抖音、小红书爬虫数据采集",
       "first_seen": "2026-10-19",
-      "forks": 322,
+      "forks": 328,
       "full_name": "Jamailar/Beav",
       "license": null,
-      "pushed_at": "2026-11-29",
+      "pushed_at": "2026-12-06",
       "skill_count": 16,
       "skill_count_truncated": false,
-      "stars": 2566,
+      "stars": 2642,
       "status": "ok"
     },
     "Jaycheng1103/chatgpt-video-editing-skills": {
@@ -832,13 +832,13 @@
       "default_branch": "main",
       "description": "用 ChatGPT／Codex 安裝 AI 剪輯環境，並依八大步驟完成可驗證的短影音剪輯。",
       "first_seen": "2026-10-19",
-      "forks": 106,
+      "forks": 107,
       "full_name": "Jaycheng1103/chatgpt-video-editing-skills",
       "license": "MIT",
       "pushed_at": "2026-11-24",
       "skill_count": 2,
       "skill_count_truncated": false,
-      "stars": 643,
+      "stars": 649,
       "status": "ok"
     },
     "Jesseovo/last30days-skill-cn": {
@@ -846,13 +846,13 @@
       "default_branch": "main",
       "description": "给 AI Agent 的中文互联网研究 Skill：检索 8 大平台最近 30 天的讨论，追踪跨平台热点，生成附原始来源的报告，并提供每日全网热榜。支持 Claude Code、Codex、OpenClaw。",
       "first_seen": "2026-10-19",
-      "forks": 225,
+      "forks": 233,
       "full_name": "Jesseovo/last30days-skill-cn",
       "license": null,
-      "pushed_at": "2026-11-24",
+      "pushed_at": "2026-12-01",
       "skill_count": 2,
       "skill_count_truncated": false,
-      "stars": 2274,
+      "stars": 2341,
       "status": "ok"
     },
     "Jian21311/account-diagnosis-skill": {
@@ -874,13 +874,13 @@
       "default_branch": "main",
       "description": "",
       "first_seen": "2026-10-19",
-      "forks": 3036,
+      "forks": 3060,
       "full_name": "JimLiu/baoyu-skills",
       "license": "MIT",
       "pushed_at": "2026-11-20",
       "skill_count": 23,
       "skill_count_truncated": false,
-      "stars": 28053,
+      "stars": 28257,
       "status": "ok"
     },
     "Jo6666887/say-then-publish": {
@@ -902,13 +902,13 @@
       "default_branch": "main",
       "description": "小红书/抖音/快手/视频号/B站 自媒体账号体检+爆款拆解工具。扫同赛道找对标、拆爆款为什么爆、诊断为什么没人看，顺手出可粘贴仿写初稿。支持带货电商模式。支持codex, claude code, workbuddy",
       "first_seen": "2026-10-19",
-      "forks": 42,
+      "forks": 45,
       "full_name": "JuneYaooo/social-account-doctor",
       "license": "MIT",
-      "pushed_at": "2026-09-19",
+      "pushed_at": "2026-12-05",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 399,
+      "stars": 415,
       "status": "ok"
     },
     "JuneYaooo/viral-structure-teardown": {
@@ -916,7 +916,7 @@
       "default_branch": "main",
       "description": "爆款拆解模板库：把爆款视频转写稿按钩子、留人、转折、转化标注结构，沉淀成写新脚本能套用的模板",
       "first_seen": "2026-11-16",
-      "forks": 0,
+      "forks": 1,
       "full_name": "JuneYaooo/viral-structure-teardown",
       "license": "Apache-2.0",
       "pushed_at": "2026-11-03",
@@ -936,7 +936,7 @@
       "pushed_at": "2026-04-25",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 220,
+      "stars": 224,
       "status": "ok"
     },
     "JustCarlos30/skills-videos-cortos": {
@@ -944,7 +944,7 @@
       "default_branch": "main",
       "description": "Skills en español para agentes de IA: cuestionar guiones, voz con Whisper, motion en Remotion, sonido y un content creator por módulos",
       "first_seen": "2026-11-16",
-      "forks": 6,
+      "forks": 7,
       "full_name": "JustCarlos30/skills-videos-cortos",
       "license": "MIT",
       "pushed_at": "2026-11-06",
@@ -964,7 +964,7 @@
       "pushed_at": "2026-06-09",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 89,
+      "stars": 90,
       "status": "ok"
     },
     "KKKKhazix/human-writing": {
@@ -972,13 +972,13 @@
       "default_branch": "main",
       "description": "让 AI 写的中文读起来像一个具体的人在说话。通用创作与改稿 Skill，开箱即用。",
       "first_seen": "2026-10-19",
-      "forks": 372,
+      "forks": 380,
       "full_name": "KKKKhazix/human-writing",
       "license": "MIT",
       "pushed_at": "2026-11-15",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 4805,
+      "stars": 4879,
       "status": "ok"
     },
     "KKKKhazix/khazix-skills": {
@@ -986,13 +986,13 @@
       "default_branch": "main",
       "description": "数字生命卡兹克开源的 AI Skills 合集 | Agent Skills: leader（帮你定义目标）, neat-freak 洁癖, hv-analysis, khazix-writer & more — Claude Code, Codex & 40+ agents",
       "first_seen": "2026-11-04",
-      "forks": 2380,
+      "forks": 2394,
       "full_name": "KKKKhazix/khazix-skills",
       "license": "MIT",
       "pushed_at": "2026-11-18",
       "skill_count": 6,
       "skill_count_truncated": false,
-      "stars": 22682,
+      "stars": 22825,
       "status": "ok"
     },
     "LDJ-creat/MediaManager": {
@@ -1014,13 +1014,13 @@
       "default_branch": "main",
       "description": "去 AI 味：去除简体中文 AI 写作痕迹 / Chinese humanizer skill",
       "first_seen": "2026-10-19",
-      "forks": 55,
+      "forks": 56,
       "full_name": "LifelongLazyLearner/qu-ai-wei",
       "license": "MIT",
-      "pushed_at": "2026-11-29",
+      "pushed_at": "2026-11-30",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 792,
+      "stars": 874,
       "status": "ok"
     },
     "Linked-API/linkedin-skills": {
@@ -1028,13 +1028,13 @@
       "default_branch": "main",
       "description": "LinkedIn automation skills for AI agents – sales, social selling, data extraction, and more.",
       "first_seen": "2026-10-19",
-      "forks": 19,
+      "forks": 20,
       "full_name": "Linked-API/linkedin-skills",
       "license": "MIT",
-      "pushed_at": "2026-11-19",
+      "pushed_at": "2026-11-30",
       "skill_count": 2,
       "skill_count_truncated": false,
-      "stars": 114,
+      "stars": 116,
       "status": "ok"
     },
     "LocoreMind/locoagent": {
@@ -1048,7 +1048,7 @@
       "pushed_at": "2026-06-27",
       "skill_count": 2,
       "skill_count_truncated": false,
-      "stars": 1082,
+      "stars": 1085,
       "status": "ok"
     },
     "Lulu-Eva/Eva-skill": {
@@ -1062,7 +1062,7 @@
       "pushed_at": "2026-09-19",
       "skill_count": 13,
       "skill_count_truncated": false,
-      "stars": 64,
+      "stars": 66,
       "status": "ok"
     },
     "MFAI-LAB/wechat-crayon-interactions": {
@@ -1076,7 +1076,7 @@
       "pushed_at": "2026-11-06",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 20,
+      "stars": 21,
       "status": "ok"
     },
     "MMhaidra/edit-reel": {
@@ -1115,7 +1115,7 @@
       "forks": 1,
       "full_name": "Marky-Team/marky-skills",
       "license": "Apache-2.0",
-      "pushed_at": "2026-11-25",
+      "pushed_at": "2026-12-06",
       "skill_count": 16,
       "skill_count_truncated": false,
       "stars": 5,
@@ -1126,13 +1126,13 @@
       "default_branch": "main",
       "description": "Claude Code skill: interview-first animated cartoon shorts (9:16) for YouTube Shorts, TikTok and Reels, rendered locally with SVG, headless Chrome and ffmpeg",
       "first_seen": "2026-11-16",
-      "forks": 1,
+      "forks": 2,
       "full_name": "Matteoikarieth96/cartoon-shorts-skill",
       "license": "MIT",
       "pushed_at": "2026-11-21",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 26,
+      "stars": 35,
       "status": "ok"
     },
     "Mira-AI-Tools/mira-skill": {
@@ -1143,7 +1143,7 @@
       "forks": 7,
       "full_name": "Mira-AI-Tools/mira-skill",
       "license": "MIT",
-      "pushed_at": "2026-11-23",
+      "pushed_at": "2026-11-30",
       "skill_count": 1,
       "skill_count_truncated": false,
       "stars": 74,
@@ -1154,13 +1154,13 @@
       "default_branch": "main",
       "description": "说人话｜中文优先的去 AI 味改写 skill：保事实、分场景、改完可直接发。Chinese-first rewrite skill for Codex / Claude Code / Cursor / ChatGPT — removes AI tone, preserves facts.",
       "first_seen": "2026-11-06",
-      "forks": 102,
+      "forks": 107,
       "full_name": "MrGeDiao/shuorenhua",
       "license": "MIT",
-      "pushed_at": "2026-11-29",
+      "pushed_at": "2026-12-06",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 2836,
+      "stars": 2947,
       "status": "ok"
     },
     "NanmiCoder/NewsCrawler": {
@@ -1185,7 +1185,7 @@
       "forks": 1,
       "full_name": "OMSociety/dsh-fishpai",
       "license": "MIT",
-      "pushed_at": "2026-11-26",
+      "pushed_at": "2026-12-01",
       "skill_count": 1,
       "skill_count_truncated": false,
       "stars": 6,
@@ -1196,13 +1196,13 @@
       "default_branch": "main",
       "description": "Free, copy-paste Claude skills that run your content growth factory — turn ideas + your NotebookLM memory into scroll-stopping Instagram reels. By Ootto.",
       "first_seen": "2026-10-19",
-      "forks": 101,
+      "forks": 113,
       "full_name": "Ootto-AI/claude-content-skills",
       "license": "MIT",
       "pushed_at": "2026-11-07",
       "skill_count": 55,
       "skill_count_truncated": false,
-      "stars": 616,
+      "stars": 656,
       "status": "ok"
     },
     "OrangeViolin/content-pipeline": {
@@ -1210,13 +1210,13 @@
       "default_branch": "main",
       "description": "AI-powered content production pipeline for creators. One prompt → multi-platform publishing. Claude Code Skill.",
       "first_seen": "2026-10-19",
-      "forks": 40,
+      "forks": 41,
       "full_name": "OrangeViolin/content-pipeline",
       "license": "MIT",
       "pushed_at": "2026-11-20",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 225,
+      "stars": 226,
       "status": "ok"
     },
     "Panniantong/Agent-Reach": {
@@ -1224,13 +1224,13 @@
       "default_branch": "main",
       "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
       "first_seen": "2026-11-05",
-      "forks": 10444,
+      "forks": 10646,
       "full_name": "Panniantong/Agent-Reach",
       "license": "MIT",
-      "pushed_at": "2026-11-24",
+      "pushed_at": "2026-12-04",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 115930,
+      "stars": 117665,
       "status": "ok"
     },
     "Pluviobyte/rnskill": {
@@ -1238,13 +1238,13 @@
       "default_branch": "main",
       "description": "雪踏乌云的 AI Agent Skills 集合",
       "first_seen": "2026-10-19",
-      "forks": 215,
+      "forks": 216,
       "full_name": "Pluviobyte/rnskill",
       "license": null,
       "pushed_at": "2026-09-21",
       "skill_count": 62,
       "skill_count_truncated": false,
-      "stars": 1777,
+      "stars": 1805,
       "status": "ok"
     },
     "PostLake/postlake-mcp": {
@@ -1286,7 +1286,7 @@
       "pushed_at": "2026-08-25",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 513,
+      "stars": 516,
       "status": "ok"
     },
     "ScrapeAtlas/social-media-agent-skills": {
@@ -1294,13 +1294,13 @@
       "default_branch": "main",
       "description": "Social media research skills for AI agents: outlier posts, comment mining, transcripts, ad library teardowns, influencer prospecting and social listening across TikTok, Instagram, YouTube, X, Reddit and LinkedIn. Claude Code plugin + MCP.",
       "first_seen": "2026-11-16",
-      "forks": 2,
+      "forks": 4,
       "full_name": "ScrapeAtlas/social-media-agent-skills",
       "license": "MIT",
-      "pushed_at": "2026-11-19",
+      "pushed_at": "2026-12-05",
       "skill_count": 17,
       "skill_count_truncated": false,
-      "stars": 49,
+      "stars": 73,
       "status": "ok"
     },
     "ScrapeCreators/social-media-research-skills": {
@@ -1308,13 +1308,13 @@
       "default_branch": "main",
       "description": "AI agent skills for social media research. Outlier posts, comment mining, competitor teardowns, ad libraries & trends across TikTok, Instagram, YouTube, Reddit, X, LinkedIn & more. Powered by ScrapeCreators. Works with Claude Code, Cursor, Codex, Gemini CLI.",
       "first_seen": "2026-10-19",
-      "forks": 339,
+      "forks": 363,
       "full_name": "ScrapeCreators/social-media-research-skills",
       "license": "MIT",
       "pushed_at": "2026-08-26",
       "skill_count": 13,
       "skill_count_truncated": false,
-      "stars": 8317,
+      "stars": 8951,
       "status": "ok"
     },
     "SpaceZephyr/creator-buddy": {
@@ -1322,13 +1322,13 @@
       "default_branch": "main",
       "description": "Creator Buddy: orchestrated Agent Skills for cross-platform content search, creator analysis, and viral trend research",
       "first_seen": "2026-10-19",
-      "forks": 289,
+      "forks": 296,
       "full_name": "SpaceZephyr/creator-buddy",
       "license": null,
       "pushed_at": "2026-08-26",
       "skill_count": 33,
       "skill_count_truncated": false,
-      "stars": 1999,
+      "stars": 2055,
       "status": "ok"
     },
     "SpaceZephyr/space-image": {
@@ -1342,7 +1342,7 @@
       "pushed_at": "2026-10-22",
       "skill_count": 2,
       "skill_count_truncated": false,
-      "stars": 88,
+      "stars": 89,
       "status": "ok"
     },
     "SyedBahjat/claude-stickman-shorts": {
@@ -1350,13 +1350,13 @@
       "default_branch": "main",
       "description": "Claude Code skill that makes stick-figure 'You Decide' story shorts and clones ANY video format (explainers, top-10s, quizzes, stories, long-form) for YouTube Shorts, TikTok & Reels. Script, animation, AI voices, captions, copyright-free SFX. Remotion.",
       "first_seen": "2026-11-16",
-      "forks": 5,
+      "forks": 6,
       "full_name": "SyedBahjat/claude-stickman-shorts",
       "license": "MIT",
       "pushed_at": "2026-11-09",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 25,
+      "stars": 38,
       "status": "ok"
     },
     "TaplioOfficial/taplio-linkedin-plugin": {
@@ -1367,7 +1367,7 @@
       "forks": 0,
       "full_name": "TaplioOfficial/taplio-linkedin-plugin",
       "license": "MIT",
-      "pushed_at": "2026-11-27",
+      "pushed_at": "2026-12-02",
       "skill_count": 28,
       "skill_count_truncated": false,
       "stars": 3,
@@ -1378,13 +1378,13 @@
       "default_branch": "master",
       "description": "为OPC/中小微企业量身打造的自媒体获客智能体",
       "first_seen": "2026-10-19",
-      "forks": 1485,
+      "forks": 1490,
       "full_name": "TeamWiseFlow/xiaobei",
       "license": null,
-      "pushed_at": "2026-11-20",
+      "pushed_at": "2026-12-06",
       "skill_count": 59,
       "skill_count_truncated": false,
-      "stars": 8767,
+      "stars": 8789,
       "status": "ok"
     },
     "TheNoumanDev/zero-dollar-studio": {
@@ -1406,13 +1406,13 @@
       "default_branch": "main",
       "description": "MIT 开源可商用的自媒体批量采集：小红书/抖音/快手/B站/微博/TikTok/X 搜索、详情、博主、评论、二级评论、媒体下载、断点续爬、词云、Web UI。Node-only, built on catbus.",
       "first_seen": "2026-11-16",
-      "forks": 1,
+      "forks": 2,
       "full_name": "Tommyapi/OpenMediaCrawl",
       "license": "MIT",
       "pushed_at": "2026-11-01",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 7,
+      "stars": 8,
       "status": "ok"
     },
     "TubeLabHQ/youtube-research-skills": {
@@ -1420,13 +1420,13 @@
       "default_branch": "main",
       "description": "AI agent skills for YouTube research. Outlier videos, niche finding & validation, competitor research, comment mining, title formulas, thumbnail concepts, script breakdowns, monetization gaps & sponsor prospecting. Powered by TubeLab. Works with Claude Code, Cursor, Codex, ChatGPT, Grok.",
       "first_seen": "2026-11-16",
-      "forks": 60,
+      "forks": 70,
       "full_name": "TubeLabHQ/youtube-research-skills",
       "license": "MIT",
       "pushed_at": "2026-11-21",
       "skill_count": 17,
       "skill_count_truncated": false,
-      "stars": 380,
+      "stars": 474,
       "status": "ok"
     },
     "Upload-Post/upload-post-larry-marketing-skill": {
@@ -1437,10 +1437,10 @@
       "forks": 13,
       "full_name": "Upload-Post/upload-post-larry-marketing-skill",
       "license": "MIT",
-      "pushed_at": "2026-11-16",
+      "pushed_at": "2026-11-30",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 47,
+      "stars": 50,
       "status": "ok"
     },
     "Upload-Post/upload-post-mcp": {
@@ -1448,10 +1448,10 @@
       "default_branch": "main",
       "description": "Model Context Protocol (MCP) server for Upload-Post — publish, schedule, analyze and manage social media from any MCP-compatible AI agent.",
       "first_seen": "2026-11-16",
-      "forks": 9,
+      "forks": 10,
       "full_name": "Upload-Post/upload-post-mcp",
       "license": "MIT",
-      "pushed_at": "2026-11-29",
+      "pushed_at": "2026-12-04",
       "skill_count": 0,
       "skill_count_truncated": false,
       "stars": 24,
@@ -1468,7 +1468,7 @@
       "pushed_at": "2026-11-27",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 42,
+      "stars": 43,
       "status": "ok"
     },
     "Viprasol-Tech/claude-video-editing-skills": {
@@ -1476,13 +1476,13 @@
       "default_branch": "main",
       "description": "Free, local AI video editor for Claude Code: 95 skills turn raw footage into finished Reels, Shorts and YouTube edits - auto cuts, captions (Hindi/Devanagari too), motion graphics, scene sequences, colour, sound mix, QC.",
       "first_seen": "2026-11-23",
-      "forks": 6,
+      "forks": 7,
       "full_name": "Viprasol-Tech/claude-video-editing-skills",
       "license": "MIT",
-      "pushed_at": "2026-11-29",
+      "pushed_at": "2026-12-02",
       "skill_count": 95,
       "skill_count_truncated": false,
-      "stars": 46,
+      "stars": 52,
       "status": "ok"
     },
     "Virlo-AI/Virlo-Agent-Plugin": {
@@ -1493,7 +1493,7 @@
       "forks": 5,
       "full_name": "Virlo-AI/Virlo-Agent-Plugin",
       "license": "MIT",
-      "pushed_at": "2026-11-27",
+      "pushed_at": "2026-12-04",
       "skill_count": 2,
       "skill_count_truncated": false,
       "stars": 6,
@@ -1510,7 +1510,7 @@
       "pushed_at": "2026-10-24",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 230,
+      "stars": 234,
       "status": "ok"
     },
     "WJZ-P/douyin-upload-mcp-skill": {
@@ -1524,7 +1524,7 @@
       "pushed_at": "2026-04-01",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 92,
+      "stars": 93,
       "status": "ok"
     },
     "Wanqiu12345/screenshot-infographic-skill": {
@@ -1552,7 +1552,7 @@
       "pushed_at": "2026-08-26",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 258,
+      "stars": 257,
       "status": "ok"
     },
     "WhiteTowerAI/cut-as-code": {
@@ -1566,7 +1566,7 @@
       "pushed_at": "2026-11-05",
       "skill_count": 10,
       "skill_count_truncated": false,
-      "stars": 43,
+      "stars": 52,
       "status": "ok"
     },
     "WoYun520/gif-factory": {
@@ -1574,13 +1574,13 @@
       "default_branch": "main",
       "description": "GIF 工厂：按风格制作像素、人物与宠物、粘土吉祥物、光栅卡与动态海报的 GIF Skill。",
       "first_seen": "2026-11-08",
-      "forks": 240,
+      "forks": 246,
       "full_name": "WoYun520/gif-factory",
       "license": "MIT",
       "pushed_at": "2026-11-20",
       "skill_count": 6,
       "skill_count_truncated": false,
-      "stars": 2145,
+      "stars": 2186,
       "status": "ok"
     },
     "XBuilderLAB/cheat-on-content": {
@@ -1588,13 +1588,13 @@
       "default_branch": "main",
       "description": "You're reading this. The skill predicted it. A workflow that turns every post into a calibrated experiment—score, blind-predict, retro, evolve. The future doesn't reward effort, it rewards those who see the pattern first. 1M followers in a month — not luck, system.",
       "first_seen": "2026-10-29",
-      "forks": 990,
+      "forks": 993,
       "full_name": "XBuilderLAB/cheat-on-content",
       "license": "MIT",
-      "pushed_at": "2026-11-23",
+      "pushed_at": "2026-11-30",
       "skill_count": 16,
       "skill_count_truncated": false,
-      "stars": 7658,
+      "stars": 7690,
       "status": "ok"
     },
     "Xiangyu-CAS/xiaohongshu-ops-skill": {
@@ -1602,13 +1602,13 @@
       "default_branch": "main",
       "description": "把Openclaw 变成小红书运营助手，帮你分析、选题、创作、复盘、复刻，甚至全面托管 ",
       "first_seen": "2026-10-19",
-      "forks": 284,
+      "forks": 289,
       "full_name": "Xiangyu-CAS/xiaohongshu-ops-skill",
       "license": null,
       "pushed_at": "2026-03-19",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 2648,
+      "stars": 2676,
       "status": "ok"
     },
     "Xquik-dev/x-twitter-scraper": {
@@ -1619,10 +1619,10 @@
       "forks": 25,
       "full_name": "Xquik-dev/x-twitter-scraper",
       "license": "MIT",
-      "pushed_at": "2026-11-25",
+      "pushed_at": "2026-12-01",
       "skill_count": 3,
       "skill_count_truncated": false,
-      "stars": 229,
+      "stars": 233,
       "status": "ok"
     },
     "XshuiAi/media-publish-check": {
@@ -1636,7 +1636,7 @@
       "pushed_at": "2026-07-22",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 73,
+      "stars": 74,
       "status": "ok"
     },
     "XuHo-IT/Content-Agent-Kit": {
@@ -1644,13 +1644,13 @@
       "default_branch": "main",
       "description": "Nói với AI bằng tiếng Việt → tìm chủ đề hot, soi đối thủ, viết bài, dựng video 9:16 với 130 template (có video kể chuyện, giọng đọc tiếng Việt), duyệt rồi mới đăng; kèm bộ công cụ chạy quảng cáo Facebook cho shop. Cài làm skill cho Claude Code hoặc dùng với Antigravity. Phần lớn miễn phí, MIT.",
       "first_seen": "2026-11-16",
-      "forks": 2,
+      "forks": 3,
       "full_name": "XuHo-IT/Content-Agent-Kit",
       "license": "MIT",
       "pushed_at": "2026-11-20",
       "skill_count": 32,
       "skill_count_truncated": false,
-      "stars": 10,
+      "stars": 11,
       "status": "ok"
     },
     "Yf040528/video-recreation-skill": {
@@ -1658,7 +1658,7 @@
       "default_branch": "main",
       "description": "五级质检 + 人物/商品一致性锚点 + 品牌片尾 + 285 个电商视频提示词模板：一条爆款视频 → 自动拆解/重写/生成/质检 → 可发布的二创成片｜Viral video recreation skill for Claude Code · Seedance / Kling · by FrameFlow (yimiagent.cn)",
       "first_seen": "2026-11-16",
-      "forks": 0,
+      "forks": 1,
       "full_name": "Yf040528/video-recreation-skill",
       "license": "MIT",
       "pushed_at": "2026-11-09",
@@ -1678,7 +1678,7 @@
       "pushed_at": "2026-11-17",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 8,
+      "stars": 9,
       "status": "ok"
     },
     "Youhai020616/douyin": {
@@ -1692,7 +1692,7 @@
       "pushed_at": "2026-11-09",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 75,
+      "stars": 83,
       "status": "ok"
     },
     "ZJU-REAL/Easel": {
@@ -1700,13 +1700,13 @@
       "default_branch": "main",
       "description": "An open-source AI agent for social media — discover trends, create content, publish everywhere, and learn what works across Xiaohongshu, Douyin, Zhihu, Bilibili, and more.🎨一个开源的 AI 社交媒体智能体——发现热点趋势、创作内容、一键发布至各大平台，并学习分析哪些内容真正有效，覆盖小红书、抖音、知乎、哔哩哔哩等平台。",
       "first_seen": "2026-10-19",
-      "forks": 829,
+      "forks": 858,
       "full_name": "ZJU-REAL/Easel",
       "license": "Apache-2.0",
-      "pushed_at": "2026-11-29",
+      "pushed_at": "2026-12-06",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 5006,
+      "stars": 5212,
       "status": "ok"
     },
     "ZOORO-NEW/qianjin-wechat-analyzer": {
@@ -1728,13 +1728,13 @@
       "default_branch": "main",
       "description": "YouTube Transcript API skills for AI agents. Get transcripts, search videos, browse channels. Works with OpenClaw, Hermes Agent, and other agent runtimes.",
       "first_seen": "2026-10-19",
-      "forks": 153,
+      "forks": 157,
       "full_name": "ZeroPointRepo/youtube-skills",
       "license": "MIT",
       "pushed_at": "2026-11-03",
       "skill_count": 12,
       "skill_count_truncated": false,
-      "stars": 1244,
+      "stars": 1259,
       "status": "ok"
     },
     "ZhongQuinnKing/caishi": {
@@ -1762,7 +1762,7 @@
       "pushed_at": "2026-11-22",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 99,
+      "stars": 105,
       "status": "ok"
     },
     "aaronyi97/sourceboard": {
@@ -1784,13 +1784,13 @@
       "default_branch": "main",
       "description": "B站 MCP Server - 支持搜索/评论/字幕/弹幕/回复",
       "first_seen": "2026-11-02",
-      "forks": 36,
+      "forks": 39,
       "full_name": "adoresever/bilibili-mcp",
       "license": "MIT",
       "pushed_at": "2026-03-11",
       "skill_count": 0,
       "skill_count_truncated": false,
-      "stars": 203,
+      "stars": 210,
       "status": "ok"
     },
     "adrianpunk/Punk-Posters": {
@@ -1801,10 +1801,10 @@
       "forks": 140,
       "full_name": "adrianpunk/Punk-Posters",
       "license": null,
-      "pushed_at": "2026-11-04",
+      "pushed_at": "2026-12-06",
       "skill_count": 3,
       "skill_count_truncated": false,
-      "stars": 1507,
+      "stars": 1520,
       "status": "ok"
     },
     "adsorgcn/WorkBuddy": {
@@ -1812,13 +1812,13 @@
       "default_branch": "main",
       "description": "iLang 专家与技能的 GitHub 安装源，海外版 WorkBuddy 可直接装：公众号爆文结构专家 v2.0（素材进稿子出，12 项自查，内置去 AI 味）· iLang experts & skills for WorkBuddy, installable from GitHub",
       "first_seen": "2026-11-16",
-      "forks": 44,
+      "forks": 43,
       "full_name": "adsorgcn/WorkBuddy",
       "license": "MIT",
-      "pushed_at": "2026-11-29",
+      "pushed_at": "2026-12-06",
       "skill_count": 7,
       "skill_count_truncated": false,
-      "stars": 140,
+      "stars": 149,
       "status": "ok"
     },
     "ahang008/ah-douyin-clean-downloader": {
@@ -1826,13 +1826,13 @@
       "default_branch": "main",
       "description": "把抖音链接或口令直接交给 Codex，下载无平台角标原视频并按博主自动归档",
       "first_seen": "2026-10-19",
-      "forks": 41,
+      "forks": 40,
       "full_name": "ahang008/ah-douyin-clean-downloader",
       "license": null,
       "pushed_at": "2026-11-14",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 258,
+      "stars": 259,
       "status": "ok"
     },
     "ahang008/ah-skills": {
@@ -1874,7 +1874,7 @@
       "pushed_at": "2026-11-09",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 4,
+      "stars": 5,
       "status": "ok"
     },
     "aiworkskills/wechat-article-skills": {
@@ -1882,13 +1882,13 @@
       "default_branch": "main",
       "description": "微信公众号 AI 运营助手 | 选题、写稿、审稿、排版、配图、发布全流程 Skill，支持 OpenClaw / Claude Code / Cursor / Codex",
       "first_seen": "2026-10-19",
-      "forks": 112,
+      "forks": 113,
       "full_name": "aiworkskills/wechat-article-skills",
       "license": "Apache-2.0",
       "pushed_at": "2026-09-23",
       "skill_count": 9,
       "skill_count_truncated": false,
-      "stars": 777,
+      "stars": 791,
       "status": "ok"
     },
     "alchaincyf/x-mentor-skill": {
@@ -1896,13 +1896,13 @@
       "default_branch": "master",
       "description": "X导师.skill — 女娲的第一个「非人类」作品。蒸馏6位顶级X创作者方法论 + 开源算法数据，提炼完整的选题-写作-增长操作手册。Made with 女娲.skill",
       "first_seen": "2026-10-19",
-      "forks": 206,
+      "forks": 207,
       "full_name": "alchaincyf/x-mentor-skill",
       "license": "MIT",
-      "pushed_at": "2026-10-13",
+      "pushed_at": "2026-12-05",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 1355,
+      "stars": 1363,
       "status": "ok"
     },
     "alexliyu7352/for-you-skills": {
@@ -1922,15 +1922,15 @@
     "alisadiq-ai/favstash-ai-video-editing-skills": {
       "archived": false,
       "default_branch": "main",
-      "description": "Create Instagram Reels, TikToks and YouTube Shorts with adaptive AI editing, captions and motion graphics. Connect FavStash for planning, publishing and analytics.",
+      "description": "AI video editing skills for Claude Code and Codex: Reels, TikToks, Shorts and YouTube explainers in 99 film looks, watched live in FavStash Studio.",
       "first_seen": "2026-11-16",
       "forks": 19,
       "full_name": "alisadiq-ai/favstash-ai-video-editing-skills",
       "license": "Apache-2.0",
-      "pushed_at": "2026-11-26",
+      "pushed_at": "2026-12-04",
       "skill_count": 7,
       "skill_count_truncated": false,
-      "stars": 118,
+      "stars": 134,
       "status": "ok"
     },
     "andyhuo520/digital-human-koubo": {
@@ -1938,13 +1938,13 @@
       "default_branch": "main",
       "description": "AI digital-human talking-head videos from one photo: Renoise MCP generation + 5 editing styles + 48 creator-grade packaging components. Agent skill for Claude Code / Codex / OpenClaw / WorkBuddy …",
       "first_seen": "2026-10-26",
-      "forks": 513,
+      "forks": 524,
       "full_name": "andyhuo520/digital-human-koubo",
       "license": "MIT",
       "pushed_at": "2026-10-31",
       "skill_count": 2,
       "skill_count_truncated": false,
-      "stars": 2280,
+      "stars": 2319,
       "status": "ok"
     },
     "annapodobrazhnykh/reels-kit": {
@@ -1958,7 +1958,7 @@
       "pushed_at": "2026-11-19",
       "skill_count": 4,
       "skill_count_truncated": false,
-      "stars": 11,
+      "stars": 13,
       "status": "ok"
     },
     "anthonyhann/xhs-workflow-skill": {
@@ -1980,13 +1980,13 @@
       "default_branch": "main",
       "description": "Upload, Update or Schedule videos on Youtube with the help of AI",
       "first_seen": "2026-11-16",
-      "forks": 31,
+      "forks": 33,
       "full_name": "anwerj/youtube-uploader-mcp",
       "license": "MIT",
       "pushed_at": "2026-11-22",
       "skill_count": 0,
       "skill_count_truncated": false,
-      "stars": 75,
+      "stars": 78,
       "status": "ok"
     },
     "apidojo-io/social-media-skills": {
@@ -2000,7 +2000,7 @@
       "pushed_at": "2026-09-02",
       "skill_count": 3,
       "skill_count_truncated": false,
-      "stars": 6,
+      "stars": 7,
       "status": "ok"
     },
     "apismith-labs/instagram-ai-agent-skills": {
@@ -2022,13 +2022,13 @@
       "default_branch": "main",
       "description": "Claude Code skill: turn a long Twitch / YouTube / Kick stream into ready-to-post vertical clips (facecam on top, captions, hook, post text). Windows and Mac, English and Russian, no API keys.",
       "first_seen": "2026-11-23",
-      "forks": 9,
+      "forks": 12,
       "full_name": "arcticloud/ai-stream-clipper",
       "license": "MIT",
       "pushed_at": "2026-11-19",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 38,
+      "stars": 44,
       "status": "ok"
     },
     "artemisln/edit-reel": {
@@ -2050,7 +2050,7 @@
       "default_branch": "main",
       "description": "灵造 Skill：给 Agent 使用的小红书、抖音、公众号创作者公开内容研究工作流",
       "first_seen": "2026-10-19",
-      "forks": 35,
+      "forks": 36,
       "full_name": "atian-create/lingzao-skill",
       "license": "MIT-0",
       "pushed_at": "2026-07-02",
@@ -2064,13 +2064,13 @@
       "default_branch": "main",
       "description": "xiaohongshu-mcp skills",
       "first_seen": "2026-10-19",
-      "forks": 48,
+      "forks": 49,
       "full_name": "autoclaw-cc/xiaohongshu-mcp-skills",
       "license": "MIT",
       "pushed_at": "2026-03-05",
       "skill_count": 9,
       "skill_count_truncated": false,
-      "stars": 281,
+      "stars": 282,
       "status": "ok"
     },
     "autoclaw-cc/xiaohongshu-skills": {
@@ -2078,13 +2078,13 @@
       "default_branch": "main",
       "description": "xiaohongshu-skills",
       "first_seen": "2026-10-19",
-      "forks": 249,
+      "forks": 251,
       "full_name": "autoclaw-cc/xiaohongshu-skills",
       "license": "MIT",
       "pushed_at": "2026-05-23",
       "skill_count": 6,
       "skill_count_truncated": false,
-      "stars": 2072,
+      "stars": 2087,
       "status": "ok"
     },
     "avisii1680769-cell/livestream-clip-editor": {
@@ -2112,7 +2112,7 @@
       "pushed_at": "2026-06-26",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 575,
+      "stars": 579,
       "status": "ok"
     },
     "baijunjie/x-social-skill": {
@@ -2168,7 +2168,7 @@
       "pushed_at": "2026-11-20",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 6,
+      "stars": 7,
       "status": "ok"
     },
     "benjaminb10/viewlify-mcp": {
@@ -2179,10 +2179,10 @@
       "forks": 0,
       "full_name": "benjaminb10/viewlify-mcp",
       "license": "MIT",
-      "pushed_at": "2026-11-19",
+      "pushed_at": "2026-12-06",
       "skill_count": 3,
       "skill_count_truncated": false,
-      "stars": 0,
+      "stars": 1,
       "status": "ok"
     },
     "biliup/biliup": {
@@ -2190,13 +2190,13 @@
       "default_branch": "master",
       "description": "自动直播录制、投稿、twitch、ytb频道搬运工具。命令行投稿(B站)和视频下载工具，提供多种登录方式，支持多p。边录边传0落盘",
       "first_seen": "2026-11-16",
-      "forks": 700,
+      "forks": 703,
       "full_name": "biliup/biliup",
       "license": "MIT",
-      "pushed_at": "2026-11-29",
+      "pushed_at": "2026-12-06",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 5683,
+      "stars": 5699,
       "status": "ok"
     },
     "blacktwist/social-media-skills": {
@@ -2204,13 +2204,13 @@
       "default_branch": "main",
       "description": "AI agent skills for social media content strategy, creation, and analysis across text-first platforms",
       "first_seen": "2026-10-19",
-      "forks": 112,
+      "forks": 113,
       "full_name": "blacktwist/social-media-skills",
       "license": "MIT",
       "pushed_at": "2026-11-05",
       "skill_count": 14,
       "skill_count_truncated": false,
-      "stars": 690,
+      "stars": 702,
       "status": "ok"
     },
     "blader/humanizer": {
@@ -2218,13 +2218,13 @@
       "default_branch": "main",
       "description": "Agent skill that removes signs of AI-generated writing from text",
       "first_seen": "2026-10-19",
-      "forks": 5903,
+      "forks": 6140,
       "full_name": "blader/humanizer",
       "license": "MIT",
       "pushed_at": "2026-11-19",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 75021,
+      "stars": 77734,
       "status": "ok"
     },
     "blixvip/easyedit": {
@@ -2274,13 +2274,13 @@
       "default_branch": "main",
       "description": "Social media content research and marketing skills for Claude Code and Cowork",
       "first_seen": "2026-10-19",
-      "forks": 54,
+      "forks": 55,
       "full_name": "bradautomates/head-of-content",
       "license": "MIT",
       "pushed_at": "2026-01-23",
       "skill_count": 6,
       "skill_count_truncated": false,
-      "stars": 340,
+      "stars": 346,
       "status": "ok"
     },
     "brianacevedo2001-lab/Skill-Editor-IA": {
@@ -2319,7 +2319,7 @@
       "forks": 2,
       "full_name": "bulkpublish/bulkpublish-ai-toolkit",
       "license": "MIT",
-      "pushed_at": "2026-11-28",
+      "pushed_at": "2026-12-04",
       "skill_count": 38,
       "skill_count_truncated": false,
       "stars": 2,
@@ -2336,7 +2336,7 @@
       "pushed_at": "2026-11-10",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 8,
+      "stars": 9,
       "status": "ok"
     },
     "caodoris471/blogger-video-pipeline": {
@@ -2344,10 +2344,10 @@
       "default_branch": "main",
       "description": "🔥 对标博主视频批量采集 → 逐字稿与改写脚本：面向自媒体创作者、编导和内容运营，按时间与互动指标筛选视频，批量下载、Whisper 转写并改写。提供视频号、小红书、抖音、B站、快手、YouTube、TikTok、Instagram 八平台流程（AI Skill）。",
       "first_seen": "2026-11-16",
-      "forks": 1,
+      "forks": 3,
       "full_name": "caodoris471/blogger-video-pipeline",
       "license": null,
-      "pushed_at": "2026-11-05",
+      "pushed_at": "2026-12-03",
       "skill_count": 1,
       "skill_count_truncated": false,
       "stars": 5,
@@ -2358,13 +2358,13 @@
       "default_branch": "master",
       "description": "🔥 自媒体素材收集 → 选题、改写稿与飞书素材库：面向持续更新账号的创作者和内容团队，串联日常链接、对标博主视频与行业资讯，按人设改写并写入飞书。可配置赛道、栏目、信源与筛选规则，内置八平台视频采集引擎（WorkBuddy Skill）。",
       "first_seen": "2026-11-16",
-      "forks": 5,
+      "forks": 9,
       "full_name": "caodoris471/self-media-content-base",
       "license": null,
       "pushed_at": "2026-11-04",
       "skill_count": 2,
       "skill_count_truncated": false,
-      "stars": 17,
+      "stars": 19,
       "status": "ok"
     },
     "charlie947/motion-graphics-skills": {
@@ -2372,13 +2372,13 @@
       "default_branch": "main",
       "description": "13 Claude Code skills for launch-grade motion graphics. Every frame is code. No After Effects, no video generator.",
       "first_seen": "2026-10-19",
-      "forks": 111,
+      "forks": 114,
       "full_name": "charlie947/motion-graphics-skills",
       "license": "MIT",
       "pushed_at": "2026-10-11",
       "skill_count": 15,
       "skill_count_truncated": false,
-      "stars": 864,
+      "stars": 925,
       "status": "ok"
     },
     "charlie947/social-media-skills": {
@@ -2386,13 +2386,13 @@
       "default_branch": "main",
       "description": "",
       "first_seen": "2026-10-19",
-      "forks": 1037,
+      "forks": 1047,
       "full_name": "charlie947/social-media-skills",
       "license": "MIT",
       "pushed_at": "2026-10-18",
       "skill_count": 17,
       "skill_count_truncated": false,
-      "stars": 4830,
+      "stars": 4880,
       "status": "ok"
     },
     "chengyi-ai/cy-carousel-skill": {
@@ -2400,13 +2400,13 @@
       "default_branch": "main",
       "description": "图文轮播 Skill（cy-carousel）：给一个选题，查证、找素材、排版、检查、打包，交付封面＋10 页",
       "first_seen": "2026-10-27",
-      "forks": 60,
+      "forks": 61,
       "full_name": "chengyi-ai/cy-carousel-skill",
       "license": null,
       "pushed_at": "2026-11-13",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 449,
+      "stars": 454,
       "status": "ok"
     },
     "chengyi-ai/douyin-image-post-scheduler": {
@@ -2428,13 +2428,13 @@
       "default_branch": "main",
       "description": "保留视频内嵌字幕，精确取帧并生成 3:4 社交长图的 Agent Skill",
       "first_seen": "2026-10-31",
-      "forks": 295,
+      "forks": 296,
       "full_name": "chengyi-ai/native-subtitle-quote-image",
       "license": "MIT",
       "pushed_at": "2026-11-06",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 3016,
+      "stars": 3037,
       "status": "ok"
     },
     "chenjin-cmd/agent-skills-launch-pack_": {
@@ -2448,7 +2448,7 @@
       "pushed_at": "2026-07-08",
       "skill_count": 5,
       "skill_count_truncated": false,
-      "stars": 617,
+      "stars": 620,
       "status": "ok"
     },
     "chenjin-cmd/xhs-virtual-product": {
@@ -2456,13 +2456,13 @@
       "default_branch": "main",
       "description": "xhs-virtual-product",
       "first_seen": "2026-10-19",
-      "forks": 123,
+      "forks": 128,
       "full_name": "chenjin-cmd/xhs-virtual-product",
       "license": "MIT",
       "pushed_at": "2026-09-30",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 911,
+      "stars": 946,
       "status": "ok"
     },
     "chenxiachan/xhs-claude-skills": {
@@ -2476,7 +2476,7 @@
       "pushed_at": "2026-08-14",
       "skill_count": 4,
       "skill_count_truncated": false,
-      "stars": 436,
+      "stars": 438,
       "status": "ok"
     },
     "chubbyguan/chubbyskills": {
@@ -2484,13 +2484,13 @@
       "default_branch": "main",
       "description": "把中文全渠道内容（抖音 / B站 / 小红书 / 公众号 / X / 播客）采集进个人知识库的 14 个 AI Skill：图文存图、视频转文字稿、字幕优先免 GPU、RSS/YouTube 订阅调度与每日情报简报，附带知识库 MCP server。｜ Ingest Chinese content into your personal knowledge base — image/video routing, subtitle-first transcription, feed subscriptions with daily digests, and a KB MCP server.",
       "first_seen": "2026-10-19",
-      "forks": 156,
+      "forks": 159,
       "full_name": "chubbyguan/chubbyskills",
       "license": "MIT",
       "pushed_at": "2026-10-14",
       "skill_count": 14,
       "skill_count_truncated": false,
-      "stars": 1356,
+      "stars": 1366,
       "status": "ok"
     },
     "cloudy-sfu/MCP-rednote-assistant": {
@@ -2532,7 +2532,7 @@
       "pushed_at": "2026-08-08",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 347,
+      "stars": 348,
       "status": "ok"
     },
     "cv-cat/catbus": {
@@ -2540,13 +2540,13 @@
       "default_branch": "master",
       "description": "一个命令操作小红书、抖音、TikTok、B 站、快手、微博、闲鱼、淘宝、京东、X：统一的命令与 JSON 输出，给人和 AI Agent 用",
       "first_seen": "2026-10-19",
-      "forks": 209,
+      "forks": 214,
       "full_name": "cv-cat/catbus",
       "license": "MIT",
-      "pushed_at": "2026-11-25",
+      "pushed_at": "2026-12-02",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 668,
+      "stars": 681,
       "status": "ok"
     },
     "cyberxiaowan/xiaowan-wechat-layout-skill": {
@@ -2560,7 +2560,7 @@
       "pushed_at": "2026-10-21",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 150,
+      "stars": 159,
       "status": "ok"
     },
     "daily-growth-signals/seo-signal-skills": {
@@ -2571,7 +2571,7 @@
       "forks": 2,
       "full_name": "daily-growth-signals/seo-signal-skills",
       "license": "MIT",
-      "pushed_at": "2026-11-26",
+      "pushed_at": "2026-12-03",
       "skill_count": 1,
       "skill_count_truncated": false,
       "stars": 16,
@@ -2602,7 +2602,7 @@
       "pushed_at": "2026-10-30",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 4,
+      "stars": 5,
       "status": "ok"
     },
     "data-x-api/skills": {
@@ -2613,8 +2613,8 @@
       "forks": 0,
       "full_name": "data-x-api/skills",
       "license": "MIT",
-      "pushed_at": "2026-11-29",
-      "skill_count": 49,
+      "pushed_at": "2026-12-06",
+      "skill_count": 50,
       "skill_count_truncated": false,
       "stars": 0,
       "status": "ok"
@@ -2638,13 +2638,13 @@
       "default_branch": "main",
       "description": "AI 自動剪輯工作區：放好素材，用白話文跟 Claude Code、Codex、MiniMax Code、Cursor 說「剪乾淨」「做成片」，自動剪 NG、照講稿上字幕、加資訊卡與情境動畫、配音效。Open-source AI video editing workspace for talking-head videos, built on HyperFrames.",
       "first_seen": "2026-11-16",
-      "forks": 11,
+      "forks": 13,
       "full_name": "dean9703111/auto-edit-workspace",
       "license": "MIT",
-      "pushed_at": "2026-11-27",
-      "skill_count": 9,
+      "pushed_at": "2026-12-06",
+      "skill_count": 10,
       "skill_count_truncated": false,
-      "stars": 76,
+      "stars": 100,
       "status": "ok"
     },
     "dengxianghua888-ops/reel-scribe": {
@@ -2655,7 +2655,7 @@
       "forks": 0,
       "full_name": "dengxianghua888-ops/reel-scribe",
       "license": null,
-      "pushed_at": "2026-11-29",
+      "pushed_at": "2026-12-06",
       "skill_count": 71,
       "skill_count_truncated": false,
       "stars": 4,
@@ -2669,10 +2669,10 @@
       "forks": 74,
       "full_name": "dongbeixiaohuo/writing-agent",
       "license": "MIT",
-      "pushed_at": "2026-11-29",
+      "pushed_at": "2026-12-06",
       "skill_count": 3,
       "skill_count_truncated": false,
-      "stars": 468,
+      "stars": 472,
       "status": "ok"
     },
     "dontbesilent2025/dbskill": {
@@ -2680,13 +2680,13 @@
       "default_branch": "main",
       "description": "dontbesilent 的商业诊断 Skills",
       "first_seen": "2026-10-19",
-      "forks": 1346,
+      "forks": 1352,
       "full_name": "dontbesilent2025/dbskill",
       "license": null,
-      "pushed_at": "2026-11-27",
+      "pushed_at": "2026-12-05",
       "skill_count": 39,
       "skill_count_truncated": false,
-      "stars": 11618,
+      "stars": 11674,
       "status": "ok"
     },
     "dorukardahan/twitterapi-io-skill": {
@@ -2697,7 +2697,7 @@
       "forks": 0,
       "full_name": "dorukardahan/twitterapi-io-skill",
       "license": "MIT",
-      "pushed_at": "2026-11-13",
+      "pushed_at": "2026-12-02",
       "skill_count": 2,
       "skill_count_truncated": false,
       "stars": 7,
@@ -2714,7 +2714,7 @@
       "pushed_at": "2026-07-20",
       "skill_count": 2,
       "skill_count_truncated": false,
-      "stars": 256,
+      "stars": 257,
       "status": "ok"
     },
     "dososo/blcaptain-style-skill": {
@@ -2728,7 +2728,7 @@
       "pushed_at": "2026-07-08",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 189,
+      "stars": 193,
       "status": "ok"
     },
     "douglasjunior/video-maker-skill": {
@@ -2764,13 +2764,13 @@
       "default_branch": "main",
       "description": "自动化上传视频到社交媒体：抖音、小红书、视频号、tiktok、youtube、bilibili",
       "first_seen": "2026-10-19",
-      "forks": 2900,
+      "forks": 2935,
       "full_name": "dreammis/social-auto-upload",
       "license": "MIT",
       "pushed_at": "2026-11-27",
       "skill_count": 19,
       "skill_count_truncated": false,
-      "stars": 17113,
+      "stars": 17306,
       "status": "ok"
     },
     "enricpedro/factum-skills": {
@@ -2781,10 +2781,10 @@
       "forks": 4,
       "full_name": "enricpedro/factum-skills",
       "license": null,
-      "pushed_at": "2026-11-26",
-      "skill_count": 1,
+      "pushed_at": "2026-12-03",
+      "skill_count": 3,
       "skill_count_truncated": false,
-      "stars": 19,
+      "stars": 20,
       "status": "ok"
     },
     "epiral/bb-browser": {
@@ -2798,7 +2798,7 @@
       "pushed_at": "2026-05-29",
       "skill_count": 2,
       "skill_count_truncated": false,
-      "stars": 6269,
+      "stars": 6263,
       "status": "ok"
     },
     "evogr1/kestrel": {
@@ -2826,7 +2826,7 @@
       "pushed_at": "2026-05-18",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 1088,
+      "stars": 1093,
       "status": "ok"
     },
     "fermaziero/estudio-de-conteudo-ia": {
@@ -2924,7 +2924,7 @@
       "pushed_at": "2026-05-21",
       "skill_count": 7,
       "skill_count_truncated": false,
-      "stars": 173,
+      "stars": 175,
       "status": "ok"
     },
     "gallagherjas/everyone-content": {
@@ -2952,7 +2952,7 @@
       "pushed_at": "2026-05-27",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 477,
+      "stars": 476,
       "status": "ok"
     },
     "geekjourneyx/md2wechat-skill": {
@@ -2963,10 +2963,10 @@
       "forks": 425,
       "full_name": "geekjourneyx/md2wechat-skill",
       "license": null,
-      "pushed_at": "2026-11-27",
+      "pushed_at": "2026-12-04",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 3832,
+      "stars": 3837,
       "status": "ok"
     },
     "ghostfeed-ai/skills": {
@@ -2974,13 +2974,13 @@
       "default_branch": "main",
       "description": "Claude skills and plugin for AI video ads, song ads, UGC videos and TikTok slideshows. Runs on the Ghostfeed MCP server.",
       "first_seen": "2026-11-23",
-      "forks": 1,
+      "forks": 4,
       "full_name": "ghostfeed-ai/skills",
       "license": "MIT",
       "pushed_at": "2026-11-17",
       "skill_count": 19,
       "skill_count_truncated": false,
-      "stars": 4,
+      "stars": 17,
       "status": "ok"
     },
     "gitroomhq/postiz-agent": {
@@ -2988,13 +2988,13 @@
       "default_branch": "main",
       "description": "Postiz Agents CLI - connect it to Claude / OpenClaw / etc, to schedule social media posts 🤖",
       "first_seen": "2026-10-19",
-      "forks": 130,
+      "forks": 136,
       "full_name": "gitroomhq/postiz-agent",
       "license": null,
       "pushed_at": "2026-11-18",
       "skill_count": 2,
       "skill_count_truncated": false,
-      "stars": 600,
+      "stars": 609,
       "status": "ok"
     },
     "gitroomhq/postiz-app": {
@@ -3002,13 +3002,13 @@
       "default_branch": "main",
       "description": "📨 The ultimate agentic social media scheduling tool 🤖",
       "first_seen": "2026-10-19",
-      "forks": 8186,
+      "forks": 8333,
       "full_name": "gitroomhq/postiz-app",
       "license": "AGPL-3.0",
-      "pushed_at": "2026-11-29",
+      "pushed_at": "2026-12-06",
       "skill_count": 0,
       "skill_count_truncated": false,
-      "stars": 42678,
+      "stars": 43201,
       "status": "ok"
     },
     "guage1029/guage-write-flow": {
@@ -3033,10 +3033,10 @@
       "forks": 12,
       "full_name": "gustavomenani/editing-gameplay-montages",
       "license": null,
-      "pushed_at": "2026-11-04",
+      "pushed_at": "2026-12-03",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 82,
+      "stars": 86,
       "status": "ok"
     },
     "gybin02/easypost": {
@@ -3047,10 +3047,10 @@
       "forks": 3,
       "full_name": "gybin02/easypost",
       "license": "MIT",
-      "pushed_at": "2026-11-27",
+      "pushed_at": "2026-12-06",
       "skill_count": 9,
       "skill_count_truncated": false,
-      "stars": 8,
+      "stars": 9,
       "status": "ok"
     },
     "hackers-reality/youtube-skillbox": {
@@ -3058,13 +3058,13 @@
       "default_branch": "main",
       "description": "Free YouTube toolkit for AI agents — search, transcripts, community posts, home sections & Shows, plus 10 creator tools: scripts, hooks, SEO, chapters, audits. No API key, no credits, ever.",
       "first_seen": "2026-11-16",
-      "forks": 0,
+      "forks": 1,
       "full_name": "hackers-reality/youtube-skillbox",
       "license": "MIT",
-      "pushed_at": "2026-11-16",
+      "pushed_at": "2026-12-03",
       "skill_count": 15,
       "skill_count_truncated": false,
-      "stars": 5,
+      "stars": 7,
       "status": "ok"
     },
     "hanliang97/MatrixMedia": {
@@ -3072,13 +3072,13 @@
       "default_branch": "main",
       "description": "视频矩阵工具 vue electorn puppeteer 批量发布 视频到各个视频平台 自媒体 矩阵 抖音 小红书 头条 视频号 快手等 ai 自动化 cli",
       "first_seen": "2026-10-19",
-      "forks": 277,
+      "forks": 294,
       "full_name": "hanliang97/MatrixMedia",
       "license": "GPL-2.0",
-      "pushed_at": "2026-11-26",
+      "pushed_at": "2026-12-05",
       "skill_count": 4,
       "skill_count_truncated": false,
-      "stars": 1821,
+      "stars": 1935,
       "status": "ok"
     },
     "hekaixin66-sketch/libra-skill": {
@@ -3086,13 +3086,13 @@
       "default_branch": "main",
       "description": "Libra 的小红书内容运营 Skill：逆向拆解用户需求、封面标题竞争、笔记生成与 CQS 复盘。",
       "first_seen": "2026-11-16",
-      "forks": 12,
+      "forks": 13,
       "full_name": "hekaixin66-sketch/libra-skill",
       "license": null,
-      "pushed_at": "2026-11-06",
+      "pushed_at": "2026-12-01",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 46,
+      "stars": 52,
       "status": "ok"
     },
     "helloianneo/ian-xhs-carousel": {
@@ -3100,13 +3100,13 @@
       "default_branch": "main",
       "description": "把文章、案例或笔记排成 3:4 小红书图文 | 1080×1440 | 20 个母版 | 浅色 / 深色 | Claude Code Skill",
       "first_seen": "2026-10-23",
-      "forks": 23,
+      "forks": 24,
       "full_name": "helloianneo/ian-xhs-carousel",
       "license": "MIT",
       "pushed_at": "2026-10-21",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 324,
+      "stars": 367,
       "status": "ok"
     },
     "helloianneo/ian-xiaohei-illustrations": {
@@ -3114,13 +3114,13 @@
       "default_branch": "main",
       "description": "中文小黑怪诞正文配图生成 Skill | 16:9 白底手绘 | 少量红橙蓝批注 | Codex Skill",
       "first_seen": "2026-11-13",
-      "forks": 1524,
+      "forks": 1539,
       "full_name": "helloianneo/ian-xiaohei-illustrations",
       "license": "MIT",
       "pushed_at": "2026-10-27",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 13387,
+      "stars": 13453,
       "status": "ok"
     },
     "hongfamonvAI/hook-lab": {
@@ -3134,7 +3134,7 @@
       "pushed_at": "2026-06-11",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 118,
+      "stars": 121,
       "status": "ok"
     },
     "hongfamonvAI/oh-my-cover-design": {
@@ -3142,13 +3142,13 @@
       "default_branch": "main",
       "description": "用Agent自动生成小红书爆款封面",
       "first_seen": "2026-10-19",
-      "forks": 24,
+      "forks": 25,
       "full_name": "hongfamonvAI/oh-my-cover-design",
       "license": null,
       "pushed_at": "2026-05-16",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 293,
+      "stars": 297,
       "status": "ok"
     },
     "howznguyen/shorts-kit": {
@@ -3156,13 +3156,13 @@
       "default_branch": "main",
       "description": "Make narrated vertical shorts (TikTok, YouTube Shorts, Reels) with a coding agent and Remotion. 9+ agent skills, 20+ story flows, fact ledger, CC0 SFX.",
       "first_seen": "2026-11-16",
-      "forks": 73,
+      "forks": 74,
       "full_name": "howznguyen/shorts-kit",
       "license": "MIT",
       "pushed_at": "2026-11-26",
       "skill_count": 10,
       "skill_count_truncated": false,
-      "stars": 221,
+      "stars": 234,
       "status": "ok"
     },
     "iBigQiang/feedgrab": {
@@ -3176,7 +3176,7 @@
       "pushed_at": "2026-10-24",
       "skill_count": 5,
       "skill_count_truncated": false,
-      "stars": 625,
+      "stars": 626,
       "status": "ok"
     },
     "iamjeeth/claude-edits-skill": {
@@ -3232,7 +3232,7 @@
       "pushed_at": "2026-08-12",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 159,
+      "stars": 160,
       "status": "ok"
     },
     "iamzifei/xiaohongshu-images-skill": {
@@ -3260,7 +3260,7 @@
       "pushed_at": "2026-11-11",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 15,
+      "stars": 18,
       "status": "ok"
     },
     "iart-ai/tiktok-video-skills": {
@@ -3268,13 +3268,13 @@
       "default_branch": "main",
       "description": "Short-form video skills for Claude Code — engineer Reels, TikToks, and YouTube Shorts that survive the swipe.",
       "first_seen": "2026-10-19",
-      "forks": 18,
+      "forks": 20,
       "full_name": "iart-ai/tiktok-video-skills",
       "license": "MIT",
       "pushed_at": "2026-11-11",
       "skill_count": 4,
       "skill_count_truncated": false,
-      "stars": 39,
+      "stars": 46,
       "status": "ok"
     },
     "iart-ai/youtube-video-skills": {
@@ -3282,7 +3282,7 @@
       "default_branch": "main",
       "description": "Audiogram and YouTube intro/outro skills for Claude Code — brand your channel and repurpose every episode into motion graphics.",
       "first_seen": "2026-11-16",
-      "forks": 10,
+      "forks": 11,
       "full_name": "iart-ai/youtube-video-skills",
       "license": "MIT",
       "pushed_at": "2026-11-11",
@@ -3299,10 +3299,10 @@
       "forks": 0,
       "full_name": "iftechio/easykol-skills",
       "license": null,
-      "pushed_at": "2026-11-26",
+      "pushed_at": "2026-12-04",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 4,
+      "stars": 5,
       "status": "ok"
     },
     "ilyautov/not-a-blogger": {
@@ -3324,13 +3324,13 @@
       "default_branch": "main",
       "description": "视频转字幕与AI总结 （抖音/小红书/B 站等）支持 faster-whisper 本地转写和 YouTube 字幕抓取 | Convert short videos to subtitles with AI summary ",
       "first_seen": "2026-10-19",
-      "forks": 26,
+      "forks": 27,
       "full_name": "imlewc/video-to-subtitle-summary-skill",
       "license": "MIT",
       "pushed_at": "2026-11-28",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 272,
+      "stars": 281,
       "status": "ok"
     },
     "imraywang/rayskills": {
@@ -3338,13 +3338,13 @@
       "default_branch": "main",
       "description": "Ray 制作的中文 AI Skills：写长文和口播稿、做封面和解说视频、存公众号和 X 草稿。支持 Claude Code、Codex、WorkBuddy。",
       "first_seen": "2026-10-19",
-      "forks": 51,
+      "forks": 54,
       "full_name": "imraywang/rayskills",
       "license": null,
       "pushed_at": "2026-11-24",
       "skill_count": 9,
       "skill_count_truncated": false,
-      "stars": 410,
+      "stars": 415,
       "status": "ok"
     },
     "imraywang/wewrite": {
@@ -3352,13 +3352,13 @@
       "default_branch": "main",
       "description": "公众号内容全流程 Skill，从热点抓取到微信草稿箱，一句话跑完整条内容管道",
       "first_seen": "2026-10-19",
-      "forks": 578,
+      "forks": 577,
       "full_name": "imraywang/wewrite",
       "license": "MIT",
-      "pushed_at": "2026-11-23",
+      "pushed_at": "2026-11-30",
       "skill_count": 10,
       "skill_count_truncated": false,
-      "stars": 3776,
+      "stars": 3804,
       "status": "ok"
     },
     "iniwap/AIWriteX": {
@@ -3366,13 +3366,13 @@
       "default_branch": "main",
       "description": "AIWriteX - 微信公众号全自动AI工具：全网热搜舆情聚合+趋势分析+爆款选题+文章采集+一键生成排版发布 | AI自动配图 | 去AI味、过朱雀检测 | 支持小红书/百家号/头条等多平台 | 洗稿润色支持多账号 | 专家赛道 | 小绿书贴图 | 短视频文案 | 手机控制 | 小说连载 | 短剧剧本 | 爆文10w+神器",
       "first_seen": "2026-11-16",
-      "forks": 440,
+      "forks": 442,
       "full_name": "iniwap/AIWriteX",
       "license": "Apache-2.0",
-      "pushed_at": "2026-11-27",
+      "pushed_at": "2026-12-01",
       "skill_count": 0,
       "skill_count_truncated": false,
-      "stars": 2344,
+      "stars": 2378,
       "status": "ok"
     },
     "isaacrowntree/claude-social-skills": {
@@ -3394,13 +3394,13 @@
       "default_branch": "main",
       "description": "把 Markdown 一键排成可直接粘进公众号编辑器的精致 HTML —— 6 套精选主题 + 主题生成器 + 双关卡校验。An AI-agent skill that turns Markdown into paste-ready WeChat article HTML.",
       "first_seen": "2026-10-19",
-      "forks": 499,
+      "forks": 512,
       "full_name": "isjiamu/gzh-design-skill",
       "license": null,
       "pushed_at": "2026-10-21",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 4492,
+      "stars": 4577,
       "status": "ok"
     },
     "itchernetski/threads-carousel-claude-skill": {
@@ -3414,7 +3414,7 @@
       "pushed_at": "2026-04-19",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 134,
+      "stars": 136,
       "status": "ok"
     },
     "jackbauerxu/workbuddy-xhs-skills": {
@@ -3428,7 +3428,7 @@
       "pushed_at": "2026-08-01",
       "skill_count": 10,
       "skill_count_truncated": false,
-      "stars": 56,
+      "stars": 58,
       "status": "ok"
     },
     "jackwener/rdt-cli": {
@@ -3436,7 +3436,7 @@
       "default_branch": "main",
       "description": "Reddit in your terminal 📖 — Browse feeds, read posts, search, upvote, save, subscribe",
       "first_seen": "2026-10-19",
-      "forks": 70,
+      "forks": 71,
       "full_name": "jackwener/rdt-cli",
       "license": null,
       "pushed_at": "2026-03-21",
@@ -3456,7 +3456,7 @@
       "pushed_at": "2026-03-22",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 1099,
+      "stars": 1103,
       "status": "ok"
     },
     "jackwener/weibo-cli": {
@@ -3470,7 +3470,7 @@
       "pushed_at": "2026-03-14",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 90,
+      "stars": 89,
       "status": "ok"
     },
     "jackwener/xhs-cli": {
@@ -3481,10 +3481,10 @@
       "forks": 71,
       "full_name": "jackwener/xhs-cli",
       "license": "Apache-2.0",
-      "pushed_at": "2026-10-09",
+      "pushed_at": "2026-12-04",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 707,
+      "stars": 711,
       "status": "ok"
     },
     "jackwener/xiaohongshu-cli": {
@@ -3492,13 +3492,13 @@
       "default_branch": "main",
       "description": "A CLI for Xiaohongshu (小红书) — search, read, interact via reverse-engineered API",
       "first_seen": "2026-10-19",
-      "forks": 296,
+      "forks": 303,
       "full_name": "jackwener/xiaohongshu-cli",
       "license": null,
-      "pushed_at": "2026-03-21",
+      "pushed_at": "2026-12-04",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 2754,
+      "stars": 2768,
       "status": "ok"
     },
     "jalaalrd/anti-ai-slop-writing": {
@@ -3512,7 +3512,7 @@
       "pushed_at": "2026-04-18",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 633,
+      "stars": 644,
       "status": "ok"
     },
     "jcaiagent7143-ui/linkdigest-mcp": {
@@ -3523,8 +3523,8 @@
       "forks": 0,
       "full_name": "jcaiagent7143-ui/linkdigest-mcp",
       "license": "MIT",
-      "pushed_at": "2026-11-29",
-      "skill_count": 43,
+      "pushed_at": "2026-12-06",
+      "skill_count": 50,
       "skill_count_truncated": false,
       "stars": 5,
       "status": "ok"
@@ -3554,7 +3554,7 @@
       "pushed_at": "2026-11-25",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 25,
+      "stars": 26,
       "status": "ok"
     },
     "jianshuo/claude-skills": {
@@ -3565,10 +3565,10 @@
       "forks": 24,
       "full_name": "jianshuo/claude-skills",
       "license": "MIT",
-      "pushed_at": "2026-11-29",
+      "pushed_at": "2026-12-05",
       "skill_count": 45,
       "skill_count_truncated": false,
-      "stars": 147,
+      "stars": 149,
       "status": "ok"
     },
     "jihe520/social-push": {
@@ -3590,13 +3590,13 @@
       "default_branch": "main",
       "description": "微信公众号文章自动创作与发布工具 - WeChat Official Account article auto-creation and publishing tool",
       "first_seen": "2026-10-19",
-      "forks": 64,
+      "forks": 65,
       "full_name": "jiji262/wechat-publisher",
       "license": null,
       "pushed_at": "2026-11-23",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 300,
+      "stars": 304,
       "status": "ok"
     },
     "jinchenma94/social-media-data-tools": {
@@ -3610,7 +3610,7 @@
       "pushed_at": "2026-11-14",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 260,
+      "stars": 261,
       "status": "ok"
     },
     "jnMetaCode/openshorts": {
@@ -3618,13 +3618,13 @@
       "default_branch": "main",
       "description": "OpenShorts (Kaipian) — open-source, local-first short-video pipeline: topic in, publish-ready video out (script → footage / on-device AI → TTS → captions → mp4). Free path costs $0, no key needed with local Ollama. Talking-head shorts + AI mini-drama. | 开片：开源、本地优先的短视频生产线，话题进、成片出，免费路径 0 元",
       "first_seen": "2026-11-16",
-      "forks": 16,
+      "forks": 17,
       "full_name": "jnMetaCode/openshorts",
       "license": "MIT",
       "pushed_at": "2026-11-01",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 78,
+      "stars": 81,
       "status": "ok"
     },
     "joeseesun/qiaomu-mondo-poster-design": {
@@ -3632,13 +3632,13 @@
       "default_branch": "master",
       "description": "一句话生成大师级海报、书籍封面、专辑封面和各类设计作品。无需懂PS、配色或艺术史，AI自动选择最佳风格（基于20位传奇海报设计师）。支持电影海报、读书笔记、公众号封面、小红书配图等。默认9:16竖版，完美适配社交媒体。包含AI提示词优化、风格对比、图生图转换功能。触发词：\"Mondo风格\"、\"书籍封",
       "first_seen": "2026-10-19",
-      "forks": 134,
+      "forks": 135,
       "full_name": "joeseesun/qiaomu-mondo-poster-design",
       "license": "MIT",
       "pushed_at": "2026-03-19",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 1421,
+      "stars": 1440,
       "status": "ok"
     },
     "jutsuhq/gta6-stream-clipper": {
@@ -3652,7 +3652,7 @@
       "pushed_at": "2026-11-21",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 7,
+      "stars": 8,
       "status": "ok"
     },
     "jutsuhq/reverse-niche-skill": {
@@ -3666,7 +3666,7 @@
       "pushed_at": "2026-11-21",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 4,
+      "stars": 5,
       "status": "ok"
     },
     "kaitoInfra/twitterapi-io": {
@@ -3688,13 +3688,13 @@
       "default_branch": "main",
       "description": "AI Agent Skill (Claude Code, Codex & more): Turn any script into animated stickman videos for faceless YouTube, Shorts & TikTok. 20+ styles with voiceover, captions & SFX. Free & open-source (MIT).",
       "first_seen": "2026-11-23",
-      "forks": 1551,
+      "forks": 1739,
       "full_name": "kaomei/stickman-video-director",
       "license": "MIT",
-      "pushed_at": "2026-11-28",
+      "pushed_at": "2026-12-06",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 9133,
+      "stars": 10225,
       "status": "ok"
     },
     "kilaslab/kilas-content": {
@@ -3761,7 +3761,7 @@
       "forks": 38,
       "full_name": "koffuxu/ai-influence-digest",
       "license": "MIT",
-      "pushed_at": "2026-04-18",
+      "pushed_at": "2026-12-05",
       "skill_count": 1,
       "skill_count_truncated": false,
       "stars": 321,
@@ -3772,13 +3772,13 @@
       "default_branch": "main",
       "description": "从选题到剪映草稿的一站式 AI 短视频内容创作 Agent Skill",
       "first_seen": "2026-11-01",
-      "forks": 278,
+      "forks": 287,
       "full_name": "konlu/story-studio",
       "license": null,
       "pushed_at": "2026-11-24",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 1284,
+      "stars": 1338,
       "status": "ok"
     },
     "krillinai/OpenCreator": {
@@ -3786,13 +3786,13 @@
       "default_branch": "master",
       "description": "Formerly KrillinAI, VideoTranslation and Dubbing Tool for 120+ Languages. Open-source AI workspace for creators, powered by Codex. Video downloader, video translation, create videos, images, audios, and edits with Agents in one place. For your Social Media like YouTube, TikTok, Instagram, etc.",
       "first_seen": "2026-10-19",
-      "forks": 1649,
+      "forks": 1711,
       "full_name": "krillinai/OpenCreator",
       "license": "Apache-2.0",
-      "pushed_at": "2026-11-30",
+      "pushed_at": "2026-12-07",
       "skill_count": 9,
       "skill_count_truncated": false,
-      "stars": 14599,
+      "stars": 14911,
       "status": "ok"
     },
     "lalimi/claude-reelsmith": {
@@ -3803,7 +3803,7 @@
       "forks": 0,
       "full_name": "lalimi/claude-reelsmith",
       "license": "MIT",
-      "pushed_at": "2026-11-29",
+      "pushed_at": "2026-11-30",
       "skill_count": 7,
       "skill_count_truncated": false,
       "stars": 3,
@@ -3820,7 +3820,7 @@
       "pushed_at": "2026-06-12",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 35,
+      "stars": 36,
       "status": "ok"
     },
     "langchain-ai/social-media-agent": {
@@ -3828,13 +3828,13 @@
       "default_branch": "main",
       "description": "📲 An agent for sourcing, curating, and scheduling social media posts with human-in-the-loop.",
       "first_seen": "2026-10-19",
-      "forks": 554,
+      "forks": 556,
       "full_name": "langchain-ai/social-media-agent",
       "license": "MIT",
-      "pushed_at": "2026-11-27",
+      "pushed_at": "2026-12-04",
       "skill_count": 0,
       "skill_count_truncated": false,
-      "stars": 3067,
+      "stars": 3081,
       "status": "ok"
     },
     "larashero3-dotcom/lieflat-html-design": {
@@ -3848,7 +3848,7 @@
       "pushed_at": "2026-11-06",
       "skill_count": 4,
       "skill_count_truncated": false,
-      "stars": 97,
+      "stars": 98,
       "status": "ok"
     },
     "larashero3-dotcom/lieflat-less-ai-tone": {
@@ -3856,13 +3856,13 @@
       "default_branch": "main",
       "description": "一个基于 520 万字语料统计的去 AI 味 skill · An AI-tone removal skill grounded in a 5.2-million-character corpus study",
       "first_seen": "2026-11-06",
-      "forks": 677,
+      "forks": 698,
       "full_name": "larashero3-dotcom/lieflat-less-ai-tone",
       "license": null,
       "pushed_at": "2026-11-11",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 9380,
+      "stars": 9702,
       "status": "ok"
     },
     "larashero3-dotcom/writing-dna-skill": {
@@ -3870,13 +3870,13 @@
       "default_branch": "main",
       "description": "写作蒸馏器.skill｜蒸馏复刻任意写作风格的 agent skill | Writing DNA Distiller - distill and recreate any writing style as an agent skill",
       "first_seen": "2026-10-19",
-      "forks": 303,
+      "forks": 312,
       "full_name": "larashero3-dotcom/writing-dna-skill",
       "license": null,
       "pushed_at": "2026-11-11",
       "skill_count": 2,
       "skill_count_truncated": false,
-      "stars": 3360,
+      "stars": 3438,
       "status": "ok"
     },
     "leishifu666/lsf-wechat-editorial-layout": {
@@ -3890,7 +3890,7 @@
       "pushed_at": "2026-11-25",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 15,
+      "stars": 17,
       "status": "ok"
     },
     "liangdabiao/redfox_api_skill": {
@@ -3904,7 +3904,7 @@
       "pushed_at": "2026-11-15",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 36,
+      "stars": 38,
       "status": "ok"
     },
     "liangdabiao/tikhub_api_skill": {
@@ -3918,7 +3918,7 @@
       "pushed_at": "2026-11-15",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 146,
+      "stars": 149,
       "status": "ok"
     },
     "liangdabiao/whiteboard-teacher-video": {
@@ -3926,13 +3926,13 @@
       "default_branch": "main",
       "description": "MG动画视频skill, 抖音爆款Vibe知识大赏知识短片 ，  自动配音效，一键出片。图文讲解视频 skill  —— 把讲解稿变成「手绘会动的画面」讲解视频。  图形由代码逐笔绘出、文字逐字写出、讲到哪画到哪。五套风格可选，本地 Chrome 渲染， 零生图 API 成本 ，任何改动秒级重渲。",
       "first_seen": "2026-11-16",
-      "forks": 77,
+      "forks": 79,
       "full_name": "liangdabiao/whiteboard-teacher-video",
       "license": null,
       "pushed_at": "2026-11-08",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 602,
+      "stars": 618,
       "status": "ok"
     },
     "liu-wei-ai/douyin-video-summary": {
@@ -3960,7 +3960,7 @@
       "pushed_at": "2026-10-31",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 26,
+      "stars": 27,
       "status": "ok"
     },
     "liuhaisi2026212-maker/taishang-laojun": {
@@ -3968,13 +3968,13 @@
       "default_branch": "main",
       "description": "太上老君·AI炼丹炉：抖音/小红书短视频创作 Skill。不知道拍啥、不会写稿，丢给你的 AI：找对标拆爆款、选题、系列策划、口播稿、标题、复盘、去AI味。Claude Code / Codex 等 npx 一行安装，豆包等聊天智能体用 Bot 版。",
       "first_seen": "2026-11-03",
-      "forks": 102,
+      "forks": 106,
       "full_name": "liuhaisi2026212-maker/taishang-laojun",
       "license": null,
       "pushed_at": "2026-11-26",
       "skill_count": 8,
       "skill_count_truncated": false,
-      "stars": 702,
+      "stars": 757,
       "status": "ok"
     },
     "liuluhaixiu/DaVinci-AutoEdit-Agent": {
@@ -3982,13 +3982,13 @@
       "default_branch": "main",
       "description": "AI自动剪辑的“第一次接触”，一款基于davinci mcp的全自动自媒体视频剪辑skill",
       "first_seen": "2026-10-19",
-      "forks": 64,
+      "forks": 65,
       "full_name": "liuluhaixiu/DaVinci-AutoEdit-Agent",
       "license": "MIT",
       "pushed_at": "2026-06-12",
       "skill_count": 3,
       "skill_count_truncated": false,
-      "stars": 534,
+      "stars": 539,
       "status": "ok"
     },
     "liuxingqitd/content-risk-detector": {
@@ -4024,25 +4024,25 @@
       "default_branch": "main",
       "description": "自媒体创作不完全指南：起号方法论、对标拆解模板和 Agent Skill。核心是二创，不是搬运。",
       "first_seen": "2026-11-16",
-      "forks": 11,
+      "forks": 13,
       "full_name": "lonely-dance-lab/self-media-guide",
       "license": "MIT",
       "pushed_at": "2026-11-20",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 70,
+      "stars": 78,
       "status": "ok"
     },
     "lottshin/DingCard": {
       "archived": false,
       "default_branch": "master",
-      "description": "小红书长文排版与轻设计出图工具，支持 Markdown 自动分页、自由画布和 Docker 自托管。",
+      "description": "Editable cards, posters, and slide decks — by hand in the browser, or with AI via MCP & CLI. Real layers, Chrome layout checks, 106 templates, self-hostable. 叮卡：支持 MCP 与画布手排的开源卡片/海报/演示文稿编辑器。",
       "first_seen": "2026-11-16",
       "forks": 4,
       "full_name": "lottshin/DingCard",
       "license": "MIT",
-      "pushed_at": "2026-10-31",
-      "skill_count": 0,
+      "pushed_at": "2026-12-03",
+      "skill_count": 1,
       "skill_count_truncated": false,
       "stars": 16,
       "status": "ok"
@@ -4052,13 +4052,13 @@
       "default_branch": "main",
       "description": "Claude Code skill: turn long videos into social-ready clips. Auto-find funny moments, cut, reframe to 9:16 with face-tracking, and burn opus-style captions.",
       "first_seen": "2026-10-19",
-      "forks": 81,
+      "forks": 80,
       "full_name": "louisedesadeleer/clipify",
       "license": "MIT",
-      "pushed_at": "2026-08-24",
+      "pushed_at": "2026-12-04",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 709,
+      "stars": 717,
       "status": "ok"
     },
     "lowdevco/Clip-Forge": {
@@ -4072,7 +4072,7 @@
       "pushed_at": "2026-11-19",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 86,
+      "stars": 97,
       "status": "ok"
     },
     "lqshow/dsh-wechat-studio": {
@@ -4080,13 +4080,13 @@
       "default_branch": "main",
       "description": "DeepSeek Harness 里的公众号成稿台：Markdown 改稿、朱雀质检、封面配图、SVG 动画卡、排版、排期与数据复盘。",
       "first_seen": "2026-11-23",
-      "forks": 11,
+      "forks": 15,
       "full_name": "lqshow/dsh-wechat-studio",
       "license": "MIT",
-      "pushed_at": "2026-11-29",
+      "pushed_at": "2026-12-06",
       "skill_count": 4,
       "skill_count_truncated": false,
-      "stars": 11,
+      "stars": 23,
       "status": "ok"
     },
     "lqshow/wechat-article-skills": {
@@ -4100,7 +4100,7 @@
       "pushed_at": "2026-11-10",
       "skill_count": 3,
       "skill_count_truncated": false,
-      "stars": 17,
+      "stars": 19,
       "status": "ok"
     },
     "lucasygu/redbook": {
@@ -4108,27 +4108,27 @@
       "default_branch": "main",
       "description": "小红书 CLI — 搜索、分析、自动化 Xiaohongshu content. Built for AI agents.",
       "first_seen": "2026-10-19",
-      "forks": 54,
+      "forks": 55,
       "full_name": "lucasygu/redbook",
       "license": "MIT",
       "pushed_at": "2026-09-12",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 552,
+      "stars": 555,
       "status": "ok"
     },
     "lukaizj/gzh-article-pipeline": {
       "archived": false,
       "default_branch": "main",
-      "description": "End-to-end WeChat Official Account AI pipeline: high-eCPM/CTR topic gating, 21:9 cover gen, 9-point offline QA, draft push & keyless analytics | 微信公众号创作发布闭环 Skill",
+      "description": "End-to-end WeChat Official Account AI pipeline: aihot×last30days ideation, 21:9/3:4 model-composited visuals, dual-pass de-AI & reader-relevance gating, 9-point QA, draft push & burst-ratio analytics | 微信公众号创作发布闭环 Skill",
       "first_seen": "2026-11-23",
       "forks": 5,
       "full_name": "lukaizj/gzh-article-pipeline",
       "license": "MIT",
-      "pushed_at": "2026-11-27",
-      "skill_count": 2,
+      "pushed_at": "2026-12-03",
+      "skill_count": 4,
       "skill_count_truncated": false,
-      "stars": 29,
+      "stars": 52,
       "status": "ok"
     },
     "masterball-w/Master-humanizer-skill": {
@@ -4142,7 +4142,7 @@
       "pushed_at": "2026-11-13",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 18,
+      "stars": 20,
       "status": "ok"
     },
     "matt-j-penny/ai-video-marketing": {
@@ -4156,7 +4156,7 @@
       "pushed_at": "2026-11-22",
       "skill_count": 7,
       "skill_count_truncated": false,
-      "stars": 9,
+      "stars": 11,
       "status": "ok"
     },
     "maxxyart/viral-tiktok-skills": {
@@ -4164,13 +4164,13 @@
       "default_branch": "main",
       "description": "Viral Camp skills for Instagram and TikTok: account metrics, visual hooks, audience comments and carousel production.",
       "first_seen": "2026-11-16",
-      "forks": 2,
+      "forks": 3,
       "full_name": "maxxyart/viral-tiktok-skills",
       "license": "MIT",
-      "pushed_at": "2026-11-19",
-      "skill_count": 11,
+      "pushed_at": "2026-12-01",
+      "skill_count": 12,
       "skill_count_truncated": false,
-      "stars": 6,
+      "stars": 8,
       "status": "ok"
     },
     "mcncarl/yichen-skills": {
@@ -4178,13 +4178,13 @@
       "default_branch": "main",
       "description": "",
       "first_seen": "2026-10-19",
-      "forks": 3002,
+      "forks": 3012,
       "full_name": "mcncarl/yichen-skills",
       "license": null,
-      "pushed_at": "2026-11-27",
-      "skill_count": 16,
+      "pushed_at": "2026-12-04",
+      "skill_count": 17,
       "skill_count_truncated": false,
-      "stars": 5436,
+      "stars": 5492,
       "status": "ok"
     },
     "mengke-wang/xiaohongshu-ai-workbench": {
@@ -4192,13 +4192,13 @@
       "default_branch": "main",
       "description": "《小红书运营手册 · AI工作台》: free Codex Skills for Xiaohongshu operations",
       "first_seen": "2026-10-19",
-      "forks": 54,
+      "forks": 55,
       "full_name": "mengke-wang/xiaohongshu-ai-workbench",
       "license": "MIT",
       "pushed_at": "2026-08-07",
       "skill_count": 7,
       "skill_count_truncated": false,
-      "stars": 644,
+      "stars": 647,
       "status": "ok"
     },
     "mertkayacs/postkitty": {
@@ -4212,7 +4212,7 @@
       "pushed_at": "2026-11-12",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 12,
+      "stars": 13,
       "status": "ok"
     },
     "michaellady/claude-social-media-skills": {
@@ -4248,13 +4248,13 @@
       "default_branch": "claude/humanizer-copywriting-skill-u5x4vd",
       "description": "An AI copywriter that uses real copywriting skills + real marketing knowledge with human tone.",
       "first_seen": "2026-10-19",
-      "forks": 79,
+      "forks": 80,
       "full_name": "mikiarlo3/ai-copywriter",
       "license": "MIT",
       "pushed_at": "2026-08-01",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 1201,
+      "stars": 1203,
       "status": "ok"
     },
     "mileson/chaojifeng-video-content-creator": {
@@ -4268,7 +4268,7 @@
       "pushed_at": "2026-11-12",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 113,
+      "stars": 116,
       "status": "ok"
     },
     "murphywuwu/easysociable-mcp": {
@@ -4288,15 +4288,15 @@
     "mvanhorn/last30days-skill": {
       "archived": false,
       "default_branch": "main",
-      "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
+      "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "first_seen": "2026-10-19",
-      "forks": 6962,
+      "forks": 7582,
       "full_name": "mvanhorn/last30days-skill",
       "license": "MIT",
-      "pushed_at": "2026-11-29",
+      "pushed_at": "2026-12-06",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 77510,
+      "stars": 81473,
       "status": "ok"
     },
     "nashsu/Viral_Writer_Skill": {
@@ -4304,13 +4304,13 @@
       "default_branch": "main",
       "description": " 基于 11 个内容洞见维度的自媒体创作 Skill，适用于各种智能体  给它一个主题，它给你一篇完整的文章、5 个备选标题、以及每张配图的生成 prompt。",
       "first_seen": "2026-10-19",
-      "forks": 93,
+      "forks": 92,
       "full_name": "nashsu/Viral_Writer_Skill",
       "license": null,
       "pushed_at": "2026-03-24",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 851,
+      "stars": 862,
       "status": "ok"
     },
     "nashsu/autocli-skill": {
@@ -4324,7 +4324,7 @@
       "pushed_at": "2026-04-20",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 938,
+      "stars": 939,
       "status": "ok"
     },
     "nateherkai/herk-edit-kit": {
@@ -4332,13 +4332,13 @@
       "default_branch": "main",
       "description": "Herk Edit Kit by Nate Herk: edit videos, reels, and YouTube Shorts with Codex or Claude Code. 15 skills, transcript-driven cuts, storytelling, 406 motion-graphics cards, and HyperFrames templates.",
       "first_seen": "2026-10-19",
-      "forks": 753,
+      "forks": 766,
       "full_name": "nateherkai/herk-edit-kit",
       "license": null,
       "pushed_at": "2026-10-14",
       "skill_count": 15,
       "skill_count_truncated": false,
-      "stars": 3264,
+      "stars": 3411,
       "status": "ok"
     },
     "ndesv21/socialclaw": {
@@ -4352,7 +4352,7 @@
       "pushed_at": "2026-10-12",
       "skill_count": 3,
       "skill_count_truncated": false,
-      "stars": 113,
+      "stars": 114,
       "status": "ok"
     },
     "nexu-io/openmotion": {
@@ -4360,13 +4360,13 @@
       "default_branch": "main",
       "description": "The open-source Claude Motion & CapCut alternative. Turn a reference video into editable motion graphics with your brand kit. Export MP4s for YouTube, YouTube Shorts, Instagram Reels, and TikTok. A full-stack agentic video studio with 300+ Motion.md guides and support for 22 agents, including Claude Code, Codex, DSH, and WorkBuddy.",
       "first_seen": "2026-10-19",
-      "forks": 1762,
+      "forks": 1890,
       "full_name": "nexu-io/openmotion",
       "license": "Apache-2.0",
-      "pushed_at": "2026-11-30",
+      "pushed_at": "2026-12-07",
       "skill_count": 416,
       "skill_count_truncated": false,
-      "stars": 17585,
+      "stars": 18984,
       "status": "ok"
     },
     "nicolapocock/claude-reel-editor": {
@@ -4374,13 +4374,13 @@
       "default_branch": "main",
       "description": "Drop a raw talking-head clip into Claude Code, get a finished reel in your own brand. Review cuts, graphics and captions before it renders. HyperFrames + optional CapCut.",
       "first_seen": "2026-10-19",
-      "forks": 11,
+      "forks": 13,
       "full_name": "nicolapocock/claude-reel-editor",
       "license": "MIT",
       "pushed_at": "2026-11-01",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 43,
+      "stars": 50,
       "status": "ok"
     },
     "nikhonit/social-media-api-skills": {
@@ -4388,13 +4388,13 @@
       "default_branch": "main",
       "description": "Agent skills for reading public data from 32 platforms through the ScraperSocial API — TikTok, Instagram, LinkedIn, YouTube, Reddit and more.",
       "first_seen": "2026-11-16",
-      "forks": 0,
+      "forks": 1,
       "full_name": "nikhonit/social-media-api-skills",
       "license": "MIT-0",
       "pushed_at": "2026-11-11",
       "skill_count": 34,
       "skill_count_truncated": false,
-      "stars": 3,
+      "stars": 4,
       "status": "ok"
     },
     "nocodehack/make-short": {
@@ -4402,13 +4402,13 @@
       "default_branch": "master",
       "description": "Free Claude Code skill: make animated YouTube Shorts (2D characters in a 3D Blender world) with a critic agent.",
       "first_seen": "2026-11-16",
-      "forks": 14,
+      "forks": 13,
       "full_name": "nocodehack/make-short",
       "license": "MIT",
       "pushed_at": "2026-11-05",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 88,
+      "stars": 90,
       "status": "ok"
     },
     "octopost-ink/octopost-plugin": {
@@ -4430,13 +4430,13 @@
       "default_branch": "main",
       "description": "Video cover & thumbnail skill for Claude Code & Codex. 帮你用视频画面做小红书和 B 站封面。",
       "first_seen": "2026-10-19",
-      "forks": 32,
+      "forks": 35,
       "full_name": "oil-oil/oil-cover",
       "license": null,
       "pushed_at": "2026-11-25",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 311,
+      "stars": 337,
       "status": "ok"
     },
     "oil-oil/video-publisher-skill": {
@@ -4444,13 +4444,13 @@
       "default_branch": "main",
       "description": "将视频、标题和封面准备为经过核验的多平台草稿，支持恢复上传，停在最终发布之前。",
       "first_seen": "2026-10-19",
-      "forks": 55,
+      "forks": 64,
       "full_name": "oil-oil/video-publisher-skill",
       "license": "MIT",
-      "pushed_at": "2026-11-25",
+      "pushed_at": "2026-12-06",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 296,
+      "stars": 336,
       "status": "ok"
     },
     "okdataapi/skills": {
@@ -4464,7 +4464,7 @@
       "pushed_at": "2026-11-27",
       "skill_count": 48,
       "skill_count_truncated": false,
-      "stars": 0,
+      "stars": 1,
       "status": "ok"
     },
     "one-box-u/openclaw-daily-hot-news": {
@@ -4500,13 +4500,13 @@
       "default_branch": "main",
       "description": "Humanizer 的汉化版本，Claude Code Skills，旨在消除文本中 AI 生成的痕迹。",
       "first_seen": "2026-10-19",
-      "forks": 1474,
+      "forks": 1500,
       "full_name": "op7418/Humanizer-zh",
       "license": "MIT",
       "pushed_at": "2026-09-23",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 24023,
+      "stars": 24470,
       "status": "ok"
     },
     "op7418/Youtube-clipper-skill": {
@@ -4514,13 +4514,13 @@
       "default_branch": "main",
       "description": "",
       "first_seen": "2026-10-19",
-      "forks": 339,
+      "forks": 340,
       "full_name": "op7418/Youtube-clipper-skill",
       "license": "MIT",
       "pushed_at": "2026-01-22",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 2396,
+      "stars": 2419,
       "status": "ok"
     },
     "op7418/guizang-ppt-skill": {
@@ -4528,13 +4528,13 @@
       "default_branch": "main",
       "description": "AI-agent Skill for generating polished HTML slide decks: editorial magazine and Swiss layouts, image prompts, social covers, and a WebGL/low-power presentation runtime.",
       "first_seen": "2026-11-13",
-      "forks": 2100,
+      "forks": 2121,
       "full_name": "op7418/guizang-ppt-skill",
       "license": "AGPL-3.0",
       "pushed_at": "2026-10-30",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 30614,
+      "stars": 30955,
       "status": "ok"
     },
     "op7418/guizang-social-card-skill": {
@@ -4542,13 +4542,13 @@
       "default_branch": "main",
       "description": "🪧 Claude Code / Codex skill — generate Xiaohongshu carousels & WeChat 21:9+1:1 cover pairs. Editorial × Swiss visual systems, 28 layouts, 10 themes, single-file HTML → PNG. 小红书图文 + 公众号封面对",
       "first_seen": "2026-10-19",
-      "forks": 626,
+      "forks": 629,
       "full_name": "op7418/guizang-social-card-skill",
       "license": "AGPL-3.0",
       "pushed_at": "2026-10-30",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 8305,
+      "stars": 8413,
       "status": "ok"
     },
     "otter1101/blogger-distiller": {
@@ -4556,13 +4556,13 @@
       "default_branch": "main",
       "description": "【小红书抖音3万人看过的——博主蒸馏器】你研究了 N 个爆款博主，还是说不清任何一个的操作系统。输入博主的链接，直接蒸馏 TA 的认知和内容打法，装进你的 AI。Distill any blogger's mind into your AI.",
       "first_seen": "2026-10-19",
-      "forks": 80,
+      "forks": 82,
       "full_name": "otter1101/blogger-distiller",
       "license": "MIT",
       "pushed_at": "2026-09-23",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 810,
+      "stars": 831,
       "status": "ok"
     },
     "panggungunvibe/atutun-xhs-cover": {
@@ -4576,7 +4576,7 @@
       "pushed_at": "2026-05-30",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 445,
+      "stars": 450,
       "status": "ok"
     },
     "pedrovelasquez9/fragua": {
@@ -4626,13 +4626,13 @@
       "default_branch": "main",
       "description": "Free, open-source Claude plugin with 76 motion-graphics skills: animated captions, titles, frames, zooms and explainer animations for Reels, TikTok and Shorts. Your footage stays untouched.",
       "first_seen": "2026-11-16",
-      "forks": 2,
+      "forks": 3,
       "full_name": "pihu26112005/claude-editing-skills",
       "license": "MIT",
-      "pushed_at": "2026-11-23",
-      "skill_count": 80,
+      "pushed_at": "2026-12-06",
+      "skill_count": 85,
       "skill_count_truncated": false,
-      "stars": 22,
+      "stars": 29,
       "status": "ok"
     },
     "post-bridge-hq/agent-mode": {
@@ -4657,7 +4657,7 @@
       "forks": 0,
       "full_name": "posteyai/skills",
       "license": "MIT",
-      "pushed_at": "2026-11-26",
+      "pushed_at": "2026-12-02",
       "skill_count": 16,
       "skill_count_truncated": false,
       "stars": 6,
@@ -4666,12 +4666,12 @@
     "postoncehq/postonce-skills": {
       "archived": false,
       "default_branch": "main",
-      "description": "Official PostOnce skills + MCP server for Claude, ChatGPT, Cursor and Codex. Write native posts, crosspost to 9 social platforms and schedule content calendars through official APIs. Includes 100 hooks and 49 viral formats.",
+      "description": "Crosspost and autopost from Claude, ChatGPT, Cursor and Codex: official PostOnce skills + MCP server. Native posts for 9 social platforms, autopost workflows and content calendars through official APIs. 100 hooks, 49 viral formats.",
       "first_seen": "2026-11-16",
       "forks": 1,
       "full_name": "postoncehq/postonce-skills",
       "license": "MIT",
-      "pushed_at": "2026-11-18",
+      "pushed_at": "2026-12-03",
       "skill_count": 6,
       "skill_count_truncated": false,
       "stars": 1,
@@ -4688,7 +4688,7 @@
       "pushed_at": "2026-11-26",
       "skill_count": 0,
       "skill_count_truncated": false,
-      "stars": 61,
+      "stars": 62,
       "status": "ok"
     },
     "proyecto26/instagram-ai-plugin": {
@@ -4702,7 +4702,7 @@
       "pushed_at": "2026-11-24",
       "skill_count": 7,
       "skill_count_truncated": false,
-      "stars": 3,
+      "stars": 4,
       "status": "ok"
     },
     "publora/skills": {
@@ -4713,10 +4713,10 @@
       "forks": 8,
       "full_name": "publora/skills",
       "license": "MIT",
-      "pushed_at": "2026-11-27",
+      "pushed_at": "2026-12-01",
       "skill_count": 9,
       "skill_count_truncated": false,
-      "stars": 73,
+      "stars": 76,
       "status": "ok"
     },
     "puppyfront-web/social-publish-skills": {
@@ -4744,7 +4744,7 @@
       "pushed_at": "2026-07-15",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 1028,
+      "stars": 1037,
       "status": "ok"
     },
     "qiye45/wechatDownload": {
@@ -4752,13 +4752,13 @@
       "default_branch": "main",
       "description": "微信公众号文章批量下载工具，支持评论、合集下载，支持保存html/mhtml/md/pdf/docx/csv文件，保存文章内图片、视频、音频文件，支持MCP/Skill调用",
       "first_seen": "2026-10-19",
-      "forks": 1154,
+      "forks": 1156,
       "full_name": "qiye45/wechatDownload",
       "license": null,
       "pushed_at": "2026-11-01",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 10157,
+      "stars": 10201,
       "status": "ok"
     },
     "rachelos/we-mp-rss": {
@@ -4766,13 +4766,13 @@
       "default_branch": "main",
       "description": "✨符合阅读习惯的微信公众号助手、微信公众号转MarkDown、微信公众号转PDF、定时更新订阅公众号文章、生成微信公众号RSS订阅源、导出微信公众号订阅源、支持微信公众号Webhook/微信公众号API/AI Agent接入微信公众号微信公众号、订阅微信公众号、微信公众号助手 、微信公众号阅读、微信公众号接口、微信公众号爬虫、微信公众号监测、标签订阅微信公众号、微信公众号源、微信公众号读书、微信公众号文章、微信公众号框架、微信公众号管理、微信公众号源、微信公众号平台、微信公众号代码、微信公众号系统、微信公众号源码",
       "first_seen": "2026-10-19",
-      "forks": 878,
+      "forks": 882,
       "full_name": "rachelos/we-mp-rss",
       "license": null,
       "pushed_at": "2026-11-22",
       "skill_count": 0,
       "skill_count_truncated": false,
-      "stars": 5281,
+      "stars": 5329,
       "status": "ok"
     },
     "rakaga66/hojas-studio": {
@@ -4783,10 +4783,10 @@
       "forks": 7,
       "full_name": "rakaga66/hojas-studio",
       "license": null,
-      "pushed_at": "2026-11-08",
+      "pushed_at": "2026-12-04",
       "skill_count": 2,
       "skill_count_truncated": false,
-      "stars": 24,
+      "stars": 25,
       "status": "ok"
     },
     "read2017/jianghushuo-oral-skill": {
@@ -4800,7 +4800,7 @@
       "pushed_at": "2026-11-15",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 38,
+      "stars": 41,
       "status": "ok"
     },
     "redfox-data/redfox-community": {
@@ -4839,7 +4839,7 @@
       "forks": 2,
       "full_name": "redfox-data/redfox-mcp",
       "license": null,
-      "pushed_at": "2026-11-18",
+      "pushed_at": "2026-12-03",
       "skill_count": 0,
       "skill_count_truncated": false,
       "stars": 3,
@@ -4853,7 +4853,7 @@
       "forks": 2,
       "full_name": "riffkit/skill",
       "license": "MIT",
-      "pushed_at": "2026-11-28",
+      "pushed_at": "2026-12-05",
       "skill_count": 2,
       "skill_count_truncated": false,
       "stars": 8,
@@ -4867,7 +4867,7 @@
       "forks": 2,
       "full_name": "risingjerry/social-media-toolkit",
       "license": "Apache-2.0",
-      "pushed_at": "2026-11-24",
+      "pushed_at": "2026-11-30",
       "skill_count": 1,
       "skill_count_truncated": false,
       "stars": 35,
@@ -4884,7 +4884,7 @@
       "pushed_at": "2026-11-26",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 22,
+      "stars": 24,
       "status": "ok"
     },
     "rohunvora/x-research-skill": {
@@ -4898,7 +4898,7 @@
       "pushed_at": "2026-02-19",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 1248,
+      "stars": 1251,
       "status": "ok"
     },
     "runningZ1/union-search-skill": {
@@ -4906,13 +4906,13 @@
       "default_branch": "master",
       "description": "一次搜索 51 个渠道，默认返回每个渠道取到的全部结果，再按页面地址去重。覆盖网页、GitHub、YouTube、知乎、播客和 AI 搜索。",
       "first_seen": "2026-10-19",
-      "forks": 74,
+      "forks": 75,
       "full_name": "runningZ1/union-search-skill",
       "license": "MIT",
       "pushed_at": "2026-11-10",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 779,
+      "stars": 781,
       "status": "ok"
     },
     "ruodou233/zhangfen-daily": {
@@ -4923,7 +4923,7 @@
       "forks": 0,
       "full_name": "ruodou233/zhangfen-daily",
       "license": "MIT",
-      "pushed_at": "2026-11-28",
+      "pushed_at": "2026-12-05",
       "skill_count": 1,
       "skill_count_truncated": false,
       "stars": 3,
@@ -4940,7 +4940,7 @@
       "pushed_at": "2026-06-09",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 2420,
+      "stars": 2439,
       "status": "ok"
     },
     "sansan0/TrendRadar": {
@@ -4948,13 +4948,13 @@
       "default_branch": "master",
       "description": "⭐AI-driven public opinion & trend monitor with multi-platform aggregation, RSS, web search, MCP & smart alerts.🎯 告别信息过载，你的 AI     舆情监控助手与热点筛选工具！聚合多平台热点 + RSS 订阅 + 定时联网搜索，支持关键词与 AI 智能筛选。AI 翻译 + AI 分析简报直推手机，支持接入 MCP     架构，赋能 AI 自然语言对话分析、实时检索、情感洞察与趋势预测。支持 Docker，数据本地/云端自持。集成微信/飞书/钉钉/Telegram/邮件/ntfy/Bark/Slack     等渠道智能推送。",
       "first_seen": "2026-11-04",
-      "forks": 24940,
+      "forks": 24974,
       "full_name": "sansan0/TrendRadar",
       "license": "GPL-3.0",
-      "pushed_at": "2026-11-29",
+      "pushed_at": "2026-12-06",
       "skill_count": 0,
       "skill_count_truncated": false,
-      "stars": 63960,
+      "stars": 64134,
       "status": "ok"
     },
     "sanskarprajapati/theme-page": {
@@ -4979,7 +4979,7 @@
       "forks": 2,
       "full_name": "scrollmark/social-skills",
       "license": "MIT",
-      "pushed_at": "2026-11-24",
+      "pushed_at": "2026-12-03",
       "skill_count": 27,
       "skill_count_truncated": false,
       "stars": 19,
@@ -4990,13 +4990,13 @@
       "default_branch": "main",
       "description": "Facebook Pages marketing skills for Claude Code and Codex: high-share posts, hooks, engagement replies, and a weekly plan. Publish via Publora. Open source, MIT. Content engineering by Creative Content Crafts.",
       "first_seen": "2026-10-19",
-      "forks": 26,
+      "forks": 27,
       "full_name": "sergebulaev/facebook-skills",
       "license": "MIT",
-      "pushed_at": "2026-11-25",
+      "pushed_at": "2026-12-04",
       "skill_count": 10,
       "skill_count_truncated": false,
-      "stars": 165,
+      "stars": 166,
       "status": "ok"
     },
     "sergebulaev/instagram-skills": {
@@ -5004,13 +5004,13 @@
       "default_branch": "main",
       "description": "Instagram marketing skills for Claude Code and Codex: captions, carousels, hooks, hashtag strategy, and a weekly plan. Draft, humanize, and publish via Publora. MIT. Content engineering by Creative Content Crafts.",
       "first_seen": "2026-10-19",
-      "forks": 184,
+      "forks": 187,
       "full_name": "sergebulaev/instagram-skills",
       "license": "MIT",
-      "pushed_at": "2026-11-25",
+      "pushed_at": "2026-12-04",
       "skill_count": 11,
       "skill_count_truncated": false,
-      "stars": 971,
+      "stars": 1012,
       "status": "ok"
     },
     "sergebulaev/linkedin-skills": {
@@ -5018,13 +5018,13 @@
       "default_branch": "main",
       "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
       "first_seen": "2026-10-19",
-      "forks": 1014,
+      "forks": 1033,
       "full_name": "sergebulaev/linkedin-skills",
       "license": "MIT",
-      "pushed_at": "2026-11-24",
+      "pushed_at": "2026-12-04",
       "skill_count": 14,
       "skill_count_truncated": false,
-      "stars": 6291,
+      "stars": 6453,
       "status": "ok"
     },
     "sergebulaev/threads-skills": {
@@ -5032,13 +5032,13 @@
       "default_branch": "main",
       "description": "Threads marketing skills for Claude Code and Codex: posts, multi-post threads, hooks, replies, and a weekly plan in your voice. Publish via Publora. Open source, MIT. Content engineering by Creative Content Crafts.",
       "first_seen": "2026-10-19",
-      "forks": 11,
+      "forks": 13,
       "full_name": "sergebulaev/threads-skills",
       "license": "MIT",
-      "pushed_at": "2026-11-25",
+      "pushed_at": "2026-12-04",
       "skill_count": 10,
       "skill_count_truncated": false,
-      "stars": 82,
+      "stars": 88,
       "status": "ok"
     },
     "sergebulaev/tiktok-skills": {
@@ -5046,13 +5046,13 @@
       "default_branch": "main",
       "description": "TikTok marketing skills for Claude Code and Codex: 3-second video hooks, captions, trend mapping, and a weekly plan. Draft, humanize, and publish via Publora. MIT. Content engineering by Creative Content Crafts.",
       "first_seen": "2026-10-19",
-      "forks": 29,
+      "forks": 31,
       "full_name": "sergebulaev/tiktok-skills",
       "license": "MIT",
-      "pushed_at": "2026-11-25",
+      "pushed_at": "2026-12-04",
       "skill_count": 10,
       "skill_count_truncated": false,
-      "stars": 152,
+      "stars": 159,
       "status": "ok"
     },
     "sergebulaev/x-skills": {
@@ -5063,10 +5063,10 @@
       "forks": 40,
       "full_name": "sergebulaev/x-skills",
       "license": "MIT",
-      "pushed_at": "2026-11-25",
+      "pushed_at": "2026-12-04",
       "skill_count": 11,
       "skill_count_truncated": false,
-      "stars": 202,
+      "stars": 209,
       "status": "ok"
     },
     "sergebulaev/youtube-skills": {
@@ -5074,13 +5074,13 @@
       "default_branch": "main",
       "description": "YouTube and YouTube Shorts marketing skills for Claude Code and Codex: high-CTR titles, SEO descriptions, retention hooks, thumbnails, and a content plan. Publish via Publora. MIT. Content engineering by Creative Content Crafts.",
       "first_seen": "2026-10-19",
-      "forks": 28,
+      "forks": 30,
       "full_name": "sergebulaev/youtube-skills",
       "license": "MIT",
-      "pushed_at": "2026-11-25",
+      "pushed_at": "2026-12-04",
       "skill_count": 11,
       "skill_count_truncated": false,
-      "stars": 109,
+      "stars": 116,
       "status": "ok"
     },
     "sharbelxyz/nova-youtube-agent": {
@@ -5094,7 +5094,7 @@
       "pushed_at": "2026-07-06",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 397,
+      "stars": 400,
       "status": "ok"
     },
     "shiker1996/wechat-editroom": {
@@ -5102,13 +5102,13 @@
       "default_branch": "master",
       "description": "见字 · 公众号编辑工作台：本地优先的中文内容编辑与图文生产工作台",
       "first_seen": "2026-11-16",
-      "forks": 5,
+      "forks": 6,
       "full_name": "shiker1996/wechat-editroom",
       "license": "MIT",
-      "pushed_at": "2026-11-29",
+      "pushed_at": "2026-12-04",
       "skill_count": 47,
       "skill_count_truncated": false,
-      "stars": 14,
+      "stars": 15,
       "status": "ok"
     },
     "sixwei2025/3d-map-video-skill": {
@@ -5150,7 +5150,7 @@
       "pushed_at": "2026-11-18",
       "skill_count": 5,
       "skill_count_truncated": false,
-      "stars": 6,
+      "stars": 7,
       "status": "ok"
     },
     "socai-io/jev-social": {
@@ -5161,10 +5161,10 @@
       "forks": 43,
       "full_name": "socai-io/jev-social",
       "license": "MIT",
-      "pushed_at": "2026-11-08",
+      "pushed_at": "2026-12-01",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 224,
+      "stars": 230,
       "status": "ok"
     },
     "social-media-skills/ai-clipping-skill": {
@@ -5172,13 +5172,13 @@
       "default_branch": "main",
       "description": "AI clipping skill for Claude Code, Codex, Cursor and OpenClaw: automated clipping for Whop and Content Rewards clipping campaigns. One disclosed clip per account, checked against the brief, posted after your yes, with a 30-minute submit sheet and proof log.",
       "first_seen": "2026-11-23",
-      "forks": 2,
+      "forks": 3,
       "full_name": "social-media-skills/ai-clipping-skill",
       "license": "MIT",
       "pushed_at": "2026-11-15",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 25,
+      "stars": 36,
       "status": "ok"
     },
     "social-media-skills/instagram-carousel-skill": {
@@ -5192,7 +5192,7 @@
       "pushed_at": "2026-11-11",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 17,
+      "stars": 23,
       "status": "ok"
     },
     "social-media-skills/instagram-skill": {
@@ -5200,13 +5200,13 @@
       "default_branch": "main",
       "description": "Instagram skill, free: Claude Code, Codex, Cursor and OpenClaw make, check, preview and schedule Instagram carousels, Reels and Stories for one account or many. Local rendering, no paid API.",
       "first_seen": "2026-11-16",
-      "forks": 4,
+      "forks": 6,
       "full_name": "social-media-skills/instagram-skill",
       "license": "MIT",
       "pushed_at": "2026-11-11",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 7,
+      "stars": 12,
       "status": "ok"
     },
     "social-media-skills/remotion-shorts-skill": {
@@ -5214,13 +5214,13 @@
       "default_branch": "main",
       "description": "Remotion skill, free: Claude Code, Codex, Cursor and OpenClaw turn a topic, data or changelog into kinetic-text shorts for TikTok, Reels and YouTube Shorts, rendered locally. Mac, Windows, Linux.",
       "first_seen": "2026-11-16",
-      "forks": 2,
+      "forks": 4,
       "full_name": "social-media-skills/remotion-shorts-skill",
       "license": "MIT",
       "pushed_at": "2026-11-11",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 27,
+      "stars": 30,
       "status": "ok"
     },
     "social-media-skills/skills": {
@@ -5228,13 +5228,13 @@
       "default_branch": "main",
       "description": "106 social media skills for AI agents - strategy, writing, video, design, platform growth, publishing, and analytics. Works with Claude, Cursor, OpenClaw, Hermes & 40+ agents.",
       "first_seen": "2026-10-19",
-      "forks": 89,
+      "forks": 99,
       "full_name": "social-media-skills/skills",
       "license": "MIT",
       "pushed_at": "2026-10-15",
       "skill_count": 106,
       "skill_count_truncated": false,
-      "stars": 462,
+      "stars": 516,
       "status": "ok"
     },
     "social-media-skills/video-editing-skill": {
@@ -5242,13 +5242,13 @@
       "default_branch": "main",
       "description": "Video editing skill, free: Claude Code, Codex, Cursor and OpenClaw edit talking-head videos: cut silences, ums and retakes, punch-ins, clean audio, captions, chapters. Mac, Windows, Linux.",
       "first_seen": "2026-11-16",
-      "forks": 12,
+      "forks": 13,
       "full_name": "social-media-skills/video-editing-skill",
       "license": "MIT",
       "pushed_at": "2026-11-11",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 17,
+      "stars": 30,
       "status": "ok"
     },
     "softbread/xiaohongshu-doctor": {
@@ -5287,7 +5287,7 @@
       "forks": 0,
       "full_name": "staqly/staqly",
       "license": "AGPL-3.0",
-      "pushed_at": "2026-11-19",
+      "pushed_at": "2026-12-06",
       "skill_count": 0,
       "skill_count_truncated": false,
       "stars": 4,
@@ -5304,7 +5304,7 @@
       "pushed_at": "2026-11-09",
       "skill_count": 10,
       "skill_count_truncated": false,
-      "stars": 288,
+      "stars": 289,
       "status": "ok"
     },
     "syydaniel/juzu": {
@@ -5312,13 +5312,13 @@
       "default_branch": "main",
       "description": "剧组 juzu：从改文案到出片，一个人的 B 站知识视频剧组（Claude Code skill）。A skill for AI coding assistants: a one-person crew that takes a Bilibili explainer video from script to finished 4K film.",
       "first_seen": "2026-11-23",
-      "forks": 4,
+      "forks": 5,
       "full_name": "syydaniel/juzu",
       "license": "MIT",
       "pushed_at": "2026-11-21",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 17,
+      "stars": 20,
       "status": "ok"
     },
     "szhshp/panda-video-generator": {
@@ -5329,10 +5329,10 @@
       "forks": 77,
       "full_name": "szhshp/panda-video-generator",
       "license": null,
-      "pushed_at": "2026-10-18",
+      "pushed_at": "2026-12-02",
       "skill_count": 6,
       "skill_count_truncated": false,
-      "stars": 294,
+      "stars": 297,
       "status": "ok"
     },
     "taisly/agent": {
@@ -5343,10 +5343,10 @@
       "forks": 7,
       "full_name": "taisly/agent",
       "license": "MIT",
-      "pushed_at": "2026-10-22",
-      "skill_count": 1,
+      "pushed_at": "2026-12-06",
+      "skill_count": 2,
       "skill_count_truncated": false,
-      "stars": 211,
+      "stars": 212,
       "status": "ok"
     },
     "tangwenwen-md/chinese-de-ai-writing": {
@@ -5368,13 +5368,13 @@
       "default_branch": "main",
       "description": "把一篇文章或一条视频（抖音、B 站、YouTube，先转逐字稿）一键做成小红书图文、杂志长图、公众号排版和 AI 配音口播短视频的开源 Claude Code / Codex Skill。21 套主题，自动验收，零 npm 依赖。",
       "first_seen": "2026-11-16",
-      "forks": 96,
+      "forks": 102,
       "full_name": "threerocks/article2media",
       "license": "MIT",
       "pushed_at": "2026-11-23",
       "skill_count": 11,
       "skill_count_truncated": false,
-      "stars": 597,
+      "stars": 635,
       "status": "ok"
     },
     "tmakersas/revid-skills": {
@@ -5388,7 +5388,7 @@
       "pushed_at": "2026-11-08",
       "skill_count": 13,
       "skill_count_truncated": false,
-      "stars": 13,
+      "stars": 14,
       "status": "ok"
     },
     "tmwgsicp/wechat-download-api": {
@@ -5399,10 +5399,10 @@
       "forks": 170,
       "full_name": "tmwgsicp/wechat-download-api",
       "license": "AGPL-3.0",
-      "pushed_at": "2026-07-27",
+      "pushed_at": "2026-12-02",
       "skill_count": 0,
       "skill_count_truncated": false,
-      "stars": 1266,
+      "stars": 1278,
       "status": "ok"
     },
     "transformer-gg/skills": {
@@ -5424,13 +5424,13 @@
       "default_branch": "main",
       "description": "Open-source social media scheduler built for AI agents and the teams behind them. Create, schedule and publish posts to every network through MCP or the REST API, or write them yourself in a composer your team will love.",
       "first_seen": "2026-10-19",
-      "forks": 331,
+      "forks": 353,
       "full_name": "trypostit/trypost",
       "license": "AGPL-3.0",
-      "pushed_at": "2026-11-29",
+      "pushed_at": "2026-12-06",
       "skill_count": 18,
       "skill_count_truncated": false,
-      "stars": 1580,
+      "stars": 1629,
       "status": "ok"
     },
     "tsingyuai/growth-lab": {
@@ -5438,13 +5438,13 @@
       "default_branch": "main",
       "description": "An end-to-end growth tool that understands the product, fetch the data it needs, researches the market, executes campaigns, and reviews results to improve the next round of growth. 从代码到市场的开源端到端增长工具。理解产品、接入信息渠道、研究市场、执行增长行动，并基于真实数据自我改进。",
       "first_seen": "2026-10-19",
-      "forks": 168,
+      "forks": 170,
       "full_name": "tsingyuai/growth-lab",
       "license": "Apache-2.0",
       "pushed_at": "2026-11-13",
       "skill_count": 22,
       "skill_count_truncated": false,
-      "stars": 1982,
+      "stars": 1986,
       "status": "ok"
     },
     "ttfake92-lab/skills": {
@@ -5452,13 +5452,13 @@
       "default_branch": "main",
       "description": "AI Agent Skills for content creators — install via npx skills add",
       "first_seen": "2026-11-16",
-      "forks": 48,
+      "forks": 49,
       "full_name": "ttfake92-lab/skills",
       "license": null,
-      "pushed_at": "2026-10-30",
-      "skill_count": 11,
+      "pushed_at": "2026-12-04",
+      "skill_count": 12,
       "skill_count_truncated": false,
-      "stars": 347,
+      "stars": 355,
       "status": "ok"
     },
     "tubeagentkit/youtube-transcript-skills": {
@@ -5466,10 +5466,10 @@
       "default_branch": "main",
       "description": "YouTube transcript Agent Skill for Claude Code, Cursor, Codex and OpenClaw: fetch YouTube video transcripts, search videos, browse channels and playlists.",
       "first_seen": "2026-11-13",
-      "forks": 2,
+      "forks": 3,
       "full_name": "tubeagentkit/youtube-transcript-skills",
       "license": "MIT",
-      "pushed_at": "2026-11-24",
+      "pushed_at": "2026-12-04",
       "skill_count": 1,
       "skill_count_truncated": false,
       "stars": 41,
@@ -5480,13 +5480,13 @@
       "default_branch": "master",
       "description": "抖音公开内容智能搜索，精准检索视频/图文/用户数据,支持多维度排序与时间筛选,输出结构化JSON/Markdown,助力短视频营销、竞品分析与热点追踪",
       "first_seen": "2026-11-16",
-      "forks": 1,
+      "forks": 2,
       "full_name": "um-why/douyin-search-openclaw",
       "license": null,
-      "pushed_at": "2026-11-24",
+      "pushed_at": "2026-12-02",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 4,
+      "stars": 5,
       "status": "ok"
     },
     "um-why/xiaohongshu-openclaw-skill": {
@@ -5497,10 +5497,10 @@
       "forks": 2,
       "full_name": "um-why/xiaohongshu-openclaw-skill",
       "license": "MIT",
-      "pushed_at": "2026-11-24",
+      "pushed_at": "2026-12-02",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 18,
+      "stars": 21,
       "status": "ok"
     },
     "victor-shulga/linkedin-post-writing": {
@@ -5553,7 +5553,7 @@
       "forks": 2,
       "full_name": "vinit-agr/videopowers",
       "license": "MIT",
-      "pushed_at": "2026-11-29",
+      "pushed_at": "2026-12-03",
       "skill_count": 14,
       "skill_count_truncated": false,
       "stars": 6,
@@ -5578,13 +5578,13 @@
       "default_branch": "main",
       "description": "139个完整的小红书运营技能 - Claude Code 技能插件系统。覆盖内容创作、账号运营、互动运营、数据分析、电商转化、平台规则、工具生态、营销推广、增长策略9大分类。",
       "first_seen": "2026-10-19",
-      "forks": 87,
+      "forks": 88,
       "full_name": "vivy-yi/xiaohongshu-skills",
       "license": null,
       "pushed_at": "2026-01-23",
       "skill_count": 9,
       "skill_count_truncated": false,
-      "stars": 571,
+      "stars": 584,
       "status": "ok"
     },
     "vyralcontent/content-skills": {
@@ -5592,13 +5592,13 @@
       "default_branch": "main",
       "description": "A free Agent Skill for writing short-form hooks, scripts, and carousels for TikTok, Reels, and YouTube Shorts.",
       "first_seen": "2026-10-19",
-      "forks": 47,
+      "forks": 56,
       "full_name": "vyralcontent/content-skills",
       "license": "MIT",
       "pushed_at": "2026-06-22",
       "skill_count": 7,
       "skill_count_truncated": false,
-      "stars": 315,
+      "stars": 357,
       "status": "ok"
     },
     "wangcanyu/daihuo-fanpai": {
@@ -5612,7 +5612,7 @@
       "pushed_at": "2026-11-08",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 119,
+      "stars": 124,
       "status": "ok"
     },
     "wavegrain/wavegrain-mcp": {
@@ -5634,13 +5634,13 @@
       "default_branch": "v2",
       "description": "一键同步文章到多个内容平台，支持今日头条、WordPress、知乎、简书、掘金、CSDN、typecho各大平台，一次发布，多平台同步发布。解放个人生产力",
       "first_seen": "2026-10-19",
-      "forks": 1138,
+      "forks": 1142,
       "full_name": "wechatsync/Wechatsync",
       "license": "GPL-3.0",
-      "pushed_at": "2026-11-29",
-      "skill_count": 1,
+      "pushed_at": "2026-12-01",
+      "skill_count": 2,
       "skill_count_truncated": false,
-      "stars": 6685,
+      "stars": 6714,
       "status": "ok"
     },
     "wenziai/wenzi-xiaohongshu-workflow": {
@@ -5654,7 +5654,7 @@
       "pushed_at": "2026-11-20",
       "skill_count": 6,
       "skill_count_truncated": false,
-      "stars": 217,
+      "stars": 220,
       "status": "ok"
     },
     "white0dew/XiaohongshuSkills": {
@@ -5665,10 +5665,10 @@
       "forks": 354,
       "full_name": "white0dew/XiaohongshuSkills",
       "license": "MIT",
-      "pushed_at": "2026-11-29",
+      "pushed_at": "2026-12-06",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 3637,
+      "stars": 3654,
       "status": "ok"
     },
     "why20261/douyin-social": {
@@ -5704,13 +5704,13 @@
       "default_branch": "main",
       "description": "DeepSeek Harness 自媒体工作台插件：一句话记灵感，一键生成脚本、封面、配图和分镜",
       "first_seen": "2026-11-16",
-      "forks": 207,
+      "forks": 211,
       "full_name": "woniuniuniu/dsh-media-desk",
       "license": "MIT",
       "pushed_at": "2026-11-18",
       "skill_count": 0,
       "skill_count_truncated": false,
-      "stars": 1776,
+      "stars": 1873,
       "status": "ok"
     },
     "woodti/mopai": {
@@ -5718,7 +5718,7 @@
       "default_branch": "main",
       "description": "写一次 Markdown，同时发公众号、小红书和 X：公众号一键排版 + 小红书卡片自动分页 + X 推文串拆分。纯前端，开源。",
       "first_seen": "2026-11-16",
-      "forks": 6,
+      "forks": 7,
       "full_name": "woodti/mopai",
       "license": "MIT",
       "pushed_at": "2026-10-31",
@@ -5752,7 +5752,7 @@
       "pushed_at": "2026-01-25",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 876,
+      "stars": 878,
       "status": "ok"
     },
     "wuyoscar/Vibepost": {
@@ -5763,10 +5763,10 @@
       "forks": 0,
       "full_name": "wuyoscar/Vibepost",
       "license": null,
-      "pushed_at": "2026-11-21",
+      "pushed_at": "2026-12-02",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 95,
+      "stars": 97,
       "status": "ok"
     },
     "ww-w-ai/super-video-agent": {
@@ -5780,7 +5780,7 @@
       "pushed_at": "2026-11-29",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 29,
+      "stars": 31,
       "status": "ok"
     },
     "xhoantran/scrapeio-agent": {
@@ -5822,7 +5822,7 @@
       "pushed_at": "2026-06-26",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 308,
+      "stars": 306,
       "status": "ok"
     },
     "xiaohuailabs/xiaohu-wechat-format": {
@@ -5836,7 +5836,7 @@
       "pushed_at": "2026-06-12",
       "skill_count": 2,
       "skill_count_truncated": false,
-      "stars": 709,
+      "stars": 707,
       "status": "ok"
     },
     "xiazhuo123456789/vibe-knowledge-video": {
@@ -5844,13 +5844,13 @@
       "default_branch": "main",
       "description": "Vibe知识大赏风格 AI 知识视频 Skill — 纯代码生成电影感知识短视频（无配音·双语字幕·合成BGM·历史文献再现），风格规范逆向自 8 条抖音爆款原片（1091 帧逐秒分析）",
       "first_seen": "2026-11-16",
-      "forks": 30,
+      "forks": 33,
       "full_name": "xiazhuo123456789/vibe-knowledge-video",
       "license": null,
       "pushed_at": "2026-10-31",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 224,
+      "stars": 241,
       "status": "ok"
     },
     "xixihhhh/clipforge": {
@@ -5858,13 +5858,13 @@
       "default_branch": "main",
       "description": "ClipForge（原『带货剪手』/ daihuo-jianshou）：开源 AI 带货短视频神器——上传一张商品图，AI 自动提炼卖点 + 写种草脚本 + 锁定商品原图不变形 + 配画面/配音/字幕，一键产出抖音小店 / 快手 / 小红书 / TikTok Shop 卖货短视频。0 成本批量出片、开源无水印、本地自部署。也支持一句话主题成片。Open-source AI e-commerce/UGC short-video generator.",
       "first_seen": "2026-10-19",
-      "forks": 348,
+      "forks": 363,
       "full_name": "xixihhhh/clipforge",
       "license": "AGPL-3.0",
-      "pushed_at": "2026-11-20",
+      "pushed_at": "2026-11-30",
       "skill_count": 2,
       "skill_count_truncated": false,
-      "stars": 1477,
+      "stars": 1573,
       "status": "ok"
     },
     "xixihhhh/hotclip": {
@@ -5872,13 +5872,13 @@
       "default_branch": "main",
       "description": "免费开源的 AI 剪辑 / 直播切片工具:长视频、直播回放、播客一键切成爆款竖屏短视频,直发抖音/快手/B站/小红书/视频号——AI 找高光金句、弹幕热度进爆点判断、自动加字幕、横屏转竖屏,本地运行无水印不上传 | Free open-source Opus Clip alternative, 100% local: AI clips long videos & livestream VODs into viral 9:16 shorts for TikTok & YouTube Shorts. No credits, no watermark, no uploads. Win/macOS/Linux.",
       "first_seen": "2026-10-19",
-      "forks": 87,
+      "forks": 91,
       "full_name": "xixihhhh/hotclip",
       "license": "AGPL-3.0",
-      "pushed_at": "2026-11-20",
+      "pushed_at": "2026-11-30",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 531,
+      "stars": 554,
       "status": "ok"
     },
     "xpzouying/x-mcp": {
@@ -5892,7 +5892,7 @@
       "pushed_at": "2026-11-29",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 506,
+      "stars": 507,
       "status": "ok"
     },
     "xpzouying/xiaohongshu-mcp": {
@@ -5900,13 +5900,13 @@
       "default_branch": "main",
       "description": "MCP for xiaohongshu.com",
       "first_seen": "2026-10-19",
-      "forks": 2557,
+      "forks": 2566,
       "full_name": "xpzouying/xiaohongshu-mcp",
       "license": "Apache-2.0",
-      "pushed_at": "2026-11-25",
+      "pushed_at": "2026-12-06",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 17384,
+      "stars": 17503,
       "status": "ok"
     },
     "yang0/handraw-style": {
@@ -5914,13 +5914,13 @@
       "default_branch": "master",
       "description": "手绘风格编号画廊与双语提示词 Skill",
       "first_seen": "2026-10-30",
-      "forks": 983,
+      "forks": 1012,
       "full_name": "yang0/handraw-style",
       "license": null,
-      "pushed_at": "2026-11-29",
+      "pushed_at": "2026-12-01",
       "skill_count": 23,
       "skill_count_truncated": false,
-      "stars": 8347,
+      "stars": 8590,
       "status": "ok"
     },
     "yanhua1010/self-media-content-workflow": {
@@ -5928,13 +5928,13 @@
       "default_branch": "main",
       "description": "Modular, tool-agnostic agent skills for social media content: briefs, trend research, platform-native copy for Xiaohongshu, WeChat, X and YouTube, short video, publishing, and analytics.",
       "first_seen": "2026-10-19",
-      "forks": 116,
+      "forks": 117,
       "full_name": "yanhua1010/self-media-content-workflow",
       "license": "MIT",
       "pushed_at": "2026-11-09",
       "skill_count": 10,
       "skill_count_truncated": false,
-      "stars": 751,
+      "stars": 762,
       "status": "ok"
     },
     "yikart/AiToEarn": {
@@ -5942,13 +5942,13 @@
       "default_branch": "main",
       "description": "Let's use AI to Earn!",
       "first_seen": "2026-11-16",
-      "forks": 4891,
+      "forks": 4991,
       "full_name": "yikart/AiToEarn",
       "license": "MIT",
-      "pushed_at": "2026-11-27",
+      "pushed_at": "2026-12-04",
       "skill_count": 50,
       "skill_count_truncated": false,
-      "stars": 28877,
+      "stars": 29105,
       "status": "ok"
     },
     "yoruuuchan/wechat-md-studio": {
@@ -6004,7 +6004,7 @@
       "pushed_at": "2026-11-12",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 1019,
+      "stars": 1025,
       "status": "ok"
     },
     "yuwen-cool/yuwen-publish-precheck": {
@@ -6018,7 +6018,7 @@
       "pushed_at": "2026-10-08",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 825,
+      "stars": 827,
       "status": "ok"
     },
     "zJay26/douyin-skills": {
@@ -6029,7 +6029,7 @@
       "forks": 9,
       "full_name": "zJay26/douyin-skills",
       "license": "MIT",
-      "pushed_at": "2026-11-05",
+      "pushed_at": "2026-12-01",
       "skill_count": 6,
       "skill_count_truncated": false,
       "stars": 61,
@@ -6040,13 +6040,13 @@
       "default_branch": "main",
       "description": "AI builders digest — monitors top AI builders on X and YouTube podcasts, remixes their content into digestible summaries. Follow builders, not influencers.",
       "first_seen": "2026-10-19",
-      "forks": 919,
+      "forks": 925,
       "full_name": "zarazhangrui/follow-builders",
       "license": null,
-      "pushed_at": "2026-11-29",
+      "pushed_at": "2026-12-06",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 7189,
+      "stars": 7232,
       "status": "ok"
     },
     "zernio-dev/zernio-api": {
@@ -6068,13 +6068,13 @@
       "default_branch": "main",
       "description": "ChatWiki 微信公众号的AI知识库工作流Agent平台，RAG大模型AI客服机器人，致力于成为垂直领域的coze、n8n。",
       "first_seen": "2026-10-19",
-      "forks": 330,
+      "forks": 332,
       "full_name": "zhimaAi/chatwiki",
       "license": null,
-      "pushed_at": "2026-11-27",
+      "pushed_at": "2026-12-04",
       "skill_count": 2,
       "skill_count_truncated": false,
-      "stars": 2120,
+      "stars": 2125,
       "status": "ok"
     },
     "zhjiang22/openclaw-xhs": {
@@ -6099,10 +6099,10 @@
       "forks": 1,
       "full_name": "zhouke0929/wechat-visual-director",
       "license": "Apache-2.0",
-      "pushed_at": "2026-11-25",
+      "pushed_at": "2026-12-04",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 25,
+      "stars": 26,
       "status": "ok"
     },
     "zhoutian1995/jianghushuo-skill": {
@@ -6152,13 +6152,13 @@
       "default_branch": "main",
       "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
       "first_seen": "2026-11-16",
-      "forks": 2685,
+      "forks": 3129,
       "full_name": "zhouxiaoka/autoclip",
       "license": "MIT",
-      "pushed_at": "2026-11-30",
+      "pushed_at": "2026-12-07",
       "skill_count": 3,
       "skill_count_truncated": false,
-      "stars": 18685,
+      "stars": 22681,
       "status": "ok"
     },
     "ziguishian/xhs-visual-director-skill": {
@@ -6172,7 +6172,7 @@
       "pushed_at": "2026-07-03",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 1612,
+      "stars": 1628,
       "status": "ok"
     },
     "zizhanovo/doubaoya-community": {
@@ -6194,13 +6194,13 @@
       "default_branch": "main",
       "description": "AI Agent Skill for automated vlog editing. Feed raw footage, get a finished video. Powered by ffmpeg + Whisper + Vision API.",
       "first_seen": "2026-10-19",
-      "forks": 29,
+      "forks": 30,
       "full_name": "znyupup/ai-video-editing-skill",
       "license": "MIT",
       "pushed_at": "2026-04-27",
       "skill_count": 1,
       "skill_count_truncated": false,
-      "stars": 189,
+      "stars": 194,
       "status": "ok"
     },
     "zyziyun/reelfold": {
