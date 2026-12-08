@@ -10,7 +10,7 @@ This list collects social media skills for AI agents: writing posts and threads,
 
 Many projects come from China's creator scene (Xiaohongshu, Douyin, WeChat Official Accounts) and are documented in Chinese; the descriptions below are translated.
 
-390 skill projects + 54 MCP tools and open-source platforms · metadata updated 2026-12-07
+391 skill projects + 54 MCP tools and open-source platforms · metadata updated 2026-12-07
 
 **Legend**: 🌟 featured · 📝 prompt files (not a standard skill) · 🔌 MCP server or CLI tool · 🧩 full app · 💤 not updated for 180+ days · 📦 archived · ⚠️ repo unavailable
 
@@ -27,7 +27,7 @@ Many projects come from China's creator scene (Xiaohongshu, Douyin, WeChat Offic
 - [New this week](#new) (0)
 - [By type](#by-group)
   - [All-in-one: ideas → content → publishing → review](#group-pipeline) (64)
-  - [Writing and content](#group-writing) (38)
+  - [Writing and content](#group-writing) (39)
   - [Layout, covers, images and short video](#group-visual) (149)
   - [Publishing and automation](#group-publish) (43)
   - [Topics, trends and analytics](#group-research) (79)
@@ -360,6 +360,8 @@ Write posts, threads, titles, voice-over scripts and long articles, adapt them t
 
 - **[traffic-compass](https://github.com/code-wahaha/traffic-compass)** · ★ 102<br>Pre-publish check for Douyin: flags banned ad-law terms, traffic-diversion words, AI-label and licensing red lines, suggests minimal edits and estimates a view range by follower count and niche.<br><sub>Platforms: Douyin</sub><br><sub>updated 2026-11-28 · Chinese · MIT</sub>
 
+- **[HumanPen](https://github.com/humanpen/humanpen-skill)** · ★ 89<br>Document-level humanizer: rewrites a whole .docx/.pptx, or only the passages a Turnitin/iThenticate AI report flagged, in place and in the document's own language (35 languages, incl. Arabic); keeps formatting, tables, citations and formulas.<br><sub>Platforms: Any platform</sub><br><sub>updated 2026-12-02 · Multilingual · Apache-2.0</sub><br><sub>💡 Self-submitted by someone affiliated with HumanPen. Needs a HumanPen API key; jobs use credits, and new accounts get free credits.</sub>
+
 - **[media-publish-check](https://github.com/XshuiAi/media-publish-check)** · ★ 74<br>Pre-publish review for Douyin, Xiaohongshu, WeChat Channels and Kuaishou: whether a video or post can go out as is, what the problems are, how to fix them, and per-platform adaptation.<br><sub>Platforms: RedNote · Douyin · 视频号 · Kuaishou</sub><br><sub>updated 2026-07-22 · Chinese · MIT</sub>
 
 - **[content-risk-detector](https://github.com/liuxingqitd/content-risk-detector)** · ★ 58<br>Compliance check for short-video transcripts against Douyin, Xiaohongshu and WeChat Channels community rules, with a graded risk report and suggested edits.<br><sub>Platforms: RedNote · Douyin · 视频号</sub><br><sub>updated 2026-09-14 · Chinese · MIT</sub>
@@ -441,6 +443,8 @@ npx skills add gainubi/wechat-skills
 npx skills add aaaronmiller/create-viral-content
 # traffic-compass
 npx skills add code-wahaha/traffic-compass
+# HumanPen
+npx skills add humanpen/humanpen-skill
 # media-publish-check
 npx skills add XshuiAi/media-publish-check
 # content-risk-detector
@@ -1848,18 +1852,18 @@ Platforms each repo's README explicitly targets (sorted by stars). "Any platform
 
 **Toutiao** (16): [Wechatsync](https://github.com/wechatsync/Wechatsync) · [md2wechat-skill](https://github.com/geekjourneyx/md2wechat-skill) · [万稿汇 AIMedia](https://github.com/Anning01/AIMedia) · [AIWriteX](https://github.com/iniwap/AIWriteX) · [last30days-skill-cn](https://github.com/Jesseovo/last30days-skill-cn) · [MatrixMedia](https://github.com/hanliang97/MatrixMedia) · [union-search-skill](https://github.com/runningZ1/union-search-skill) · [NewsCrawler](https://github.com/NanmiCoder/NewsCrawler) · [redfox-community](https://github.com/redfox-data/redfox-community) · [redfox_api_skill](https://github.com/liangdabiao/redfox_api_skill) · [wechat-article-pipeline-skill](https://github.com/jhwreal/wechat-article-pipeline-skill) · [openclaw-daily-hot-news](https://github.com/one-box-u/openclaw-daily-hot-news) · [红狐数据 DSH 插件包](https://github.com/redfox-data/redfox-community-dsh) · [SocialDataX](https://github.com/DevinChen2014/socialdatax-skills) · [采诗](https://github.com/ZhongQuinnKing/caishi) · [redfox-mcp](https://github.com/redfox-data/redfox-mcp)
 
-**Any platform** (29): [humanizer](https://github.com/blader/humanizer) · [TrendRadar](https://github.com/sansan0/TrendRadar) · [Humanizer-zh](https://github.com/op7418/Humanizer-zh) · [dbskill](https://github.com/dontbesilent2025/dbskill) · [lieflat-less-ai-tone](https://github.com/larashero3-dotcom/lieflat-less-ai-tone) · [native-subtitle-quote-image](https://github.com/chengyi-ai/native-subtitle-quote-image) · [shuorenhua](https://github.com/MrGeDiao/shuorenhua) · [digital-human-koubo](https://github.com/andyhuo520/digital-human-koubo) · [gif-factory](https://github.com/WoYun520/gif-factory) · [wallstreet-explainer](https://github.com/HeyChengC/wallstreet-explainer) · [video-spec-builder](https://github.com/feicaiclub/video-spec-builder) · [qu-ai-wei](https://github.com/LifelongLazyLearner/qu-ai-wei) · [clipify](https://github.com/louisedesadeleer/clipify) · [anti-ai-slop-writing](https://github.com/jalaalrd/anti-ai-slop-writing) · [DaVinci-AutoEdit-Agent](https://github.com/liuluhaixiu/DaVinci-AutoEdit-Agent) · [xiaoma-durex-copywriter](https://github.com/crawfordxx/xiaoma-durex-copywriter) · [humanizer-skill](https://github.com/Aboudjem/humanizer-skill) · [xiaohu-ip-studio](https://github.com/xiaohuailabs/xiaohu-ip-studio) · [ai-video-editing-skill](https://github.com/znyupup/ai-video-editing-skill) · [easyedit](https://github.com/blixvip/easyedit) · [chaojifeng-video-content-creator](https://github.com/mileson/chaojifeng-video-content-creator) · [skills-videos-cortos](https://github.com/JustCarlos30/skills-videos-cortos) · [十五画境](https://github.com/liuhaisi2026212-maker/motion-palette-15) · [chinese-de-ai-writing](https://github.com/tangwenwen-md/chinese-de-ai-writing) · [sph-work-skills](https://github.com/skystmm/sph-work-skills) · [workbuddy-media-desk](https://github.com/phs-bitqun/workbuddy-media-desk) · [Eason-Agent-Skills](https://github.com/EasonZhu1997/Eason-Agent-Skills) · [viral-structure-teardown](https://github.com/JuneYaooo/viral-structure-teardown) · [skills](https://github.com/HoneyVid/skills)
+**Any platform** (30): [humanizer](https://github.com/blader/humanizer) · [TrendRadar](https://github.com/sansan0/TrendRadar) · [Humanizer-zh](https://github.com/op7418/Humanizer-zh) · [dbskill](https://github.com/dontbesilent2025/dbskill) · [lieflat-less-ai-tone](https://github.com/larashero3-dotcom/lieflat-less-ai-tone) · [native-subtitle-quote-image](https://github.com/chengyi-ai/native-subtitle-quote-image) · [shuorenhua](https://github.com/MrGeDiao/shuorenhua) · [digital-human-koubo](https://github.com/andyhuo520/digital-human-koubo) · [gif-factory](https://github.com/WoYun520/gif-factory) · [wallstreet-explainer](https://github.com/HeyChengC/wallstreet-explainer) · [video-spec-builder](https://github.com/feicaiclub/video-spec-builder) · [qu-ai-wei](https://github.com/LifelongLazyLearner/qu-ai-wei) · [clipify](https://github.com/louisedesadeleer/clipify) · [anti-ai-slop-writing](https://github.com/jalaalrd/anti-ai-slop-writing) · [DaVinci-AutoEdit-Agent](https://github.com/liuluhaixiu/DaVinci-AutoEdit-Agent) · [xiaoma-durex-copywriter](https://github.com/crawfordxx/xiaoma-durex-copywriter) · [humanizer-skill](https://github.com/Aboudjem/humanizer-skill) · [xiaohu-ip-studio](https://github.com/xiaohuailabs/xiaohu-ip-studio) · [ai-video-editing-skill](https://github.com/znyupup/ai-video-editing-skill) · [easyedit](https://github.com/blixvip/easyedit) · [chaojifeng-video-content-creator](https://github.com/mileson/chaojifeng-video-content-creator) · [HumanPen](https://github.com/humanpen/humanpen-skill) · [skills-videos-cortos](https://github.com/JustCarlos30/skills-videos-cortos) · [十五画境](https://github.com/liuhaisi2026212-maker/motion-palette-15) · [chinese-de-ai-writing](https://github.com/tangwenwen-md/chinese-de-ai-writing) · [sph-work-skills](https://github.com/skystmm/sph-work-skills) · [workbuddy-media-desk](https://github.com/phs-bitqun/workbuddy-media-desk) · [Eason-Agent-Skills](https://github.com/EasonZhu1997/Eason-Agent-Skills) · [viral-structure-teardown](https://github.com/JuneYaooo/viral-structure-teardown) · [skills](https://github.com/HoneyVid/skills)
 
 <a id="faq"></a>
 ## FAQ
 
 ### What are the best agent skills for social media?
 
-This list has 390 hand-checked skill projects (data updated 2026-12-07). Start with [All-in-one](#group-pipeline) if you run the whole loop yourself; otherwise go straight to [Writing and content](#group-writing), [Publishing and automation](#group-publish) or [Topics, trends and analytics](#group-research). The [By platform](#by-platforms) index lists every project per platform.
+This list has 391 hand-checked skill projects (data updated 2026-12-07). Start with [All-in-one](#group-pipeline) if you run the whole loop yourself; otherwise go straight to [Writing and content](#group-writing), [Publishing and automation](#group-publish) or [Topics, trends and analytics](#group-research). The [By platform](#by-platforms) index lists every project per platform.
 
 ### Which skills work for X, YouTube, TikTok and LinkedIn?
 
-104 projects target X, 148 YouTube, 119 TikTok and 59 LinkedIn. 29 work on any platform; the most-starred are [humanizer](https://github.com/blader/humanizer), [TrendRadar](https://github.com/sansan0/TrendRadar) and [Humanizer-zh](https://github.com/op7418/Humanizer-zh).
+104 projects target X, 148 YouTube, 119 TikTok and 59 LinkedIn. 30 work on any platform; the most-starred are [humanizer](https://github.com/blader/humanizer), [TrendRadar](https://github.com/sansan0/TrendRadar) and [Humanizer-zh](https://github.com/op7418/Humanizer-zh).
 
 ### What is a social media skill, and how is it different from an MCP server?
 
@@ -1875,7 +1879,7 @@ There are two risks. Your account: automated posting usually logs in as you, and
 
 ### Are these projects safe to install?
 
-Every repo was checked by hand (README, folders and files) and scanned by a script for binaries and archives, install hooks, remote code execution and reads of sensitive files. 390 skill projects and 54 tools and platforms made the list. Repos that were reviewed and turned down are recorded with the reason in [data/ignore.toml](data/ignore.toml) (in Chinese; 413 so far). A normal skill is a few text files and never needs an .exe or .dmg. A clean scan does not prove a skill is safe, so read its `SKILL.md` and scripts before installing.
+Every repo was checked by hand (README, folders and files) and scanned by a script for binaries and archives, install hooks, remote code execution and reads of sensitive files. 391 skill projects and 54 tools and platforms made the list. Repos that were reviewed and turned down are recorded with the reason in [data/ignore.toml](data/ignore.toml) (in Chinese; 413 so far). A normal skill is a few text files and never needs an .exe or .dmg. A clean scan does not prove a skill is safe, so read its `SKILL.md` and scripts before installing.
 
 ### How often is the list updated?
 

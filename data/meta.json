@@ -3165,6 +3165,20 @@
       "stars": 234,
       "status": "ok"
     },
+    "humanpen/humanpen-skill": {
+      "archived": false,
+      "default_branch": "master",
+      "description": "",
+      "first_seen": "2026-12-09",
+      "forks": 1,
+      "full_name": "humanpen/humanpen-skill",
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-02",
+      "skill_count": 1,
+      "skill_count_truncated": false,
+      "stars": 89,
+      "status": "ok"
+    },
     "iBigQiang/feedgrab": {
       "archived": false,
       "default_branch": "main",
