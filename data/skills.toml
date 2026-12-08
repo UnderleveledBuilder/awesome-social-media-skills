@@ -4974,8 +4974,8 @@ checked = 2026-11-13
 
 [[skills]]
 repo = "Distinctfulhq/social-media-skills"
-desc = "六个社媒调研 skill：业务简报、拆解创作者爆款、整理购买前问题、把通讯拆成选题、排下周计划、复盘上周数据"
-desc_en = "Six research skills for social posts: a business brief, posts that beat each creator's usual, questions buyers ask before paying, newsletter angles, next week's plan and a review of last week."
+desc = "十一个社媒调研 skill：业务简报、找出超出创作者常态的爆款、本月上升的视频、拆解单个创作者、挖评论和购买前问题、把通讯拆成选题、排下周计划、复盘自己的帖子"
+desc_en = "Eleven research skills for social posts: a business brief, posts that beat each creator's usual, videos rising this month, creator teardowns, comment and buyer questions, newsletter angles, next week's plan and reviews of your own posts."
 group = "research"
 platforms = ["x", "youtube", "tiktok", "instagram", "linkedin"]
 format = "skill"
