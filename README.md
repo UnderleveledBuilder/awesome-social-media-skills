@@ -10,7 +10,7 @@
 
 这里收录给 AI 智能体（agent）用的自媒体 skill：写小红书笔记和公众号文章、做封面和短视频、定时发布、追热点、回评论、看数据。大多是标准 SKILL.md 格式，支持技能的智能体都能装，装法见[常见问题](#faq)。每个项目都经过人工核对，收录前用脚本做过安全检查，按要干的活和平台整理。
 
-收录 390 个 skill 项目 + 54 个 MCP 工具和开源平台 · 元数据更新于 2026-12-07
+收录 391 个 skill 项目 + 54 个 MCP 工具和开源平台 · 元数据更新于 2026-12-07
 
 **图例**：🌟 精选 · 📝 提示词文件（非标准 skill）· 🔌 MCP 或命令行工具 · 🧩 完整应用 · 💤 超过 180 天未更新 · 📦 已归档 · ⚠️ 仓库失效
 
@@ -27,7 +27,7 @@
 - [本周新增](#new)（0）
 - [按类型](#by-group)
   - [全流程运营：选题 → 创作 → 发布 → 复盘](#group-pipeline)（64）
-  - [文案和内容创作](#group-writing)（38）
+  - [文案和内容创作](#group-writing)（39）
   - [排版、封面配图和短视频](#group-visual)（149）
   - [发布和自动化](#group-publish)（43）
   - [选题、热点和数据分析](#group-research)（79）
@@ -360,6 +360,8 @@ npx skills add anthonyhann/xhs-workflow-skill
 
 - **[traffic-compass](https://github.com/code-wahaha/traffic-compass)** · ★ 102<br>抖音发布前自查：查广告法违禁词、引流词、AI 标注和资质红线，给最小改法，再按粉丝量和赛道估播放区间<br><sub>平台：抖音</sub><br><sub>更新于 2026-11-28 · 中文 · MIT</sub>
 
+- **[HumanPen](https://github.com/humanpen/humanpen-skill)** · ★ 89<br>文档级去 AI 味：整篇 .docx/.pptx 或只改检测报告标出的段落，原地改写为原文语言（35 语，含阿拉伯语），保留排版、表格、引用和公式<br><sub>平台：通用</sub><br><sub>更新于 2026-12-02 · 多语言 · Apache-2.0</sub><br><sub>💡 自荐（与 HumanPen 有关联）。需要 HumanPen API key，按改写字数扣积分，新账号有免费积分</sub>
+
 - **[media-publish-check](https://github.com/XshuiAi/media-publish-check)** · ★ 74<br>发布前审核：抖音、小红书、视频号、快手的视频和图文能不能直接发、问题在哪、怎么改，并按平台改写<br><sub>平台：小红书 · 抖音 · 视频号 · 快手</sub><br><sub>更新于 2026-07-22 · 中文 · MIT</sub>
 
 - **[content-risk-detector](https://github.com/liuxingqitd/content-risk-detector)** · ★ 58<br>短视频逐字稿合规检测：按抖音、小红书、视频号社区规范找风险点，出分级报告和修改建议<br><sub>平台：小红书 · 抖音 · 视频号</sub><br><sub>更新于 2026-09-14 · 中文 · MIT</sub>
@@ -441,6 +443,8 @@ npx skills add gainubi/wechat-skills
 npx skills add aaaronmiller/create-viral-content
 # traffic-compass
 npx skills add code-wahaha/traffic-compass
+# HumanPen
+npx skills add humanpen/humanpen-skill
 # media-publish-check
 npx skills add XshuiAi/media-publish-check
 # content-risk-detector
@@ -1848,7 +1852,7 @@ npx skills add transformer-gg/skills
 
 **Substack 和 Newsletter**（4）：[charlie947/social-media-skills](https://github.com/charlie947/social-media-skills) · [writing-dna-skill](https://github.com/larashero3-dotcom/writing-dna-skill) · [motion-graphics-skills](https://github.com/charlie947/motion-graphics-skills) · [claude-social-media-skills](https://github.com/michaellady/claude-social-media-skills)
 
-**通用**（29）：[humanizer](https://github.com/blader/humanizer) · [TrendRadar](https://github.com/sansan0/TrendRadar) · [Humanizer-zh](https://github.com/op7418/Humanizer-zh) · [dbskill](https://github.com/dontbesilent2025/dbskill) · [lieflat-less-ai-tone](https://github.com/larashero3-dotcom/lieflat-less-ai-tone) · [native-subtitle-quote-image](https://github.com/chengyi-ai/native-subtitle-quote-image) · [shuorenhua](https://github.com/MrGeDiao/shuorenhua) · [digital-human-koubo](https://github.com/andyhuo520/digital-human-koubo) · [gif-factory](https://github.com/WoYun520/gif-factory) · [wallstreet-explainer](https://github.com/HeyChengC/wallstreet-explainer) · [video-spec-builder](https://github.com/feicaiclub/video-spec-builder) · [qu-ai-wei](https://github.com/LifelongLazyLearner/qu-ai-wei) · [clipify](https://github.com/louisedesadeleer/clipify) · [anti-ai-slop-writing](https://github.com/jalaalrd/anti-ai-slop-writing) · [DaVinci-AutoEdit-Agent](https://github.com/liuluhaixiu/DaVinci-AutoEdit-Agent) · [xiaoma-durex-copywriter](https://github.com/crawfordxx/xiaoma-durex-copywriter) · [humanizer-skill](https://github.com/Aboudjem/humanizer-skill) · [xiaohu-ip-studio](https://github.com/xiaohuailabs/xiaohu-ip-studio) · [ai-video-editing-skill](https://github.com/znyupup/ai-video-editing-skill) · [easyedit](https://github.com/blixvip/easyedit) · [chaojifeng-video-content-creator](https://github.com/mileson/chaojifeng-video-content-creator) · [skills-videos-cortos](https://github.com/JustCarlos30/skills-videos-cortos) · [十五画境](https://github.com/liuhaisi2026212-maker/motion-palette-15) · [chinese-de-ai-writing](https://github.com/tangwenwen-md/chinese-de-ai-writing) · [sph-work-skills](https://github.com/skystmm/sph-work-skills) · [workbuddy-media-desk](https://github.com/phs-bitqun/workbuddy-media-desk) · [Eason-Agent-Skills](https://github.com/EasonZhu1997/Eason-Agent-Skills) · [viral-structure-teardown](https://github.com/JuneYaooo/viral-structure-teardown) · [skills](https://github.com/HoneyVid/skills)
+**通用**（30）：[humanizer](https://github.com/blader/humanizer) · [TrendRadar](https://github.com/sansan0/TrendRadar) · [Humanizer-zh](https://github.com/op7418/Humanizer-zh) · [dbskill](https://github.com/dontbesilent2025/dbskill) · [lieflat-less-ai-tone](https://github.com/larashero3-dotcom/lieflat-less-ai-tone) · [native-subtitle-quote-image](https://github.com/chengyi-ai/native-subtitle-quote-image) · [shuorenhua](https://github.com/MrGeDiao/shuorenhua) · [digital-human-koubo](https://github.com/andyhuo520/digital-human-koubo) · [gif-factory](https://github.com/WoYun520/gif-factory) · [wallstreet-explainer](https://github.com/HeyChengC/wallstreet-explainer) · [video-spec-builder](https://github.com/feicaiclub/video-spec-builder) · [qu-ai-wei](https://github.com/LifelongLazyLearner/qu-ai-wei) · [clipify](https://github.com/louisedesadeleer/clipify) · [anti-ai-slop-writing](https://github.com/jalaalrd/anti-ai-slop-writing) · [DaVinci-AutoEdit-Agent](https://github.com/liuluhaixiu/DaVinci-AutoEdit-Agent) · [xiaoma-durex-copywriter](https://github.com/crawfordxx/xiaoma-durex-copywriter) · [humanizer-skill](https://github.com/Aboudjem/humanizer-skill) · [xiaohu-ip-studio](https://github.com/xiaohuailabs/xiaohu-ip-studio) · [ai-video-editing-skill](https://github.com/znyupup/ai-video-editing-skill) · [easyedit](https://github.com/blixvip/easyedit) · [chaojifeng-video-content-creator](https://github.com/mileson/chaojifeng-video-content-creator) · [HumanPen](https://github.com/humanpen/humanpen-skill) · [skills-videos-cortos](https://github.com/JustCarlos30/skills-videos-cortos) · [十五画境](https://github.com/liuhaisi2026212-maker/motion-palette-15) · [chinese-de-ai-writing](https://github.com/tangwenwen-md/chinese-de-ai-writing) · [sph-work-skills](https://github.com/skystmm/sph-work-skills) · [workbuddy-media-desk](https://github.com/phs-bitqun/workbuddy-media-desk) · [Eason-Agent-Skills](https://github.com/EasonZhu1997/Eason-Agent-Skills) · [viral-structure-teardown](https://github.com/JuneYaooo/viral-structure-teardown) · [skills](https://github.com/HoneyVid/skills)
 
 <a id="faq"></a>
 ## 常见问题
@@ -1879,7 +1883,7 @@ Claude Code、Codex 用 `npx skills add 作者/仓库名`，每个分组末尾�
 
 ### X、YouTube、TikTok、LinkedIn 有哪些 skill？
 
-针对 X 的有 104 个，YouTube 148 个，TikTok 119 个，LinkedIn 59 个。不挑平台的通用项目有 29 个，星数最高的是 [humanizer](https://github.com/blader/humanizer)、[TrendRadar](https://github.com/sansan0/TrendRadar)、[Humanizer-zh](https://github.com/op7418/Humanizer-zh)。
+针对 X 的有 104 个，YouTube 148 个，TikTok 119 个，LinkedIn 59 个。不挑平台的通用项目有 30 个，星数最高的是 [humanizer](https://github.com/blader/humanizer)、[TrendRadar](https://github.com/sansan0/TrendRadar)、[Humanizer-zh](https://github.com/op7418/Humanizer-zh)。
 
 ### 让 agent 自动发帖安全吗？会不会封号？
 
@@ -1887,7 +1891,7 @@ Claude Code、Codex 用 `npx skills add 作者/仓库名`，每个分组末尾�
 
 ### 这些项目安全吗？
 
-收录前逐个核对过仓库说明、目录和文件，并用脚本查过二进制和压缩包、安装钩子、远程执行和读敏感文件。收录了 390 个 skill 项目和 54 个工具与平台。看过但没收的，原因逐条记在 [data/ignore.toml](data/ignore.toml)（目前 413 个）。正常的 skill 只是几份文本文件，用不着 exe 或 dmg。脚本查不到不等于安全，安装前先读一遍它的 `SKILL.md` 和脚本。
+收录前逐个核对过仓库说明、目录和文件，并用脚本查过二进制和压缩包、安装钩子、远程执行和读敏感文件。收录了 391 个 skill 项目和 54 个工具与平台。看过但没收的，原因逐条记在 [data/ignore.toml](data/ignore.toml)（目前 413 个）。正常的 skill 只是几份文本文件，用不着 exe 或 dmg。脚本查不到不等于安全，安装前先读一遍它的 `SKILL.md` 和脚本。
 
 ### 多久更新一次？
 

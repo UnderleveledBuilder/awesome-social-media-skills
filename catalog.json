@@ -2243,6 +2243,32 @@
    "checked": "2026-10-19"
   },
   {
+   "repo": "humanpen/humanpen-skill",
+   "url": "https://github.com/humanpen/humanpen-skill",
+   "name": "HumanPen",
+   "group": "writing",
+   "platforms": [
+    "general"
+   ],
+   "format": "skill",
+   "lang": "multi",
+   "agents": [
+    "claude-code",
+    "codex"
+   ],
+   "featured": false,
+   "desc": "文档级去 AI 味：整篇 .docx/.pptx 或只改检测报告标出的段落，原地改写为原文语言（35 语，含阿拉伯语），保留排版、表格、引用和公式",
+   "desc_en": "Document-level humanizer: rewrites a whole .docx/.pptx, or only the passages a Turnitin/iThenticate AI report flagged, in place and in the document's own language (35 languages, incl. Arabic); keeps formatting, tables, citations and formulas.",
+   "note": "自荐（与 HumanPen 有关联）。需要 HumanPen API key，按改写字数扣积分，新账号有免费积分",
+   "note_en": "Self-submitted by someone affiliated with HumanPen. Needs a HumanPen API key; jobs use credits, and new accounts get free credits.",
+   "stars": 89,
+   "pushed_at": "2026-12-02",
+   "license": "Apache-2.0",
+   "skills": 1,
+   "install": "npx skills add humanpen/humanpen-skill",
+   "checked": "2026-12-09"
+  },
+  {
    "repo": "XshuiAi/media-publish-check",
    "url": "https://github.com/XshuiAi/media-publish-check",
    "name": "media-publish-check",
