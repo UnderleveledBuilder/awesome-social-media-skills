@@ -4789,6 +4789,20 @@
       "stars": 25,
       "status": "ok"
     },
+    "rarora2026-gif/postwharf-skill": {
+      "archived": false,
+      "default_branch": "main",
+      "description": "Agent skill for publishing and scheduling social media posts to Instagram, TikTok, X, LinkedIn, YouTube, Facebook, Threads, Pinterest, Bluesky and Telegram with PostWharf. Works in Claude Code, Codex, OpenClaw and Hermes.",
+      "first_seen": "2026-12-11",
+      "forks": 0,
+      "full_name": "rarora2026-gif/postwharf-skill",
+      "license": "MIT",
+      "pushed_at": "2026-12-11",
+      "skill_count": 1,
+      "skill_count_truncated": false,
+      "stars": 0,
+      "status": "ok"
+    },
     "read2017/jianghushuo-oral-skill": {
       "archived": false,
       "default_branch": "main",

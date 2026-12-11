@@ -1,5 +1,5 @@
 {
- "name": "awesome-social-media-skills",
+ "name": "UnderleveledBuilder_awesome-social-media-skills",
  "url": "https://github.com/UnderleveledBuilder/awesome-social-media-skills",
  "updated": "2026-12-07",
  "format_version": 1,
@@ -7643,6 +7643,40 @@
    "skills": 1,
    "install": "npx skills add octopost-ink/octopost-plugin",
    "checked": "2026-11-23"
+  },
+  {
+   "repo": "rarora2026-gif/postwharf-skill",
+   "url": "https://github.com/rarora2026-gif/postwharf-skill",
+   "name": "PostWharf",
+   "group": "publish",
+   "platforms": [
+    "instagram",
+    "tiktok",
+    "x",
+    "linkedin",
+    "youtube",
+    "facebook",
+    "threads",
+    "pinterest"
+   ],
+   "format": "skill",
+   "lang": "en",
+   "agents": [
+    "claude-code",
+    "codex",
+    "openclaw"
+   ],
+   "featured": false,
+   "desc": "PostWharf 官方 skill：经托管 MCP 往 Instagram、TikTok、X 等 10 个平台发帖或排期，发前检查、等你确认，每个平台回执",
+   "desc_en": "Publish or schedule one post to Instagram, TikTok, X, LinkedIn, YouTube, Facebook, Threads, Pinterest, Bluesky and Telegram via PostWharf's hosted MCP server or wharf CLI. It checks the post first, waits for your yes, and returns a receipt from each network.",
+   "note": "要 PostWharf 账号，MCP 用 OAuth 登录；免费方案每月 20 条，不用绑卡",
+   "note_en": "Requires a PostWharf account; the MCP server signs in with OAuth. The free plan covers 20 posts a month with no card.",
+   "stars": 0,
+   "pushed_at": "2026-12-11",
+   "license": "MIT",
+   "skills": 1,
+   "install": "npx skills add rarora2026-gif/postwharf-skill",
+   "checked": "2026-12-11"
   },
   {
    "repo": "mvanhorn/last30days-skill",
