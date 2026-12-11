@@ -4971,3 +4971,17 @@ agents = ["claude-code", "cursor", "codex"]
 note = "要 EasySociable 账号（CLI 里 easysociable auth login），成图在它的网页 Studio 里改和下载"
 note_en = "Requires an EasySociable account (easysociable auth login in the CLI); you edit and download the pages in its web Studio."
 checked = 2026-11-13
+
+[[skills]]
+repo = "rarora2026-gif/postwharf-skill"
+name = "PostWharf"
+desc = "PostWharf 官方 skill：经托管 MCP 往 Instagram、TikTok、X 等 10 个平台发帖或排期，发前检查、等你确认，每个平台回执"
+desc_en = "Publish or schedule one post to Instagram, TikTok, X, LinkedIn, YouTube, Facebook, Threads, Pinterest, Bluesky and Telegram via PostWharf's hosted MCP server or wharf CLI. It checks the post first, waits for your yes, and returns a receipt from each network."
+group = "publish"
+platforms = ["instagram", "tiktok", "x", "linkedin", "youtube", "facebook", "threads", "pinterest"]
+format = "skill"
+lang = "en"
+agents = ["claude-code", "codex", "openclaw"]
+note = "要 PostWharf 账号，MCP 用 OAuth 登录；免费方案每月 20 条，不用绑卡"
+note_en = "Requires a PostWharf account; the MCP server signs in with OAuth. The free plan covers 20 posts a month with no card."
+checked = 2026-12-11
