@@ -2825,7 +2825,7 @@ lang = "zh"
 checked = 2026-10-19
 
 [[skills]]
-repo = "BadKid90s/Spreado"
+repo = "chillaxlab/Spreado"
 desc = "开源视频发布工具：一键同步到抖音、小红书、快手、视频号，扫码登录、管理 Cookie，带 skill"
 desc_en = "Open-source video publisher: one click to Douyin, Xiaohongshu, Kuaishou and WeChat Channels, with QR login and cookie management, plus an agent skill."
 group = "publish"
@@ -4653,7 +4653,7 @@ lang = "en"
 checked = 2026-11-16
 
 [[skills]]
-repo = "Abhishek-B-R/social0-oss"
+repo = "indiefleet/social0-oss"
 name = "Social0"
 desc = "Social0：多平台排期发帖，带实时数据和统一收件箱，后台能做的都开放成 REST、命令行和 MCP"
 desc_en = "Social0: a multi-platform social scheduler that publishes to nine networks in parallel, with live analytics, a unified inbox and automation; everything the dashboard does is also available over a REST API, a CLI and an MCP server."
