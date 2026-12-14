@@ -4760,8 +4760,8 @@ platforms = ["xiaohongshu", "douyin", "weibo", "zhihu", "bilibili", "kuaishou", 
 format = "mcp"
 lang = "multi"
 agents = ["claude-code", "cursor", "codex"]
-note = "要 EveryInfra 的 API key，按次计费，失败和空结果不收费"
-note_en = "Requires an EveryInfra API key; billed per call, failed and empty results are not charged."
+note = "要 EveryInfra 的 API key，按次计费，失败不收费"
+note_en = "Requires an EveryInfra API key; billed per call, failed calls are not charged."
 checked = 2026-11-29
 
 # ───────── 相关开源平台 ─────────
