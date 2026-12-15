@@ -3798,6 +3798,20 @@ note_en = "Data comes from the ScrapeAtlas API, which needs a key."
 checked = 2026-11-16
 
 [[skills]]
+repo = "CancelYourSaas/x-mcp"
+desc = "X 运营 MCP：在你已登录的浏览器里搜帖子、找回复机会、写草稿、排期并发布推文和回复"
+desc_en = "X MCP server that searches posts, finds reply opportunities, drafts, schedules and posts tweets and replies through your own logged-in browser via a bundled Chrome extension."
+group = "mcp"
+platforms = ["x"]
+format = "mcp"
+lang = "en"
+agents = ["claude-code"]
+install = "claude mcp add x -- npx -y @cancelyoursaas/x-mcp"
+note = "要装附带的 Chrome 扩展并保持 x.com 登录"
+note_en = "Requires the bundled Chrome extension and a logged-in x.com session."
+checked = 2026-12-15
+
+[[skills]]
 repo = "redfox-data/redfox-community-dsh"
 name = "红狐数据 DSH 插件包"
 desc = "红狐数据给 DeepSeek Harness 的官方插件包：100 多个自媒体数据 skill，搜内容、追热点、分析评论、诊断账号"
