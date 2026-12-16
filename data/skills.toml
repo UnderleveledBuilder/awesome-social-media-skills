@@ -4971,3 +4971,17 @@ agents = ["claude-code", "cursor", "codex"]
 note = "要 EasySociable 账号（CLI 里 easysociable auth login），成图在它的网页 Studio 里改和下载"
 note_en = "Requires an EasySociable account (easysociable auth login in the CLI); you edit and download the pages in its web Studio."
 checked = 2026-11-13
+
+[[skills]]
+repo = "fetchproof/skill"
+name = "Fetchproof skills"
+desc = "创作者拆解、YouTube/TikTok 爆款视频及开头钩子、Meta 广告库竞品研究、YouTube 字幕，4 个 skill 共用一个 API key"
+desc_en = "Four skills on live public data: creator teardowns for YouTube, TikTok, Instagram and X, outlier videos with their opening hooks, Meta Ad Library competitor research, and YouTube transcripts."
+group = "research"
+platforms = ["youtube", "tiktok", "instagram", "facebook", "x"]
+format = "skill"
+lang = "en"
+agents = ["claude-code", "codex", "cursor"]
+note = "要 Fetchproof API key（注册送 100 积分，之后按次预付费）"
+note_en = "Requires a Fetchproof API key (100 free credits at signup, then prepaid per call)."
+checked = 2026-12-02
