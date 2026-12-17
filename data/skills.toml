@@ -4971,3 +4971,10 @@ agents = ["claude-code", "cursor", "codex"]
 note = "要 EasySociable 账号（CLI 里 easysociable auth login），成图在它的网页 Studio 里改和下载"
 note_en = "Requires an EasySociable account (easysociable auth login in the CLI); you edit and download the pages in its web Studio."
 checked = 2026-11-13
+[[skills]]
+repo = "humanpen/humanpen-skill"
+name = "HumanPen"
+group = "writing"
+platforms = ["general"]
+language = "Multilingual"
+note = "Self-submitted by someone affiliated with HumanPen. Needs a HumanPen API key; jobs use credits, and new accounts get 100 free credits."
