@@ -4971,3 +4971,17 @@ agents = ["claude-code", "cursor", "codex"]
 note = "要 EasySociable 账号（CLI 里 easysociable auth login），成图在它的网页 Studio 里改和下载"
 note_en = "Requires an EasySociable account (easysociable auth login in the CLI); you edit and download the pages in its web Studio."
 checked = 2026-11-13
+
+[[skills]]
+repo = "socialtoai/socialtoai-skills"
+name = "SocialToAI skills"
+desc = "社媒调研 12 个 skill：跨平台品牌周报、关键词新帖、评论痛点和购买动机、竞品笔记、海外口碑、达人筛选，交回带原帖链接的表"
+desc_en = "12 research skills that return a finished table linked to the original posts: cross-platform brand weekly, new posts for a keyword, comment pain points, competitor notes, overseas reputation and creator shortlists."
+group = "research"
+platforms = ["x", "reddit", "tiktok", "instagram", "youtube", "linkedin", "xiaohongshu", "douyin", "wechat"]
+format = "skill"
+lang = "multi"
+agents = ["claude-code", "codex", "cursor"]
+note = "要 SocialToAI 账号，按次计费（新账号送 100 积分）；只读公开内容，不发帖"
+note_en = "Requires a SocialToAI account, pay per call (new accounts get 100 free credits); reads public content only and does not post."
+checked = 2026-12-15
