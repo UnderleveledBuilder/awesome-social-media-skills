@@ -4971,3 +4971,18 @@ agents = ["claude-code", "cursor", "codex"]
 note = "要 EasySociable 账号（CLI 里 easysociable auth login），成图在它的网页 Studio 里改和下载"
 note_en = "Requires an EasySociable account (easysociable auth login in the CLI); you edit and download the pages in its web Studio."
 checked = 2026-11-13
+
+[[skills]]
+repo = "nicklaunches/youtube-advanced-suite"
+name = "Youtube Advanced Suite"
+desc = "YouTube 频道数据 MCP：用你自己的登录把 Studio 数据存进本地 SQLite，agent 只读查询流量来源、点击率、留存、观众和评论"
+desc_en = "YouTube channel analytics MCP: captures your own channel from YouTube Studio with your own sign-in into a local SQLite history, then lets your agent read traffic sources, CTR, retention, audience and comments. Read-only."
+group = "mcp"
+platforms = ["youtube"]
+format = "mcp"
+lang = "en"
+agents = ["claude-code", "cursor"]
+install = "npx -y plaudo-yt mcp"
+note = "非官方工具，与 YouTube 和 Google 无关；抓数据用你自己的 Studio 登录态，YouTube 条款限制自动化访问，首次抓取前会让你确认；MCP 服务本身只读本地数据库、不联网"
+note_en = "Unofficial, not affiliated with YouTube or Google. Captures use your own Studio session and YouTube's terms restrict automated access, so it asks you to accept a notice first; the MCP server itself only reads the local database and never goes online."
+checked = 2026-12-06
