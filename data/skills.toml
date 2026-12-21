@@ -4971,3 +4971,17 @@ agents = ["claude-code", "cursor", "codex"]
 note = "要 EasySociable 账号（CLI 里 easysociable auth login），成图在它的网页 Studio 里改和下载"
 note_en = "Requires an EasySociable account (easysociable auth login in the CLI); you edit and download the pages in its web Studio."
 checked = 2026-11-13
+
+[[skills]]
+repo = "schedurly/skills"
+name = "Schedurly"
+desc = "为 AI agent 打造的社交媒体排期工具：你的 agent 撰写帖子、安排发布并衡量效果"
+desc_en = "The social media scheduler built for AI agents. Your agent writes a native post for each network, schedules it with your approval and tracks how it performs."
+group = "publish"
+platforms = ["x", "youtube", "tiktok", "instagram", "linkedin", "threads", "facebook", "pinterest"]
+format = "skill"
+lang = "en"
+agents = ["claude-code", "codex", "cursor", "gemini-cli"]
+note = "schedurly-* 系列要 Schedurly 付费套餐，通过它托管的 MCP 服务连接"
+note_en = "The schedurly-* skills need a paid Schedurly plan and connect through its hosted MCP server."
+checked = 2026-12-09
