@@ -4971,3 +4971,18 @@ agents = ["claude-code", "cursor", "codex"]
 note = "要 EasySociable 账号（CLI 里 easysociable auth login），成图在它的网页 Studio 里改和下载"
 note_en = "Requires an EasySociable account (easysociable auth login in the CLI); you edit and download the pages in its web Studio."
 checked = 2026-11-13
+
+[[skills]]
+repo = "Youhai020616/freepost-agent"
+name = "Freepost"
+desc = "Freepost MCP/CLI/Skill：22 个国内外社媒平台的规则校验、草稿排期、评论分拣、数据分析和只读养号"
+desc_en = "Freepost MCP, CLI and Agent Skill: rule-checking, drafting, scheduling, comment triage, analytics and read-only passive warm-up across 22 Chinese and global social platforms (24 tools, 22 platform resources, 5 prompts)."
+group = "mcp"
+platforms = ["xiaohongshu", "douyin", "channels", "bilibili", "weibo", "zhihu", "kuaishou", "x", "youtube", "tiktok", "instagram", "linkedin", "threads", "facebook", "reddit", "pinterest"]
+format = "mcp"
+lang = "en"
+agents = ["claude-code", "codex", "cursor"]
+install = "npx freepost setup"
+note = "需 Freepost 账号（免费版含 2 个账号）；发布、排期和评论回复需人工确认，养号严格只读，不存社交平台密码"
+note_en = "Requires a Freepost account (free tier includes 2 accounts). Publishing, scheduling and comment replies require human confirmation; warm-up is strictly read-only and social passwords are never stored."
+checked = 2026-12-19
