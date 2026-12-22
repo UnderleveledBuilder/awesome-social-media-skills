@@ -4971,3 +4971,17 @@ agents = ["claude-code", "cursor", "codex"]
 note = "要 EasySociable 账号（CLI 里 easysociable auth login），成图在它的网页 Studio 里改和下载"
 note_en = "Requires an EasySociable account (easysociable auth login in the CLI); you edit and download the pages in its web Studio."
 checked = 2026-11-13
+
+[[skills]]
+repo = "magichourhq/skills"
+name = "Magic Hour Skills"
+desc = "AI 短视频、封面配图、口播与广告素材技能包：支持图生视频、文生视频、封面图、口型同步、换脸与视频编辑"
+desc_en = "Official Magic Hour agent skills for social media creators: short-form AI video generation, thumbnails, talking videos, UGC ad variants, face swap, and image/video editing."
+group = "visual"
+platforms = ["general"]
+format = "skill"
+lang = "en"
+agents = ["claude-code", "codex", "cursor"]
+note = "需 Magic Hour API Key（https://magichour.ai/api），调用云端视频与图像生成服务"
+note_en = "Requires a Magic Hour API key (https://magichour.ai/api) for cloud video and image generation."
+checked = 2026-12-16
