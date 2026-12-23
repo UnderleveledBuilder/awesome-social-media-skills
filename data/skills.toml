@@ -4971,3 +4971,17 @@ agents = ["claude-code", "cursor", "codex"]
 note = "要 EasySociable 账号（CLI 里 easysociable auth login），成图在它的网页 Studio 里改和下载"
 note_en = "Requires an EasySociable account (easysociable auth login in the CLI); you edit and download the pages in its web Studio."
 checked = 2026-11-13
+
+[[skills]]
+repo = "AL-Global-Org/martllm-claude-plugin"
+desc = "Claude Code 插件：把商品页读成结构化 JSON，再出产品图和短视频，可先报价再生成"
+desc_en = "Claude Code plugin: reads a product page into structured JSON, then makes product shots and short videos, quoting each call before it runs."
+group = "visual"
+platforms = ["general"]
+format = "skill"
+lang = "zh"
+checked = 2026-12-23
+agents = ["claude-code"]
+name = "MartLLM 插件"
+note = "要 MartLLM 账号，预付 $5 起，无免费额度；安装脚本是 curl | sh，安全脚本标了要看"
+note_en = "Needs a MartLLM account, prepaid from $5, no free tier. Install scripts pipe curl to sh, which the security script flags for review."
