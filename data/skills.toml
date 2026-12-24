@@ -2618,7 +2618,7 @@ agents = ["claude-code"]
 checked = 2026-11-16
 
 [[skills]]
-repo = "kaomei/stickman-video-director"
+repo = "doorlessai/stickman-video-director"
 desc = "火柴人动画视频：给一段文案，出带配音、字幕和音效的成片，15 种风格，做 YouTube、Shorts、TikTok 的不露脸账号"
 desc_en = "Turns a script into an animated stickman video with voiceover, captions and sound effects, in 15 styles, for faceless YouTube, Shorts and TikTok channels; renders locally with your agent plus basic image and TTS tools."
 group = "visual"
