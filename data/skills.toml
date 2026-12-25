@@ -4971,3 +4971,17 @@ agents = ["claude-code", "cursor", "codex"]
 note = "要 EasySociable 账号（CLI 里 easysociable auth login），成图在它的网页 Studio 里改和下载"
 note_en = "Requires an EasySociable account (easysociable auth login in the CLI); you edit and download the pages in its web Studio."
 checked = 2026-11-13
+
+[[skills]]
+repo = "silklinedata/china-search-skills"
+name = "China Search Skills"
+desc = "发布前体检：小红书、抖音、公众号的标题字数、话题、违禁词和导流词，每条规则附出处；查百度联想词，看平台搜索词和排在前面的内容"
+desc_en = "Checks a Xiaohongshu, Douyin or WeChat draft before posting: title length, topics, banned and off-platform words, each rule with its source. Also Baidu suggestions, what people search for and what already ranks."
+group = "research"
+platforms = ["xiaohongshu", "douyin", "wechat"]
+format = "skill"
+lang = "en"
+agents = ["claude-code", "codex"]
+note = "体检和百度联想词免费、不用 key；查平台搜索词和竞品内容要 Silkline API key，按条计费"
+note_en = "Draft checks and Baidu suggestions are free and need no key; live keyword and competitor data need a Silkline API key, paid per record."
+checked = 2026-12-25
