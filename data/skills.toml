@@ -4971,3 +4971,17 @@ agents = ["claude-code", "cursor", "codex"]
 note = "要 EasySociable 账号（CLI 里 easysociable auth login），成图在它的网页 Studio 里改和下载"
 note_en = "Requires an EasySociable account (easysociable auth login in the CLI); you edit and download the pages in its web Studio."
 checked = 2026-11-13
+
+[[skills]]
+repo = "zebracatai/skills"
+name = "Zebracat"
+desc = "把想法、脚本、文章链接或商品页做成带配音和字幕的短视频，先报价再生成，可定时发到 TikTok、Instagram、YouTube"
+desc_en = "Turns an idea, script, article link or product page into a short video with voiceover and captions, quotes the price before generating, and can schedule posts to TikTok, Instagram and YouTube."
+group = "visual"
+platforms = ["tiktok", "instagram", "youtube"]
+format = "skill"
+lang = "en"
+agents = ["claude-code", "codex", "cursor"]
+note = "要 Zebracat 账号，生成视频消耗套餐积分或 API 余额"
+note_en = "Requires a Zebracat account; generating videos spends plan credits or API balance."
+checked = 2026-12-16
