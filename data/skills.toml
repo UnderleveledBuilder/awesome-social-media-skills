@@ -4971,3 +4971,17 @@ agents = ["claude-code", "cursor", "codex"]
 note = "要 EasySociable 账号（CLI 里 easysociable auth login），成图在它的网页 Studio 里改和下载"
 note_en = "Requires an EasySociable account (easysociable auth login in the CLI); you edit and download the pages in its web Studio."
 checked = 2026-11-13
+
+[[skills]]
+repo = "Plainprobe/plainprobe-skills"
+name = "Plainprobe YouTube skills"
+desc = "读取 YouTube 视频、播放列表和频道的字幕：定位某句话出现在第几秒，汇总频道近期视频"
+desc_en = "Reads the captions of YouTube videos, playlists and channels: finds the second something is said, with a link, and writes a digest of a channel's recent videos."
+group = "research"
+platforms = ["youtube"]
+format = "skill"
+lang = "en"
+agents = ["claude-code", "codex", "gemini-cli"]
+note = "要 Apify 账号，字幕按条收费（每 1,000 条 2 美元）"
+note_en = "Requires an Apify account; transcripts are paid ($2 per 1,000)."
+checked = 2026-12-23
