@@ -431,7 +431,7 @@ note_en = "WeChat drafts use the official API; Toutiao and Xiaohongshu drafts ne
 checked = 2026-11-16
 
 [[skills]]
-repo = "shiker1996/wechat-editroom"
+repo = "shiker1996/jianzi-editroom"
 desc = "见字公众号编辑工作台：接信息源找热点、核事实、定选题、写稿审稿、排版、出封面和小红书图文，本地运行"
 desc_en = "Jianzi, a local-first WeChat editing workbench: pull trends from RSS, Reddit and the web, check facts, pick topics, draft and review, lay out, and produce covers and Xiaohongshu image posts, with skills for Codex and WorkBuddy."
 group = "pipeline"
