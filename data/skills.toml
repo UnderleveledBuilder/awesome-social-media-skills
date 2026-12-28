@@ -712,6 +712,20 @@ note = "用你的 Instagram 登录 cookie，存在本机"
 note_en = "Uses your Instagram login cookie, stored locally."
 checked = 2026-11-23
 
+[[skills]]
+repo = "socialbu/socialbu-agent"
+name = "SocialBu"
+desc = "四个 skill：给短视频配爆款开头、加绿幕梗、排内容日历，这三个免账号；第四个用 SocialBu 排期发布、回评论、看数据"
+desc_en = "Four skills: open a short video with a viral clip, add green screen memes to your footage, and plan a content calendar, all without an account; the fourth schedules posts, replies to comments and reads analytics through SocialBu."
+group = "pipeline"
+platforms = ["tiktok", "instagram", "youtube"]
+format = "skill"
+lang = "en"
+agents = ["claude-code", "codex", "cursor", "opencode", "openclaw", "gemini-cli"]
+note = "排期、发布和看数据要 SocialBu 账号，有免费档，部分功能要付费套餐"
+note_en = "Scheduling, publishing and analytics need a SocialBu account; there is a Free plan, and some features need a paid plan."
+checked = 2026-12-28
+
 # ───────── 文案和内容创作 ─────────
 
 [[skills]]
