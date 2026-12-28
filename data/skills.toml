@@ -4971,3 +4971,13 @@ agents = ["claude-code", "cursor", "codex"]
 note = "要 EasySociable 账号（CLI 里 easysociable auth login），成图在它的网页 Studio 里改和下载"
 note_en = "Requires an EasySociable account (easysociable auth login in the CLI); you edit and download the pages in its web Studio."
 checked = 2026-11-13
+[[skills]]
+repo = "imagine-art/CreativeWorkshop-for-Agents"
+name = "CreativeWorkshop"
+desc = "创意生成：agent 通过本地工具编辑图片与短视频，做封面和社媒素材"
+desc_en = "Creative generation for agents: an installable skill plus MCP server and CLI that edit images and short video locally, for covers and social content."
+group = "visual"
+platforms = ["general"]
+format = "skill"
+lang = "en"
+checked = 2026-12-25
