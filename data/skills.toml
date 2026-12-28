@@ -4971,3 +4971,18 @@ agents = ["claude-code", "cursor", "codex"]
 note = "要 EasySociable 账号（CLI 里 easysociable auth login），成图在它的网页 Studio 里改和下载"
 note_en = "Requires an EasySociable account (easysociable auth login in the CLI); you edit and download the pages in its web Studio."
 checked = 2026-11-13
+
+[[skills]]
+repo = "FeedMCP/zimeiti-skills"
+name = "FeedMCP 自媒体与增长运营技能包"
+desc = "自媒体与增长调研：爆款选题雷达、评论痛点挖掘、达人背调、竞品广告监控、公众号归档与视频字幕拆解，覆盖 21 平台"
+desc_en = "Growth & creator research skills: viral topic radar, comment pain-point mining, creator due diligence, competitor ad monitoring, WeChat archiving and video transcripts across 21 platforms via FeedMCP."
+group = "research"
+platforms = ["xiaohongshu", "douyin", "wechat", "channels", "bilibili", "weibo", "kuaishou", "zhihu", "tiktok", "youtube", "x", "instagram", "reddit", "linkedin"]
+format = "skill"
+lang = "multi"
+agents = ["claude-code", "codex", "cursor", "openclaw"]
+note = "免登录免 Cookie，支持 OAuth 2.1 或 FeedMCP API key（新号送 $0.10 试用额度，按次计费、报错不扣费）"
+note_en = "No login or cookies required; connects via FeedMCP OAuth 2.1 MCP or API key ($0.10 free starter credit, pay per call, failed calls free)."
+checked = 2026-12-16
+
