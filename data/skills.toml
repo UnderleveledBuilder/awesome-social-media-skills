@@ -4971,3 +4971,17 @@ agents = ["claude-code", "cursor", "codex"]
 note = "要 EasySociable 账号（CLI 里 easysociable auth login），成图在它的网页 Studio 里改和下载"
 note_en = "Requires an EasySociable account (easysociable auth login in the CLI); you edit and download the pages in its web Studio."
 checked = 2026-11-13
+
+[[skills]]
+repo = "a1lane/a1lane-mcp"
+name = "A1 Lane"
+desc = "通过远程 MCP（19 个工具）在 12 个社交平台和 5 个社区连接器上起草、排期、发布视频和图文，并附带回读验证的投递回执。"
+desc_en = "Draft, schedule, publish, and verify posts and video across 12 platforms plus 5 community connectors via remote MCP (19 tools) with per-destination delivery receipts."
+group = "publishing"
+platforms = ["youtube", "instagram", "tiktok", "facebook", "x", "linkedin", "pinterest", "threads", "bluesky", "mastodon", "discord", "telegram"]
+format = "mcp"
+lang = "multi"
+agents = ["claude-code", "cursor", "codex", "openclaw"]
+note = "Free plan includes 3 connected accounts ($0, no card). Docs: https://docs.a1lane.ai/mcp/overview"
+note_en = "Free plan includes 3 connected accounts ($0, no card). Hosted Streamable HTTP MCP at https://a1lane.ai/mcp/v1 with OAuth 2.1. Docs: https://docs.a1lane.ai/mcp/overview"
+checked = 2026-12-27
