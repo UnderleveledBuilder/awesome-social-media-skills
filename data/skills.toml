@@ -4971,3 +4971,16 @@ agents = ["claude-code", "cursor", "codex"]
 note = "要 EasySociable 账号（CLI 里 easysociable auth login），成图在它的网页 Studio 里改和下载"
 note_en = "Requires an EasySociable account (easysociable auth login in the CLI); you edit and download the pages in its web Studio."
 checked = 2026-11-13
+
+[[skills]]
+repo = "oaze-aigc/wechat-official-account-ops-skill"
+name = "公众号全链路托管"
+desc = "微信公众号全链路托管：热点选题、原创写稿、授权配图、排版、定时草稿，发表前管理员扫码确认"
+desc_en = "End-to-end WeChat Official Account operations in Muse: hotspot topics, original writing, licensed photos, layout and scheduled drafts; admin QR scan required before publishing."
+group = "pipeline"
+platforms = ["wechat"]
+format = "skill"
+lang = "zh"
+note = "运行在 Muse 环境；发表前需管理员扫码确认，不可绕过；不承诺涨粉/收益"
+note_en = "Runs in the Muse environment; admin QR confirmation required before publishing and cannot be bypassed; no growth or revenue promises."
+checked = 2026-12-24
