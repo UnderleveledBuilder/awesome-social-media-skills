@@ -4971,3 +4971,15 @@ agents = ["claude-code", "cursor", "codex"]
 note = "要 EasySociable 账号（CLI 里 easysociable auth login），成图在它的网页 Studio 里改和下载"
 note_en = "Requires an EasySociable account (easysociable auth login in the CLI); you edit and download the pages in its web Studio."
 checked = 2026-11-13
+
+[[skills]]
+repo = "heygen-com/hyperframes"
+name = "HyperFrames"
+desc = "HeyGen 开源的 AI 视频编辑器：agent 用 HTML 和 GSAP 做发布片、解说视频和动态图形，加字幕配音，本地渲染成 MP4"
+desc_en = "HeyGen's open-source AI video editor and agent skills: your agent creates and edits the video as HTML, CSS and GSAP and renders an MP4 locally, for launch videos, explainers and motion graphics, with captions, voiceover and Remotion project migration."
+group = "visual"
+platforms = ["general"]
+format = "skill"
+lang = "en"
+agents = ["claude-code", "codex", "cursor", "gemini-cli", "opencode"]
+checked = 2026-11-30
