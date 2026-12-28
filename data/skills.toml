@@ -4971,3 +4971,15 @@ agents = ["claude-code", "cursor", "codex"]
 note = "要 EasySociable 账号（CLI 里 easysociable auth login），成图在它的网页 Studio 里改和下载"
 note_en = "Requires an EasySociable account (easysociable auth login in the CLI); you edit and download the pages in its web Studio."
 checked = 2026-11-13
+
+[[skills]]
+repo = "LuluLab-AI/LuluLab-Skills"
+desc = "12 个 LuluLab 技能：电商带货图文/视频、视频复刻（分镜/动作/元素替换）、翻译与画质增强等"
+desc_en = "Twelve LuluLab skills for canvas and Agent CLI: ecommerce creatives, video recreate (storyboard/motion/element replace), translate, enhance."
+group = "visual"
+platforms = ["general"]
+format = "skill"
+lang = "zh"
+checked = 2026-12-04
+note = "独立 Agent 调 API 需 LuluLab API Key；画布用网站登录"
+note_en = "Standalone Agent API needs a LuluLab API key; canvas uses the site login."
