@@ -4971,3 +4971,18 @@ agents = ["claude-code", "cursor", "codex"]
 note = "要 EasySociable 账号（CLI 里 easysociable auth login），成图在它的网页 Studio 里改和下载"
 note_en = "Requires an EasySociable account (easysociable auth login in the CLI); you edit and download the pages in its web Studio."
 checked = 2026-11-13
+
+[[skills]]
+repo = "firecrawl/skills"
+name = "firecrawl/skills"
+desc = "Firecrawl CLI/MCP 技能包：搜索、抓取、爬取与监控，含 firecrawl-alexandria、Lead Gen 与 SEO Audit"
+desc_en = "CLI and MCP skills (firecrawl-alexandria, Lead Gen, Lead Research, SEO Audit) for Search, Scrape, Crawl, and Monitor into clean Markdown or structured data, paired with Firecrawl Alexandria data providers."
+group = "mcp"
+platforms = ["general"]
+format = "mcp"
+lang = "en"
+agents = ["claude-code", "cursor", "codex"]
+install = "npx skills add firecrawl/skills"
+note = "含 [Firecrawl Alexandria 营销](https://alexandria.firecrawl.dev/categories/marketing)、[社媒](https://alexandria.firecrawl.dev/categories/social) 与 [播客](https://alexandria.firecrawl.dev/categories/podcasts) 数据提供商"
+note_en = "Includes [Firecrawl Alexandria marketing](https://alexandria.firecrawl.dev/categories/marketing), [social](https://alexandria.firecrawl.dev/categories/social), and [podcast](https://alexandria.firecrawl.dev/categories/podcasts) data providers."
+checked = 2026-12-24
