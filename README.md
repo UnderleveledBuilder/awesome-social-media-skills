@@ -1900,6 +1900,7 @@ Claude Code、Codex 用 `npx skills add 作者/仓库名`，每个分组末尾�
 - [awesome-short-drama-skills](https://github.com/UnderleveledBuilder/awesome-short-drama-skills)：AI 短剧 · 漫剧 skill 精选，从剧本到分镜和视频提示词
 - [awesome-story-skills](https://github.com/UnderleveledBuilder/awesome-story-skills)：让大模型讲好故事的方法合集，写口播稿、故事化文案也能用
 - [anthropics/skills](https://github.com/anthropics/skills)：官方 Agent Skills 仓库，含规范和示例，想自己写 skill 可以从这里看起
+- [PostEverywhere](https://posteverywhere.ai)：多平台 AI 社交媒体定时发布与跨平台分发工具，支持 X、LinkedIn、Instagram、TikTok、YouTube、Facebook 和 Threads
 - [vercel-labs/skills](https://github.com/vercel-labs/skills)：`npx skills` 安装工具，配套目录 [skills.sh](https://skills.sh)
 
 ## 参与贡献
