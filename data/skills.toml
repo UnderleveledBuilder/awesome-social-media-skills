@@ -4971,3 +4971,17 @@ agents = ["claude-code", "cursor", "codex"]
 note = "要 EasySociable 账号（CLI 里 easysociable auth login），成图在它的网页 Studio 里改和下载"
 note_en = "Requires an EasySociable account (easysociable auth login in the CLI); you edit and download the pages in its web Studio."
 checked = 2026-11-13
+
+[[skills]]
+repo = "HUHANWEN09/zhitong-agent-plugins"
+name = "Content Distributor by ZHITONG"
+desc = "海外多平台官方 API 分发插件与托管 MCP：支持 YouTube、TikTok 草稿、Instagram、X 等 15 平台排程，带 dryRun 确认"
+desc_en = "Official-API multi-platform publishing plugin and hosted Streamable HTTP MCP server for YouTube, TikTok drafts, Instagram, Facebook, Threads, X, LinkedIn, Pinterest, Bluesky, Mastodon & more, with dryRun pre-flight checks."
+group = "publish"
+platforms = ["youtube", "tiktok", "instagram", "facebook", "threads", "x", "linkedin", "pinterest"]
+format = "skill"
+lang = "multi"
+agents = ["claude-code", "codex", "cursor"]
+note = "通过 app.xingyuzhitong.com 官方 OAuth 托管端点（Streamable HTTP）接入，提供免费版，REST API 需付费版"
+note_en = "Connects via hosted OAuth 2.1 Streamable HTTP endpoint at app.xingyuzhitong.com; free tier available, REST API requires a paid plan."
+checked = 2026-12-25
