@@ -4971,3 +4971,17 @@ agents = ["claude-code", "cursor", "codex"]
 note = "要 EasySociable 账号（CLI 里 easysociable auth login），成图在它的网页 Studio 里改和下载"
 note_en = "Requires an EasySociable account (easysociable auth login in the CLI); you edit and download the pages in its web Studio."
 checked = 2026-11-13
+
+[[skills]]
+repo = "johnisanerd/claude-skill-youtube-transcript-api"
+name = "YouTube Transcript API"
+desc = "YouTube 字幕 skill：给视频或 Shorts 链接，返回带时间戳的字幕 JSON，可导出 SRT、VTT，附标题、频道和播放量"
+desc_en = "Pulls YouTube transcripts through a hosted Apify Actor: pass video or Shorts URLs and get timestamped JSON, SRT or VTT, with title, channel and view count. Works from cloud servers where YouTube blocks direct caption requests."
+group = "research"
+platforms = ["youtube"]
+format = "skill"
+lang = "en"
+agents = ["claude-code"]
+note = "要 Apify 账号和 token，按视频计费，失败的视频不收费"
+note_en = "Requires an Apify account and token; billed per video, and failed videos are free."
+checked = 2026-12-21
