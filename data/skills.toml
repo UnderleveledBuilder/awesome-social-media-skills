@@ -4971,3 +4971,16 @@ agents = ["claude-code", "cursor", "codex"]
 note = "要 EasySociable 账号（CLI 里 easysociable auth login），成图在它的网页 Studio 里改和下载"
 note_en = "Requires an EasySociable account (easysociable auth login in the CLI); you edit and download the pages in its web Studio."
 checked = 2026-11-13
+
+[[skills]]
+repo = "SocialScraper/socialscrape-skills"
+desc = "让 agent 读取 29 个社媒平台的账号、帖子、评论、搜索、广告和视频字幕，并教它怎么翻页、省积分"
+desc_en = "Teaches an agent to read profiles, posts, comments, search results, ads and transcripts from 29 social platforms through the SocialScrape API, and how to page through them without overspending."
+group = "research"
+platforms = ["tiktok", "instagram", "youtube", "facebook", "x", "linkedin", "reddit", "threads"]
+format = "skill"
+lang = "en"
+agents = ["claude-code", "codex", "cursor"]
+note = "数据来自 SocialScrape，要它的 API Key（注册送 100 积分，之后付费）"
+note_en = "Data comes from SocialScrape; requires its API key (100 free credits, then paid)."
+checked = 2026-12-28
