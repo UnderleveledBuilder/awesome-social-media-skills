@@ -4971,3 +4971,17 @@ agents = ["claude-code", "cursor", "codex"]
 note = "要 EasySociable 账号（CLI 里 easysociable auth login），成图在它的网页 Studio 里改和下载"
 note_en = "Requires an EasySociable account (easysociable auth login in the CLI); you edit and download the pages in its web Studio."
 checked = 2026-11-13
+
+[[skills]]
+repo = "scrapingrabbit/scrapingrabbit-skills"
+name = "ScrapingRabbit"
+desc = "读公开社媒数据：YouTube 字幕和评论、TikTok、Instagram、X 主页和帖子，以 JSON 返回给 agent 做选题、拆竞品和数据分析"
+desc_en = "Reads public social data as JSON for your agent: YouTube transcripts and comments, and TikTok, Instagram and X profiles and posts, for topic research, competitor teardowns and analytics."
+group = "research"
+platforms = ["youtube", "tiktok", "instagram", "x"]
+format = "skill"
+lang = "en"
+agents = ["claude-code"]
+note = "数据来自 ScrapingRabbit，要它的 API Key：注册送 1,000 积分（一次性，无需信用卡），之后付费，套餐从 $19/月起"
+note_en = "Data comes from ScrapingRabbit and needs its API key: 1,000 free credits once at sign-up (no card), then paid plans from $19/month."
+checked = 2026-12-17
