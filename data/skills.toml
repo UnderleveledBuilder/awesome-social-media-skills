@@ -4971,3 +4971,31 @@ agents = ["claude-code", "cursor", "codex"]
 note = "要 EasySociable 账号（CLI 里 easysociable auth login），成图在它的网页 Studio 里改和下载"
 note_en = "Requires an EasySociable account (easysociable auth login in the CLI); you edit and download the pages in its web Studio."
 checked = 2026-11-13
+
+[[skills]]
+repo = "co-pine/songguo-skills"
+name = "松果看板 Skills"
+desc = "自媒体官方 skill 合集：免费免登录公众号 Markdown 排版（14 套主题）、五平台数据 AI 复盘与一稿多发规则校验"
+desc_en = "Official Songguo Board creator skills: zero-login WeChat Official Account Markdown formatter (14 themes), multi-platform analytics AI review, and cross-platform draft validation."
+group = "pipeline"
+platforms = ["wechat", "xiaohongshu", "bilibili", "douyin", "channels"]
+format = "skill"
+lang = "multi"
+agents = ["claude-code", "cursor", "codex", "openclaw"]
+note = "公众号排版与五平台规范校验免登录免费；连接看板数据或推草稿箱需配置 SONGGUO_TOKEN"
+note_en = "WeChat formatting and 5-platform validation work offline with zero login; analytics review and draft push require SONGGUO_TOKEN."
+checked = 2026-12-30
+
+[[skills]]
+repo = "co-pine/songguo"
+name = "松果看板 MCP / CLI"
+desc = "自媒体数据看板 CLI、本地 stdio MCP Server 与离线公众号 Markdown 排版工具，支持查询多平台数据、复盘与推草稿箱"
+desc_en = "Songguo Board CLI, local stdio MCP server (npx songguo mcp), and offline WeChat Markdown formatter; proxies remote MCP for creator analytics, reviews, and draft syndication."
+group = "mcp"
+platforms = ["wechat", "xiaohongshu", "bilibili", "douyin", "channels"]
+format = "mcp"
+lang = "multi"
+agents = ["claude-code", "cursor", "codex", "openclaw"]
+note = "离线排版与规范校验免登录免费；配置 SONGGUO_TOKEN 可代理远程 MCP，仅推草稿箱不代发布"
+note_en = "Offline formatting and rule validation require no login; setting SONGGUO_TOKEN unlocks remote MCP analytics and draft-only syndication."
+checked = 2026-12-30

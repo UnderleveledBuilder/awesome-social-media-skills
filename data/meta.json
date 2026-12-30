@@ -2493,6 +2493,34 @@
       "stars": 4,
       "status": "ok"
     },
+    "co-pine/songguo": {
+      "archived": false,
+      "default_branch": "main",
+      "description": "CLI, stdio MCP server, and offline WeChat Official Account Markdown formatter for Songguo Board (松果看板).",
+      "first_seen": "2026-12-30",
+      "forks": 1,
+      "full_name": "co-pine/songguo",
+      "license": "MIT",
+      "pushed_at": "2026-12-28",
+      "skill_count": 0,
+      "skill_count_truncated": false,
+      "stars": 1,
+      "status": "ok"
+    },
+    "co-pine/songguo-skills": {
+      "archived": false,
+      "default_branch": "main",
+      "description": "Official Agent Skills for Songguo Board (松果看板): WeChat Official Account Markdown formatter, multi-platform creator analytics & AI review, and cross-platform draft validation.",
+      "first_seen": "2026-12-30",
+      "forks": 0,
+      "full_name": "co-pine/songguo-skills",
+      "license": "MIT",
+      "pushed_at": "2026-12-09",
+      "skill_count": 3,
+      "skill_count_truncated": false,
+      "stars": 1,
+      "status": "ok"
+    },
     "code-wahaha/traffic-compass": {
       "archived": false,
       "default_branch": "main",
