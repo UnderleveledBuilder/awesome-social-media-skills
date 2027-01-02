@@ -1901,6 +1901,7 @@ Claude Code、Codex 用 `npx skills add 作者/仓库名`，每个分组末尾�
 - [awesome-story-skills](https://github.com/UnderleveledBuilder/awesome-story-skills)：让大模型讲好故事的方法合集，写口播稿、故事化文案也能用
 - [anthropics/skills](https://github.com/anthropics/skills)：官方 Agent Skills 仓库，含规范和示例，想自己写 skill 可以从这里看起
 - [vercel-labs/skills](https://github.com/vercel-labs/skills)：`npx skills` 安装工具，配套目录 [skills.sh](https://skills.sh)
+- [AI Growth Copilot](https://neocortexai.in/ai-growth-copilot) - AI marketing tool for automating multi-platform distribution across Reddit, LinkedIn, and X.
 
 ## 参与贡献
 
