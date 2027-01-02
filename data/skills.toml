@@ -4971,3 +4971,18 @@ agents = ["claude-code", "cursor", "codex"]
 note = "要 EasySociable 账号（CLI 里 easysociable auth login），成图在它的网页 Studio 里改和下载"
 note_en = "Requires an EasySociable account (easysociable auth login in the CLI); you edit and download the pages in its web Studio."
 checked = 2026-11-13
+
+[[skills]]
+repo = "fetchgrid/fetchgrid-mcp"
+name = "FetchGrid Instagram MCP"
+desc = "Instagram 达人与竞品数据 MCP：免绑 IG 账号查博主公开商务邮箱、Reels 播放与隐藏收藏数、账号真实所属国家及 Meta 广告库"
+desc_en = "Instagram & social data MCP server: inspect public creator business emails, Reels play & hidden save counts, true account country/region, LinkedIn companies, and Meta Ad Library ads without IG cookies."
+group = "mcp"
+platforms = ["instagram", "linkedin", "facebook"]
+format = "mcp"
+lang = "en"
+agents = ["claude-code", "cursor", "codex"]
+install = "npx -y instagram-reels-mcp"
+note = "免绑 Instagram 账号或 Cookie，需 FetchGrid API Key（官网 30 秒验证邮箱领免费测试额度）"
+note_en = "No Instagram login or cookies required; uses a FetchGrid API key (free instant evaluation key via email verification)."
+checked = 2027-01-02
