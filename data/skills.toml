@@ -3072,8 +3072,8 @@ platforms = ["x"]
 format = "skill"
 lang = "en"
 agents = ["openclaw", "claude-code"]
-note = "要 TwitterAPI.io 的 API key，按调用付费"
-note_en = "Requires a TwitterAPI.io API key; billed per call."
+note = "上游 TwitterAPI.io 已于 2026-12-19 永久停止服务（HTTP 410），原接口已不可用"
+note_en = "Upstream TwitterAPI.io permanently discontinued service on 2026-12-19 (HTTP 410); endpoints are no longer active."
 checked = 2026-11-16
 
 [[skills]]
@@ -3454,8 +3454,8 @@ group = "research"
 platforms = ["x"]
 format = "skill"
 lang = "en"
-note = "twitterapi.io 按量付费"
-note_en = "twitterapi.io is pay per use."
+note = "上游 twitterapi.io 已于 2026-12-19 永久停止服务（HTTP 410），原接口已不可用"
+note_en = "Upstream twitterapi.io permanently discontinued service on 2026-12-19 (HTTP 410); endpoints are no longer active."
 checked = 2026-10-19
 
 [[skills]]
@@ -4750,6 +4750,20 @@ lang = "en"
 note = "要 RedFoxHub 的 API key"
 note_en = "Requires a RedFoxHub API key."
 checked = 2026-11-23
+
+[[skills]]
+repo = "xanguard-tech/xanguard-mcp-server"
+name = "Xanguard MCP"
+desc = "Xanguard 官方 MCP：实时监控 X 账号推文、删帖、关注与资料变更、图片 OCR，并支持 REST 查询与搜索"
+desc_en = "Official Xanguard MCP server for real-time X/Twitter monitoring (posts, deleted tweets, follow and profile diffs, image OCR), REST lookups, and tweet search."
+group = "mcp"
+platforms = ["x"]
+format = "mcp"
+lang = "en"
+agents = ["claude-code", "cursor", "codex"]
+note = "需要 Xanguard API key（支持订阅制 API；Telegram 监控 1 个账号免费）"
+note_en = "Requires a Xanguard API key (paid API plans; 1 free monitored handle via Telegram)."
+checked = 2027-01-02
 
 # ───────── 相关开源平台 ─────────
 
